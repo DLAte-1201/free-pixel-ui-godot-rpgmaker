@@ -1,0 +1,500 @@
+{
+  "source": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/catalog.json",
+  "base_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/",
+  "tested": {
+    "godot": "4.7.2",
+    "rpg-maker": "MV 1.6.1 community-1.3b, canvas"
+  },
+  "mv_settings": {
+    "window_tone": [
+      0,
+      0,
+      0
+    ],
+    "paper_preview": {
+      "backOpacity": 255,
+      "outlineWidth": 0
+    }
+  },
+  "packs": {
+    "retro": {
+      "name": "Retro Pixel UI",
+      "in_bundle": true,
+      "palettes": {
+        "amber": {
+          "name": "Amber CRT",
+          "godot": {
+            "theme": "res://retro_ui/themes/amber.tres",
+            "preview": "previews/compare/godot/retro-amber.png",
+            "trial_sample_id": "retro-pixel-ui-godot"
+          }
+        },
+        "fantasy": {
+          "name": "Fantasy",
+          "godot": {
+            "theme": "res://retro_ui/themes/fantasy.tres",
+            "preview": "previews/compare/godot/retro-fantasy.png"
+          }
+        },
+        "green": {
+          "name": "Green Terminal",
+          "godot": {
+            "theme": "res://retro_ui/themes/green.tres",
+            "preview": "previews/compare/godot/retro-green.png"
+          }
+        },
+        "ice": {
+          "name": "Ice LCD",
+          "godot": {
+            "theme": "res://retro_ui/themes/ice.tres",
+            "preview": "previews/compare/godot/retro-ice.png"
+          }
+        }
+      },
+      "sample_id": "retro-pixel-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/retro-pixel-ui"
+    },
+    "india": {
+      "name": "India Festival",
+      "in_bundle": true,
+      "palettes": {
+        "chaturthi": {
+          "name": "Ganesh Chaturthi",
+          "godot": {
+            "theme": "res://india_ui/themes/chaturthi.tres",
+            "preview": "previews/compare/godot/india-chaturthi.png"
+          }
+        },
+        "diwali": {
+          "name": "Diwali",
+          "godot": {
+            "theme": "res://india_ui/themes/diwali.tres",
+            "preview": "previews/compare/godot/india-diwali.png"
+          }
+        },
+        "holi": {
+          "name": "Holi",
+          "godot": {
+            "theme": "res://india_ui/themes/holi.tres",
+            "preview": "previews/compare/godot/india-holi.png"
+          }
+        },
+        "temple": {
+          "name": "Temple",
+          "godot": {
+            "theme": "res://india_ui/themes/temple.tres",
+            "preview": "previews/compare/godot/india-temple.png"
+          }
+        }
+      },
+      "sample_id": "india-festival-pixel-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/india-festival-pixel-ui"
+    },
+    "china": {
+      "name": "China Festival",
+      "in_bundle": true,
+      "palettes": {
+        "inkwash": {
+          "name": "Ink Wash",
+          "godot": {
+            "theme": "res://china_ui/themes/inkwash.tres",
+            "preview": "previews/compare/godot/china-inkwash.png"
+          },
+          "rpg-maker": {
+            "window": "china-ui/rpgmaker/inkwash/img/system/Window.png",
+            "preview": "previews/compare/mv/china-inkwash.png",
+            "paper_preview": "previews/compare/light/china-inkwash.png"
+          }
+        },
+        "jade": {
+          "name": "Jade",
+          "godot": {
+            "theme": "res://china_ui/themes/jade.tres",
+            "preview": "previews/compare/godot/china-jade.png"
+          },
+          "rpg-maker": {
+            "window": "china-ui/rpgmaker/jade/img/system/Window.png",
+            "preview": "previews/compare/mv/china-jade.png",
+            "same_window_sample_id": "china-festival-pixel-ui"
+          }
+        },
+        "lacquer": {
+          "name": "Lacquer",
+          "godot": {
+            "theme": "res://china_ui/themes/lacquer.tres",
+            "preview": "previews/compare/godot/china-lacquer.png"
+          },
+          "rpg-maker": {
+            "window": "china-ui/rpgmaker/lacquer/img/system/Window.png",
+            "preview": "previews/compare/mv/china-lacquer.png"
+          }
+        },
+        "porcelain": {
+          "name": "Porcelain",
+          "godot": {
+            "theme": "res://china_ui/themes/porcelain.tres",
+            "preview": "previews/compare/godot/china-porcelain.png"
+          },
+          "rpg-maker": {
+            "window": "china-ui/rpgmaker/porcelain/img/system/Window.png",
+            "preview": "previews/compare/mv/china-porcelain.png",
+            "paper_preview": "previews/compare/light/china-porcelain.png"
+          }
+        }
+      },
+      "sample_id": "china-festival-pixel-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/china-festival-pixel-ui"
+    },
+    "wafu": {
+      "name": "Wafu Teahouse",
+      "in_bundle": true,
+      "palettes": {
+        "ai": {
+          "name": "Ai",
+          "godot": {
+            "theme": "res://wafu_ui/themes/ai.tres",
+            "preview": "previews/compare/godot/wafu-ai.png"
+          },
+          "rpg-maker": {
+            "window": "wafu-teahouse-ui-4-palettes/parts/ai/img/system/Window.png",
+            "preview": "previews/compare/mv/wafu-ai.png"
+          }
+        },
+        "sakura": {
+          "name": "Sakura",
+          "godot": {
+            "theme": "res://wafu_ui/themes/sakura.tres",
+            "preview": "previews/compare/godot/wafu-sakura.png"
+          },
+          "rpg-maker": {
+            "window": "wafu-teahouse-ui-4-palettes/parts/sakura/img/system/Window.png",
+            "preview": "previews/compare/mv/wafu-sakura.png",
+            "paper_preview": "previews/compare/light/wafu-sakura.png"
+          }
+        },
+        "shu": {
+          "name": "Shu",
+          "godot": {
+            "theme": "res://wafu_ui/themes/shu.tres",
+            "preview": "previews/compare/godot/wafu-shu.png"
+          },
+          "rpg-maker": {
+            "window": "wafu-teahouse-ui-4-palettes/parts/shu/img/system/Window.png",
+            "preview": "previews/compare/mv/wafu-shu.png"
+          }
+        },
+        "sumi": {
+          "name": "Sumi",
+          "godot": {
+            "theme": "res://wafu_ui/themes/sumi.tres",
+            "preview": "previews/compare/godot/wafu-sumi.png"
+          },
+          "rpg-maker": {
+            "window": "wafu-teahouse-ui-4-palettes/parts/sumi/img/system/Window.png",
+            "preview": "previews/compare/mv/wafu-sumi.png",
+            "same_window_sample_id": "wafu-teahouse-ui",
+            "paper_preview": "previews/compare/light/wafu-sumi.png"
+          }
+        }
+      },
+      "sample_id": "wafu-teahouse-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/wafu-teahouse-ui",
+      "booth": {
+        "url": "https://booth.pm/ja/items/9376337",
+        "price_jpy": 500
+      }
+    },
+    "thai": {
+      "name": "Thai Night Market",
+      "in_bundle": true,
+      "palettes": {
+        "floating_market": {
+          "name": "Floating Market",
+          "godot": {
+            "theme": "res://thai_ui/themes/floating_market.tres",
+            "preview": "previews/compare/godot/thai-floating_market.png"
+          },
+          "rpg-maker": {
+            "window": "thai-night-market-ui-4-palettes/parts/floating_market/img/system/Window.png",
+            "preview": "previews/compare/mv/thai-floating_market.png"
+          }
+        },
+        "jasmine_leaf": {
+          "name": "Jasmine Leaf",
+          "godot": {
+            "theme": "res://thai_ui/themes/jasmine_leaf.tres",
+            "preview": "previews/compare/godot/thai-jasmine_leaf.png"
+          },
+          "rpg-maker": {
+            "window": "thai-night-market-ui-4-palettes/parts/jasmine_leaf/img/system/Window.png",
+            "preview": "previews/compare/mv/thai-jasmine_leaf.png"
+          }
+        },
+        "night_market": {
+          "name": "Night Market",
+          "godot": {
+            "theme": "res://thai_ui/themes/night_market.tres",
+            "preview": "previews/compare/godot/thai-night_market.png"
+          },
+          "rpg-maker": {
+            "window": "thai-night-market-ui-4-palettes/parts/night_market/img/system/Window.png",
+            "preview": "previews/compare/mv/thai-night_market.png",
+            "same_window_sample_id": "thai-night-market-ui"
+          }
+        },
+        "songkran": {
+          "name": "Songkran",
+          "godot": {
+            "theme": "res://thai_ui/themes/songkran.tres",
+            "preview": "previews/compare/godot/thai-songkran.png"
+          },
+          "rpg-maker": {
+            "window": "thai-night-market-ui-4-palettes/parts/songkran/img/system/Window.png",
+            "preview": "previews/compare/mv/thai-songkran.png"
+          }
+        }
+      },
+      "sample_id": "thai-night-market-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/thai-night-market-ui"
+    },
+    "indonesia": {
+      "name": "Indonesia Pasar Malam",
+      "in_bundle": true,
+      "palettes": {
+        "pantai": {
+          "name": "Pantai",
+          "godot": {
+            "theme": "res://indo_ui/themes/pantai.tres",
+            "preview": "previews/compare/godot/indonesia-pantai.png"
+          },
+          "rpg-maker": {
+            "window": "indonesia-pasar-malam-ui-4-palettes/parts/pantai/img/system/Window.png",
+            "preview": "previews/compare/mv/indonesia-pantai.png"
+          }
+        },
+        "pasar_malam": {
+          "name": "Pasar Malam",
+          "godot": {
+            "theme": "res://indo_ui/themes/pasar_malam.tres",
+            "preview": "previews/compare/godot/indonesia-pasar_malam.png"
+          },
+          "rpg-maker": {
+            "window": "indonesia-pasar-malam-ui-4-palettes/parts/pasar_malam/img/system/Window.png",
+            "preview": "previews/compare/mv/indonesia-pasar_malam.png",
+            "same_window_sample_id": "indonesia-pasar-malam-ui"
+          }
+        },
+        "rempah": {
+          "name": "Rempah",
+          "godot": {
+            "theme": "res://indo_ui/themes/rempah.tres",
+            "preview": "previews/compare/godot/indonesia-rempah.png"
+          },
+          "rpg-maker": {
+            "window": "indonesia-pasar-malam-ui-4-palettes/parts/rempah/img/system/Window.png",
+            "preview": "previews/compare/mv/indonesia-rempah.png"
+          }
+        },
+        "sawah": {
+          "name": "Sawah",
+          "godot": {
+            "theme": "res://indo_ui/themes/sawah.tres",
+            "preview": "previews/compare/godot/indonesia-sawah.png"
+          },
+          "rpg-maker": {
+            "window": "indonesia-pasar-malam-ui-4-palettes/parts/sawah/img/system/Window.png",
+            "preview": "previews/compare/mv/indonesia-sawah.png"
+          }
+        }
+      },
+      "sample_id": "indonesia-pasar-malam-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/indonesia-pasar-malam-ui"
+    },
+    "sail": {
+      "name": "Age of Sail",
+      "in_bundle": true,
+      "palettes": {
+        "brass": {
+          "name": "Brass",
+          "godot": {
+            "theme": "res://sail_ui/themes/brass.tres",
+            "preview": "previews/compare/godot/sail-brass.png"
+          },
+          "rpg-maker": {
+            "window": "age-of-sail-pixel-ui-4-palettes/parts/brass/img/system/Window.png",
+            "preview": "previews/compare/mv/sail-brass.png"
+          }
+        },
+        "chart": {
+          "name": "Chart",
+          "godot": {
+            "theme": "res://sail_ui/themes/chart.tres",
+            "preview": "previews/compare/godot/sail-chart.png"
+          },
+          "rpg-maker": {
+            "window": "age-of-sail-pixel-ui-4-palettes/parts/chart/img/system/Window.png",
+            "preview": "previews/compare/mv/sail-chart.png",
+            "same_window_sample_id": "age-of-sail-pixel-ui",
+            "paper_preview": "previews/compare/light/sail-chart.png"
+          }
+        },
+        "storm": {
+          "name": "Storm",
+          "godot": {
+            "theme": "res://sail_ui/themes/storm.tres",
+            "preview": "previews/compare/godot/sail-storm.png"
+          },
+          "rpg-maker": {
+            "window": "age-of-sail-pixel-ui-4-palettes/parts/storm/img/system/Window.png",
+            "preview": "previews/compare/mv/sail-storm.png"
+          }
+        },
+        "tropic": {
+          "name": "Tropic",
+          "godot": {
+            "theme": "res://sail_ui/themes/tropic.tres",
+            "preview": "previews/compare/godot/sail-tropic.png"
+          },
+          "rpg-maker": {
+            "window": "age-of-sail-pixel-ui-4-palettes/parts/tropic/img/system/Window.png",
+            "preview": "previews/compare/mv/sail-tropic.png"
+          }
+        }
+      },
+      "sample_id": "age-of-sail-pixel-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/age-of-sail-pixel-ui"
+    },
+    "muertos": {
+      "name": "Día de Muertos",
+      "in_bundle": true,
+      "palettes": {
+        "cempasuchil": {
+          "name": "Cempasúchil",
+          "godot": {
+            "theme": "res://muertos_ui/themes/cempasuchil.tres",
+            "preview": "previews/compare/godot/muertos-cempasuchil.png"
+          },
+          "rpg-maker": {
+            "window": "dia-de-muertos-ui-4-palettes/parts/cempasuchil/img/system/Window.png",
+            "preview": "previews/compare/mv/muertos-cempasuchil.png",
+            "same_window_sample_id": "dia-de-muertos-pixel-ui"
+          }
+        },
+        "papel": {
+          "name": "Papel",
+          "godot": {
+            "theme": "res://muertos_ui/themes/papel.tres",
+            "preview": "previews/compare/godot/muertos-papel.png"
+          },
+          "rpg-maker": {
+            "window": "dia-de-muertos-ui-4-palettes/parts/papel/img/system/Window.png",
+            "preview": "previews/compare/mv/muertos-papel.png"
+          }
+        },
+        "plata": {
+          "name": "Plata",
+          "godot": {
+            "theme": "res://muertos_ui/themes/plata.tres",
+            "preview": "previews/compare/godot/muertos-plata.png"
+          },
+          "rpg-maker": {
+            "window": "dia-de-muertos-ui-4-palettes/parts/plata/img/system/Window.png",
+            "preview": "previews/compare/mv/muertos-plata.png"
+          }
+        },
+        "vela": {
+          "name": "Vela",
+          "godot": {
+            "theme": "res://muertos_ui/themes/vela.tres",
+            "preview": "previews/compare/godot/muertos-vela.png"
+          },
+          "rpg-maker": {
+            "window": "dia-de-muertos-ui-4-palettes/parts/vela/img/system/Window.png",
+            "preview": "previews/compare/mv/muertos-vela.png"
+          }
+        }
+      },
+      "sample_id": "dia-de-muertos-pixel-ui",
+      "price_usd": 6,
+      "url": "https://dlate-1201.itch.io/dia-de-muertos-pixel-ui"
+    },
+    "korea": {
+      "name": "Korean Dancheong",
+      "in_bundle": true,
+      "palettes": {
+        "dancheong": {
+          "name": "Dancheong",
+          "godot": {
+            "theme": "res://korea_bonus/themes/dancheong.tres",
+            "preview": "previews/compare/godot/korea-dancheong.png"
+          },
+          "rpg-maker": {
+            "window": "korean-dancheong-bonus/parts/dancheong/img/system/Window.png",
+            "preview": "previews/compare/mv/korea-dancheong.png"
+          }
+        },
+        "hanji": {
+          "name": "Hanji",
+          "godot": {
+            "theme": "res://korea_bonus/themes/hanji.tres",
+            "preview": "previews/compare/godot/korea-hanji.png"
+          },
+          "rpg-maker": {
+            "window": "korean-dancheong-bonus/parts/hanji/img/system/Window.png",
+            "preview": "previews/compare/mv/korea-hanji.png",
+            "paper_preview": "previews/compare/light/korea-hanji.png"
+          }
+        }
+      }
+    },
+    "retro-maker": {
+      "name": "Retro Window Skins",
+      "in_bundle": false,
+      "palettes": {
+        "amber": {
+          "name": "Amber CRT",
+          "rpg-maker": {
+            "window": "maker-window-skins-4-palettes/window-skins/amber/MZ_MV/img/system/Window.png",
+            "preview": "previews/compare/mv/retro-maker-amber.png"
+          }
+        },
+        "fantasy": {
+          "name": "Fantasy",
+          "rpg-maker": {
+            "window": "maker-window-skins-4-palettes/window-skins/fantasy/MZ_MV/img/system/Window.png",
+            "preview": "previews/compare/mv/retro-maker-fantasy.png"
+          }
+        },
+        "green": {
+          "name": "Green Terminal",
+          "rpg-maker": {
+            "window": "maker-window-skins-4-palettes/window-skins/green/MZ_MV/img/system/Window.png",
+            "preview": "previews/compare/mv/retro-maker-green.png",
+            "same_window_sample_id": "rpg-maker-window-skin-green"
+          }
+        },
+        "ice": {
+          "name": "Ice LCD",
+          "rpg-maker": {
+            "window": "maker-window-skins-4-palettes/window-skins/ice/MZ_MV/img/system/Window.png",
+            "preview": "previews/compare/mv/retro-maker-ice.png"
+          }
+        }
+      },
+      "sample_id": "rpg-maker-window-skin-green",
+      "price_usd": 3,
+      "url": "https://reseorchai.gumroad.com/l/maker-window-skins",
+      "booth": {
+        "url": "https://booth.pm/ja/items/9376210",
+        "price_jpy": 300
+      }
+    }
+  }
+}

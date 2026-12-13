@@ -1,0 +1,141 @@
+# RPG Maker · 30 window skins in one inventory
+
+[**Download seven free skins**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip) · [Godot themes](GODOT.md) · [All samples](README.md)
+
+**The bundle contains 26 skins.** Six match the free sheets pixel for pixel. It adds 20 more, including Dancheong and Hanji. The four Retro skins are a separate set. Green Terminal is free.
+
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+The launch price runs through January 5, 2027 at 23:59 KST. The regular price is $24.
+
+Click any picture for the 816 × 624 capture. The sheets fit MZ and MV. We tested them in RPG Maker MV 1.6.1. The [inventory icons](https://booth.pm/ja/items/9376250), Galmuri11 font and test scene are separate from the window skins.
+
+Back up your project's `img/system/Window.png`. Replace it with one chosen sheet, keep its name and restart playtest. Try neutral window tone (0, 0, 0).
+
+Six light palettes use custom **paper settings**. [Compare with the default opacity and outline](#light-backgrounds) before choosing.
+
+[Age of Sail](#age-of-sail) · [Korean Dancheong](#korean-dancheong) · [Wafu Teahouse](#wafu-teahouse) · [China Festival](#china-festival) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Thai Night Market](#thai-night-market) · [Día de Muertos](#día-de-muertos) · [Retro Window Skins](#retro-window-skins)
+
+## Age of Sail
+
+[Free Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+| **Brass** | **Chart** · free · paper settings |
+|:--|:--|
+| [![Brass in RPG Maker MV](previews/compare/mv/sail-brass.png)](previews/compare/mv/sail-brass.png) | [![Chart in RPG Maker MV](previews/compare/light/sail-chart.png)](previews/compare/light/sail-chart.png) |
+
+| **Storm** | **Tropic** |
+|:--|:--|
+| [![Storm in RPG Maker MV](previews/compare/mv/sail-storm.png)](previews/compare/mv/sail-storm.png) | [![Tropic in RPG Maker MV](previews/compare/mv/sail-tropic.png)](previews/compare/mv/sail-tropic.png) |
+
+## Korean Dancheong
+
+Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+| **Dancheong** | **Hanji** · paper settings |
+|:--|:--|
+| [![Dancheong in RPG Maker MV](previews/compare/mv/korea-dancheong.png)](previews/compare/mv/korea-dancheong.png) | [![Hanji in RPG Maker MV](previews/compare/light/korea-hanji.png)](previews/compare/light/korea-hanji.png) |
+
+## Wafu Teahouse
+
+[Free Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥500 on BOOTH](https://booth.pm/ja/items/9376337)
+
+| **Ai** | **Sakura** · paper settings |
+|:--|:--|
+| [![Ai in RPG Maker MV](previews/compare/mv/wafu-ai.png)](previews/compare/mv/wafu-ai.png) | [![Sakura in RPG Maker MV](previews/compare/light/wafu-sakura.png)](previews/compare/light/wafu-sakura.png) |
+
+| **Shu** | **Sumi** · free · paper settings |
+|:--|:--|
+| [![Shu in RPG Maker MV](previews/compare/mv/wafu-shu.png)](previews/compare/mv/wafu-shu.png) | [![Sumi in RPG Maker MV](previews/compare/light/wafu-sumi.png)](previews/compare/light/wafu-sumi.png) |
+
+## China Festival
+
+[Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+| **Ink Wash** · paper settings | **Jade** · free |
+|:--|:--|
+| [![Ink Wash in RPG Maker MV](previews/compare/light/china-inkwash.png)](previews/compare/light/china-inkwash.png) | [![Jade in RPG Maker MV](previews/compare/mv/china-jade.png)](previews/compare/mv/china-jade.png) |
+
+| **Lacquer** | **Porcelain** · paper settings |
+|:--|:--|
+| [![Lacquer in RPG Maker MV](previews/compare/mv/china-lacquer.png)](previews/compare/mv/china-lacquer.png) | [![Porcelain in RPG Maker MV](previews/compare/light/china-porcelain.png)](previews/compare/light/china-porcelain.png) |
+
+## Indonesia Pasar Malam
+
+[Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+| **Pantai** | **Pasar Malam** · free |
+|:--|:--|
+| [![Pantai in RPG Maker MV](previews/compare/mv/indonesia-pantai.png)](previews/compare/mv/indonesia-pantai.png) | [![Pasar Malam in RPG Maker MV](previews/compare/mv/indonesia-pasar_malam.png)](previews/compare/mv/indonesia-pasar_malam.png) |
+
+| **Rempah** | **Sawah** |
+|:--|:--|
+| [![Rempah in RPG Maker MV](previews/compare/mv/indonesia-rempah.png)](previews/compare/mv/indonesia-rempah.png) | [![Sawah in RPG Maker MV](previews/compare/mv/indonesia-sawah.png)](previews/compare/mv/indonesia-sawah.png) |
+
+## Thai Night Market
+
+[Free Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+| **Floating Market** | **Jasmine Leaf** |
+|:--|:--|
+| [![Floating Market in RPG Maker MV](previews/compare/mv/thai-floating_market.png)](previews/compare/mv/thai-floating_market.png) | [![Jasmine Leaf in RPG Maker MV](previews/compare/mv/thai-jasmine_leaf.png)](previews/compare/mv/thai-jasmine_leaf.png) |
+
+| **Night Market** · free | **Songkran** |
+|:--|:--|
+| [![Night Market in RPG Maker MV](previews/compare/mv/thai-night_market.png)](previews/compare/mv/thai-night_market.png) | [![Songkran in RPG Maker MV](previews/compare/mv/thai-songkran.png)](previews/compare/mv/thai-songkran.png) |
+
+## Día de Muertos
+
+[Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+| **Cempasúchil** · free | **Papel** |
+|:--|:--|
+| [![Cempasúchil in RPG Maker MV](previews/compare/mv/muertos-cempasuchil.png)](previews/compare/mv/muertos-cempasuchil.png) | [![Papel in RPG Maker MV](previews/compare/mv/muertos-papel.png)](previews/compare/mv/muertos-papel.png) |
+
+| **Plata** | **Vela** |
+|:--|:--|
+| [![Plata in RPG Maker MV](previews/compare/mv/muertos-plata.png)](previews/compare/mv/muertos-plata.png) | [![Vela in RPG Maker MV](previews/compare/mv/muertos-vela.png)](previews/compare/mv/muertos-vela.png) |
+
+## Retro Window Skins
+
+[Free Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [Full pack · USD 3 on Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 on BOOTH](https://booth.pm/ja/items/9376210)
+
+| **Amber CRT** | **Fantasy** |
+|:--|:--|
+| [![Amber CRT in RPG Maker MV](previews/compare/mv/retro-maker-amber.png)](previews/compare/mv/retro-maker-amber.png) | [![Fantasy in RPG Maker MV](previews/compare/mv/retro-maker-fantasy.png)](previews/compare/mv/retro-maker-fantasy.png) |
+
+| **Green Terminal** · free | **Ice LCD** |
+|:--|:--|
+| [![Green Terminal in RPG Maker MV](previews/compare/mv/retro-maker-green.png)](previews/compare/mv/retro-maker-green.png) | [![Ice LCD in RPG Maker MV](previews/compare/mv/retro-maker-ice.png)](previews/compare/mv/retro-maker-ice.png) |
+
+## Light backgrounds
+
+MV's dark outline can fill in the gaps between dark letters. The left side uses the default background opacity (192) and outline. On the right we set the window's `backOpacity` to 255 and the contents bitmap's `outlineWidth` to 0 in the test scene. Applying those settings takes a script or plugin. Replacing the PNG alone gives the result on the left.
+
+| Chart · default | Chart · paper settings |
+|:--|:--|
+| ![Chart default](previews/compare/mv/sail-chart.png) | ![Chart paper](previews/compare/light/sail-chart.png) |
+
+| Hanji · default | Hanji · paper settings |
+|:--|:--|
+| ![Hanji default](previews/compare/mv/korea-hanji.png) | ![Hanji paper](previews/compare/light/korea-hanji.png) |
+
+| Sakura · default | Sakura · paper settings |
+|:--|:--|
+| ![Sakura default](previews/compare/mv/wafu-sakura.png) | ![Sakura paper](previews/compare/light/wafu-sakura.png) |
+
+| Sumi · default | Sumi · paper settings |
+|:--|:--|
+| ![Sumi default](previews/compare/mv/wafu-sumi.png) | ![Sumi paper](previews/compare/light/wafu-sumi.png) |
+
+| Ink Wash · default | Ink Wash · paper settings |
+|:--|:--|
+| ![Ink Wash default](previews/compare/mv/china-inkwash.png) | ![Ink Wash paper](previews/compare/light/china-inkwash.png) |
+
+| Porcelain · default | Porcelain · paper settings |
+|:--|:--|
+| ![Porcelain default](previews/compare/mv/china-porcelain.png) | ![Porcelain paper](previews/compare/light/china-porcelain.png) |
+
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
+
+Screenshots show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.

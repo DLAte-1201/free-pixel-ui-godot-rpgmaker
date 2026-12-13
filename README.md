@@ -2,12 +2,16 @@
 
 [**Godot demo ZIP ↓**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
 
-See how the same inventory looks in a night market, a teahouse and a ship's cabin. Edit the free art and use it in commercial games. No credit required.
+Edit the free art and use it in commercial games. No credit required.
+
+**Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Palette index](compare.json)
 
 | **Indonesia · Pasar Malam** | **Age of Sail · Chart** |
 |:--|:--|
-| [![Pasar Malam window skin running in RPG Maker MV](previews/runtime/pasar-malam.png)](previews/runtime/pasar-malam.png) | [![Chart window skin running in RPG Maker MV](previews/runtime/sail-chart.png)](previews/runtime/sail-chart.png) |
+| [![Pasar Malam window skin running in RPG Maker MV](previews/runtime/pasar-malam.png)](previews/runtime/pasar-malam.png) | [![Chart window skin running in RPG Maker MV](previews/compare/light/sail-chart.png)](previews/compare/light/sail-chart.png) |
 | [Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | [Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
+
+Chart and Sumi use an opaque window and no text outline in these captures. [See both with stock MV settings](RPG-MAKER.md#light-backgrounds).
 
 ## RPG Maker MZ and MV
 
@@ -17,7 +21,7 @@ Click a screenshot for the native 816 × 624 view. These are actual RPG Maker MV
 
 | **Wafu Teahouse · Sumi** | **China Festival · Jade** |
 |:--|:--|
-| [![Sumi window skin running in RPG Maker MV](previews/runtime/wafu-sumi.png)](previews/runtime/wafu-sumi.png) | [![Jade window skin running in RPG Maker MV](previews/runtime/china-jade.png)](previews/runtime/china-jade.png) |
+| [![Sumi window skin running in RPG Maker MV](previews/compare/light/wafu-sumi.png)](previews/compare/light/wafu-sumi.png) | [![Jade window skin running in RPG Maker MV](previews/runtime/china-jade.png)](previews/runtime/china-jade.png) |
 | [Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | [Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
 | **Día de Muertos · Cempasúchil** | **Thailand · Night Market** |
@@ -51,6 +55,8 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 | [India Festival](samples/india-festival-pixel-ui) | 12 icons, 11 controls, two cursors and Gaju's four idle frames | [Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
 ## World Pixel UI Bundle
+
+[26 RPG Maker window skins](RPG-MAKER.md) · Six also appear in the free set. The bundle adds **20 more**. [All 34 Godot themes](GODOT.md) include the two Korean bonus palettes. Retro Pixel UI and India Festival provide Godot themes and PNGs. The four Retro window skins for RPG Maker are separate.
 
 [**Eight full packs and the Korean Dancheong bonus on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the trailer](https://www.youtube.com/watch?v=FpSDuiQ00GE)
 
