@@ -1,0 +1,56 @@
+# Add icons to RPG Maker MV and MZ without changing existing IDs
+
+[Download the Python tool](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/join_icons.py) · [Read the source](join_icons.py) · [Window skins](RPG-MAKER.md) · [All samples](README.md)
+
+Keep the pictures already assigned to your items. The tool reads your current `IconSet.png`, adds rows below it and writes a **new folder** with the combined sheet and an ID map. It runs locally. Your project stays untouched.
+
+## Try 12 icons for free
+
+Save [Wafu Teahouse](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) and `join_icons.py` in the same folder. Open a terminal there. Use Python 3.10 or newer.
+
+```sh
+python -m pip install "Pillow>=9.1"
+python join_icons.py --new wafu-teahouse-ui-free-sample.zip --out teahouse
+```
+
+Open `teahouse/IconSet.png`. Slot 0 stays blank and IDs 1–12 contain the icons. Use `--new` for a trial or an empty game. For an existing project, start with `--base`.
+
+## Keep your game's icons
+
+Change the first path to your project's sheet. Add as many individual packs as you need, in the order you want.
+
+```sh
+python join_icons.py --base "My Game/img/system/IconSet.png" wafu-teahouse-ui-free-sample.zip age-of-sail-pixel-ui-free-sample.zip --out combined
+```
+
+If your original sheet has 20 rows, IDs 0–319 keep their pictures. The two samples add IDs 320–343.
+
+1. Check `combined/ids.csv` for the source number, filename and new ID. For a sheet, the old ID is the position on that incoming sheet.
+2. Back up the existing sheet outside your project. Test the new `IconSet.png` in a copy of the game's `img/system` folder.
+3. Restart playtest. Check a familiar item, then assign one of the new IDs to a test item.
+
+### Six free ZIPs with 12 icons each
+
+[Wafu Teahouse](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Age of Sail](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [China Festival](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Thai Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Día de Muertos](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip)
+
+### Using full sheets
+
+The [Retro Pixel Icon Set · $2](https://reseorchai.gumroad.com/l/maker-iconset-48?utm_source=github&utm_medium=guide&utm_campaign=iconset) contains 48 designs in Fantasy and Amber. Use its ZIP for Fantasy or pass the extracted `IconSet_amber.png` for Amber. You can also pass both together.
+
+```sh
+python join_icons.py --base "My Game/img/system/IconSet.png" maker-iconset-48.zip --out retro
+```
+
+A full sheet keeps its padding. On a 20-row base the first design lands at 321 because the incoming sheet has an empty slot 0. Use the map to see where each visible icon went.
+
+## File formats and automation
+
+- Standard 512px-wide sheets with 16 columns of 32px squares. The tool caps output height at 8192px. Custom grids need a different layout.
+- Each ZIP uses one `IconSet.png` or, if absent, the PNGs in `sprites/icons/`. Unpack outer bundles first. Choose a single PNG directly if a ZIP contains multiple sheets.
+- For loose icons, pass a folder of 32×32 or 16×16 PNGs. Files load in name order. Small icons scale up with nearest-neighbor sampling.
+- Replace `--out combined` with `--dry-run` for JSON on stdout without creating files. A normal run saves the same map to `ids.json`, including file hashes for the base and output. Source numbers start at 1. Empty cells have no map entry.
+- Each run requires a new destination. To change the selection, rerun from your original base. The tool checks for identical whole inputs within one run. It does not search inside an earlier merge for duplicates.
+
+We tested RPG Maker MV's icon drawing against the original pixels for 64 existing slots and 386 additions. For MZ, check that your [IconSet.png](https://rpgmakerofficial.com/product/MZ_help-en/01_11_01.html) uses the grid above. Our runtime test covered MV only.
+
+Keep the original licence for each asset. Use the combined art in your game according to those terms. Keep merged sheets containing restricted assets out of public repositories.
