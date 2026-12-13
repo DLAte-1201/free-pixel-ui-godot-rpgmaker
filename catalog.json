@@ -1,0 +1,160 @@
+{
+  "publisher": "ReSeorch.AI (Hardcoal Games), South Korea",
+  "contact": "reseorchai@gmail.com",
+  "agent_catalog_mcp": "https://agents.reseorch-ai.com",
+  "bundle": {
+    "name": "World Pixel UI Bundle: 8 Packs + Korean Bonus",
+    "url": "https://dlate-1201.itch.io/world-pixel-ui-bundle",
+    "price_usd": 18,
+    "regular_price_usd": 24,
+    "launch_price_ends": "2027-01-05T23:59:00+09:00"
+  },
+  "samples": [
+    {
+      "id": "retro-pixel-ui",
+      "title": "Retro Pixel UI (free sample)",
+      "engines": [
+        "Any engine (PNG)"
+      ],
+      "files": 36,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/retro-pixel-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/retro-pixel-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by Claude; no image generation model"
+    },
+    {
+      "id": "india-festival-pixel-ui",
+      "title": "India Festival Pixel UI (free sample)",
+      "engines": [
+        "Any engine (PNG)"
+      ],
+      "files": 36,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/india-festival-pixel-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/india-festival-pixel-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by Claude; no image generation model"
+    },
+    {
+      "id": "china-festival-pixel-ui",
+      "title": "China Festival Pixel UI (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV",
+        "Any engine (PNG)"
+      ],
+      "files": 28,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/china-festival-pixel-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/china-festival-pixel-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by Claude; no image generation model"
+    },
+    {
+      "id": "wafu-teahouse-ui",
+      "title": "Wafu Teahouse UI (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV",
+        "Any engine (PNG)"
+      ],
+      "files": 23,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/wafu-teahouse-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/wafu-teahouse-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by OpenAI Codex; no image generation model"
+    },
+    {
+      "id": "thai-night-market-ui",
+      "title": "Thai Night Market UI (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV",
+        "Any engine (PNG)"
+      ],
+      "files": 27,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/thai-night-market-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/thai-night-market-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by OpenAI Codex; no image generation model"
+    },
+    {
+      "id": "indonesia-pasar-malam-ui",
+      "title": "Indonesia Pasar Malam UI (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV",
+        "Any engine (PNG)"
+      ],
+      "files": 27,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/indonesia-pasar-malam-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/indonesia-pasar-malam-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by OpenAI Codex; no image generation model"
+    },
+    {
+      "id": "age-of-sail-pixel-ui",
+      "title": "Age of Sail Pixel UI (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV",
+        "Any engine (PNG)"
+      ],
+      "files": 23,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/age-of-sail-pixel-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/age-of-sail-pixel-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by OpenAI Codex; no image generation model"
+    },
+    {
+      "id": "dia-de-muertos-pixel-ui",
+      "title": "Día de Muertos Pixel UI (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV",
+        "Any engine (PNG)"
+      ],
+      "files": 27,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/dia-de-muertos-pixel-ui",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/dia-de-muertos-pixel-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by OpenAI Codex; no image generation model"
+    },
+    {
+      "id": "retro-pixel-ui-godot",
+      "title": "Retro Pixel UI for Godot 4 (Amber theme + demo) (free sample)",
+      "engines": [
+        "Godot 4.3+"
+      ],
+      "files": 38,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/retro-pixel-ui-godot",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/retro-pixel-ui-godot/retro_pixel_ui_free/LICENSE.txt",
+      "price_usd": 0,
+      "full_version": "https://dlate-1201.itch.io/retro-pixel-ui",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by Claude (art scripts), OpenAI Codex (Godot packaging); no image generation model"
+    },
+    {
+      "id": "rpg-maker-window-skin-green",
+      "title": "RPG Maker Window Skin, Green Terminal (free sample)",
+      "engines": [
+        "RPG Maker MZ/MV"
+      ],
+      "files": 5,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip",
+      "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/rpg-maker-window-skin-green",
+      "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/rpg-maker-window-skin-green/LICENSE.txt",
+      "price_usd": 0,
+      "full_version": "https://reseorchai.gumroad.com/l/maker-window-skins",
+      "made_with": "Python (Pillow) scripts drew every pixel; scripts written by AI (large language models); no image generation model"
+    }
+  ]
+}

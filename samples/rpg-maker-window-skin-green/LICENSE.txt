@@ -1,0 +1,35 @@
+RETRO PIXEL UI FOR MAKER - ASSET LICENCE 1.0
+
+This licence covers the artwork, sheets and documentation in this pack,
+including the free sample. One licence covers one individual or one studio
+or company of any size.
+
+YOU MAY
+- Use the assets in any number of free or commercial games, apps, videos
+  and other projects. Adult (R18) games are allowed.
+- Modify, recolour, redraw, resize and combine them with other assets.
+- Ship original or edited files inside finished games and other finished
+  projects, including HTML/web games where the files are extractable.
+- Share the files privately with team members and contractors working on
+  your project.
+
+No credit, usage report or additional payment is required.
+
+YOU MAY NOT
+- Redistribute, give away, sublicense or resell the assets themselves,
+  even after editing, alone or bundled in packs, templates, themes or
+  starter kits.
+- Offer the files as reusable downloads. A public game source repository
+  may include them only if its licence explicitly excludes these assets
+  from the open licence.
+- Claim authorship of the original artwork.
+
+OWNERSHIP AND WARRANTY
+The seller retains copyright in the assets. Your project belongs to you.
+The pack is provided as is without warranty. The seller accepts no liability
+for damages arising from use to the extent permitted by law.
+
+FONTS
+This licence does not cover fonts. The window preview packs include the
+separate Galmuri notice in OFL.txt. No font files are bundled.
+

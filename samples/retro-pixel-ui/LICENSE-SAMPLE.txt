@@ -1,0 +1,15 @@
+RETRO PIXEL UI PACK FREE SAMPLE - LICENCE
+
+You may use the files in this free sample in any number of free or commercial
+games, apps and videos, modify them, and ship them inside your finished
+projects. No credit is required.
+
+You may not sell, give away or re-upload these files as assets, templates or
+asset packs, changed or unchanged, and you may not claim you made the originals.
+
+The fonts in fonts/ are the Galmuri font family, Copyright (c) 2019-2025 Lee
+Minseo, under the SIL Open Font License 1.1 (fonts/OFL.txt). The OFL applies to
+those files instead of the terms above.
+
+The files are provided "as is", without warranty of any kind.
+Seller: ReSeorch.AI (Hardcoal Games), reseorchai@gmail.com

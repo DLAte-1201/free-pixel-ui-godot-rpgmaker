@@ -1,0 +1,100 @@
+[gd_resource type="Theme" load_steps=15 format=3]
+
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/button_normal.png" id="button_normal"]
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/button_hover.png" id="button_hover"]
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/button_pressed.png" id="button_pressed"]
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/button_disabled.png" id="button_disabled"]
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/button_focus.png" id="button_focus"]
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/checkbox_on.png" id="checkbox_on"]
+[ext_resource type="Texture2D" path="res://addons/retro_pixel_ui_free/sprites/amber/ui/checkbox_off.png" id="checkbox_off"]
+[ext_resource type="FontFile" path="res://addons/retro_pixel_ui_free/fonts/Galmuri11.ttf" id="font"]
+
+[sub_resource type="StyleBoxEmpty" id="empty"]
+
+[sub_resource type="StyleBoxTexture" id="normal"]
+texture = ExtResource("button_normal")
+texture_margin_left = 4.0
+content_margin_left = 8.0
+texture_margin_right = 4.0
+content_margin_right = 8.0
+texture_margin_top = 4.0
+content_margin_top = 3.0
+texture_margin_bottom = 5.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="hover"]
+texture = ExtResource("button_hover")
+texture_margin_left = 4.0
+content_margin_left = 8.0
+texture_margin_right = 4.0
+content_margin_right = 8.0
+texture_margin_top = 4.0
+content_margin_top = 3.0
+texture_margin_bottom = 5.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="pressed"]
+texture = ExtResource("button_pressed")
+texture_margin_left = 4.0
+content_margin_left = 8.0
+texture_margin_right = 4.0
+content_margin_right = 8.0
+texture_margin_top = 4.0
+content_margin_top = 5.0
+texture_margin_bottom = 5.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxTexture" id="disabled"]
+texture = ExtResource("button_disabled")
+texture_margin_left = 4.0
+content_margin_left = 8.0
+texture_margin_right = 4.0
+content_margin_right = 8.0
+texture_margin_top = 4.0
+content_margin_top = 3.0
+texture_margin_bottom = 5.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="focus"]
+texture = ExtResource("button_focus")
+texture_margin_left = 4.0
+texture_margin_right = 4.0
+texture_margin_top = 4.0
+texture_margin_bottom = 5.0
+
+[resource]
+default_font = ExtResource("font")
+default_font_size = 12
+TitleLabel/base_type = &"Label"
+TitleLabel/colors/font_color = Color(1, 0.8863, 0.651, 1)
+Button/colors/font_color = Color(1, 0.6902, 0, 1)
+Button/colors/font_disabled_color = Color(0.6588, 0.3961, 0, 1)
+Button/colors/font_focus_color = Color(1, 0.6902, 0, 1)
+Button/colors/font_hover_color = Color(1, 0.8863, 0.651, 1)
+Button/colors/font_hover_pressed_color = Color(0.0784, 0.0431, 0, 1)
+Button/colors/font_pressed_color = Color(0.0784, 0.0431, 0, 1)
+Button/constants/h_separation = 4
+Button/styles/normal = SubResource("normal")
+Button/styles/hover = SubResource("hover")
+Button/styles/pressed = SubResource("pressed")
+Button/styles/disabled = SubResource("disabled")
+Button/styles/focus = SubResource("focus")
+Button/styles/hover_pressed = SubResource("pressed")
+CheckBox/colors/font_color = Color(1, 0.6902, 0, 1)
+CheckBox/colors/font_disabled_color = Color(0.6588, 0.3961, 0, 1)
+CheckBox/colors/font_focus_color = Color(1, 0.6902, 0, 1)
+CheckBox/colors/font_hover_color = Color(1, 0.8863, 0.651, 1)
+CheckBox/colors/font_hover_pressed_color = Color(1, 0.8863, 0.651, 1)
+CheckBox/colors/font_pressed_color = Color(1, 0.6902, 0, 1)
+CheckBox/constants/h_separation = 4
+CheckBox/styles/normal = SubResource("empty")
+CheckBox/styles/hover = SubResource("empty")
+CheckBox/styles/pressed = SubResource("empty")
+CheckBox/styles/disabled = SubResource("empty")
+CheckBox/styles/focus = SubResource("focus")
+CheckBox/styles/hover_pressed = SubResource("empty")
+Label/colors/font_color = Color(1, 0.6902, 0, 1)
+CheckBox/icons/checked = ExtResource("checkbox_on")
+CheckBox/icons/checked_disabled = ExtResource("checkbox_on")
+CheckBox/icons/unchecked = ExtResource("checkbox_off")
+CheckBox/icons/unchecked_disabled = ExtResource("checkbox_off")
