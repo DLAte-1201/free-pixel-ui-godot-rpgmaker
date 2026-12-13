@@ -1,111 +1,71 @@
-# Free Pixel UI for Godot 4 and RPG Maker MZ/MV
+# Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
-Free samples of ten pixel-art game UI packs: window frames, buttons, dialogue boxes and icons. Use them in free or commercial games, no credit needed.
+[**Godot demo ZIP ↓**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
 
-Every full pack (four palettes, more parts) is on itch.io, and all eight regional packs come in the [World Pixel UI Bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle): $18 until January 5, 2027, 23:59 KST (UTC+9), then $24. Bought separately the eight packs cost $48.
+See how the same inventory looks in a night market, a teahouse and a ship's cabin. Edit the free art and use it in commercial games. No credit required.
 
-## Samples
+| **Indonesia · Pasar Malam** | **Age of Sail · Chart** |
+|:--|:--|
+| [![Pasar Malam window skin running in RPG Maker MV](previews/runtime/pasar-malam.png)](previews/runtime/pasar-malam.png) | [![Chart window skin running in RPG Maker MV](previews/runtime/sail-chart.png)](previews/runtime/sail-chart.png) |
+| [Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | [Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
-### Retro Pixel UI
+## RPG Maker MZ and MV
 
-![Retro Pixel UI](previews/retro-pixel-ui.png)
+[Download the seven skins](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip), back up `img/system/Window.png` in your project, then replace it with one skin's `Window.png`. Restart playtest. Use a neutral window tone (0, 0, 0) for the original colors.
 
-- Engines: Any engine (PNG)
-- Files: [samples/retro-pixel-ui](samples/retro-pixel-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/retro-pixel-ui
+Click a screenshot for the native 816 × 624 view. These are actual RPG Maker MV captures. Each uses the same items, Galmuri11 font and dialogue. The [inventory icons](https://booth.pm/ja/items/9376250) are sold separately. The seven-skin ZIP contains the window sheets and licences.
 
-### India Festival Pixel UI
+| **Wafu Teahouse · Sumi** | **China Festival · Jade** |
+|:--|:--|
+| [![Sumi window skin running in RPG Maker MV](previews/runtime/wafu-sumi.png)](previews/runtime/wafu-sumi.png) | [![Jade window skin running in RPG Maker MV](previews/runtime/china-jade.png)](previews/runtime/china-jade.png) |
+| [Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | [Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
-![India Festival Pixel UI](previews/india-festival-pixel-ui.png)
+| **Día de Muertos · Cempasúchil** | **Thailand · Night Market** |
+|:--|:--|
+| [![Cempasúchil window skin running in RPG Maker MV](previews/runtime/muertos-cempasuchil.png)](previews/runtime/muertos-cempasuchil.png) | [![Night Market window skin running in RPG Maker MV](previews/runtime/thai-night.png)](previews/runtime/thai-night.png) |
+| [Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | [Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Full pack · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
-- Engines: Any engine (PNG)
-- Files: [samples/india-festival-pixel-ui](samples/india-festival-pixel-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/india-festival-pixel-ui
+**Retro · Green Terminal** &nbsp; [Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [Full pack · $3](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Free on BOOTH](https://booth.pm/ja/items/9376281)
 
-### China Festival Pixel UI
+[<img src="previews/runtime/retro-green.png" alt="Green Terminal running in RPG Maker MV" width="408">](previews/runtime/retro-green.png)
 
-![China Festival Pixel UI](previews/china-festival-pixel-ui.png)
+The six regional ZIPs above also include message and name boxes, button states and 12 individual icons each. Green Terminal is a window skin only.
 
-- Engines: RPG Maker MZ/MV, Any engine (PNG)
-- Files: [samples/china-festival-pixel-ui](samples/china-festival-pixel-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/china-festival-pixel-ui
+**BOOTH** &nbsp; [Four retro skins · ¥300](https://booth.pm/ja/items/9376210) · [Wafu Teahouse · ¥500](https://booth.pm/ja/items/9376337) · [48 icons · ¥250](https://booth.pm/ja/items/9376250) · [Dialogue and save UI · ¥500](https://booth.pm/ja/items/9376308)
 
-### Wafu Teahouse UI
+## Godot 4.3+ · Amber CRT
 
-![Wafu Teahouse UI](previews/wafu-teahouse-ui.png)
+[**Download the runnable project**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) · [Add-on only](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip) · [Source files](samples/retro-pixel-ui-godot) · [Full pack · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-- Engines: RPG Maker MZ/MV, Any engine (PNG)
-- Files: [samples/wafu-teahouse-ui](samples/wafu-teahouse-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/wafu-teahouse-ui
+[<img src="previews/runtime/amber.png" alt="Amber CRT controls rendered by Godot, with English, Korean and Japanese text" width="480">](previews/runtime/amber.png)
 
-### Thai Night Market UI
+Unzip the project, import `project.godot` in Godot and press **F5**. Try the Music and Subtitles checkboxes.
 
-![Thai Night Market UI](previews/thai-night-market-ui.png)
+To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into its `addons` folder. Assign `amber.tres` to a parent Control's Theme property. No plugin is required.
 
-- Engines: RPG Maker MZ/MV, Any engine (PNG)
-- Files: [samples/thai-night-market-ui](samples/thai-night-market-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/thai-night-market-ui
+## PNGs for any engine
 
-### Indonesia Pasar Malam UI
+| Sample | Free files | Download | More palettes |
+|:--|:--|:--|:--|
+| [Retro Pixel UI](samples/retro-pixel-ui) | 16 icons, 11 controls, two cursors and Galmuri11 | [Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
+| [India Festival](samples/india-festival-pixel-ui) | 12 icons, 11 controls, two cursors and Gaju's four idle frames | [Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
-![Indonesia Pasar Malam UI](previews/indonesia-pasar-malam-ui.png)
+## World Pixel UI Bundle
 
-- Engines: RPG Maker MZ/MV, Any engine (PNG)
-- Files: [samples/indonesia-pasar-malam-ui](samples/indonesia-pasar-malam-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/indonesia-pasar-malam-ui
+[**Eight full packs and the Korean Dancheong bonus on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the trailer](https://www.youtube.com/watch?v=FpSDuiQ00GE)
 
-### Age of Sail Pixel UI
+**$18 through January 5, 2027 at 23:59 KST (UTC+9), then $24**. Bought individually, the eight packs cost $48. Each has four palettes. The exclusive Korean bonus includes two palettes, hanok lattice frames, 24 icons and a tiger. The Retro RPG Maker products on BOOTH are sold separately.
 
-![Age of Sail Pixel UI](previews/age-of-sail-pixel-ui.png)
+[![Eight full packs and the Korean Dancheong bonus](previews/world-pixel-ui.png)](https://www.youtube.com/watch?v=FpSDuiQ00GE)
 
-- Engines: RPG Maker MZ/MV, Any engine (PNG)
-- Files: [samples/age-of-sail-pixel-ui](samples/age-of-sail-pixel-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/age-of-sail-pixel-ui
+## Files and licence
 
-### Día de Muertos Pixel UI
+[All ten original ZIPs](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0) · [Machine-readable catalog](catalog.json) · [Product API](https://agents.reseorch-ai.com/api/products)
 
-![Día de Muertos Pixel UI](previews/dia-de-muertos-pixel-ui.png)
+Each sample has its own licence. You can modify the files and ship them inside finished games, apps and videos. You cannot redistribute or sell the source assets as a pack, even after editing. Bundled Galmuri fonts have their own SIL Open Font License 1.1 notices.
 
-- Engines: RPG Maker MZ/MV, Any engine (PNG)
-- Files: [samples/dia-de-muertos-pixel-ui](samples/dia-de-muertos-pixel-ui)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip
-- Full version: https://dlate-1201.itch.io/dia-de-muertos-pixel-ui
+The catalog lists engine compatibility, direct downloads, SHA-256 checksums, licence text, install paths and store links.
 
-### Retro Pixel UI for Godot 4 (Amber theme + demo)
+Claude and OpenAI Codex helped write the Python scripts that drew the pixel art and assembled the samples. The runtime screenshots come from Godot and RPG Maker MV. No image generation model was used.
 
-![Retro Pixel UI for Godot 4 (Amber theme + demo)](previews/retro-pixel-ui-godot.png)
-
-- Engines: Godot 4.3+
-- Files: [samples/retro-pixel-ui-godot](samples/retro-pixel-ui-godot)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip
-- Full version: https://dlate-1201.itch.io/retro-pixel-ui
-
-### RPG Maker Window Skin, Green Terminal
-
-![RPG Maker Window Skin, Green Terminal](previews/rpg-maker-window-skin-green.png)
-
-- Engines: RPG Maker MZ/MV
-- Files: [samples/rpg-maker-window-skin-green](samples/rpg-maker-window-skin-green)
-- ZIP: https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip
-- Full version: https://reseorchai.gumroad.com/l/maker-window-skins
-
-## Download
-
-Each sample is a ZIP on the [v1.0.0 release](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0), or browse the files in `samples/`. `catalog.json` lists every sample with its direct download link, engines, licence file and full version, for tools and AI agents. Our agent catalog is at https://agents.reseorch-ai.com.
-
-## Licence
-
-Each sample folder has its own LICENSE file. In short: use the files in any number of free or commercial games, apps and videos, modify them and ship them inside your finished projects, no credit needed. Do not sell, give away or re-upload the files as assets, templates or asset packs, changed or unchanged. Forks inside GitHub are allowed by GitHub's Terms of Service; uploading the files anywhere else is not. Bundled Galmuri fonts are under the SIL Open Font License 1.1.
-
-## How it was made
-
-Python (Pillow) scripts drew every pixel. The scripts were written by AI (Claude or OpenAI Codex; each sample's README says which). No image generation model was used.
-
-ReSeorch.AI (Hardcoal Games), South Korea. reseorchai@gmail.com
+ReSeorch.AI (Hardcoal Games), South Korea · reseorchai@gmail.com
