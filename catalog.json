@@ -353,6 +353,39 @@
       }
     }
   ],
+  "icon_sheet": {
+    "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip",
+    "sha256": "10ac79a10c9839d3c10c36c15771e6c42992cd2fa39ff948afa2f0e00173a558",
+    "bytes": 24640,
+    "price_usd": 0,
+    "file": "IconSet.png",
+    "index": "icons.csv",
+    "sheet_sha256": "ffd51dda8b486257793b8c3c7666385bc8862ff49cc11c64c03ba84a7e61a8ec",
+    "count": 100,
+    "cell_px": 32,
+    "columns": 16,
+    "width": 512,
+    "height": 224,
+    "first_id": 1,
+    "last_id": 100,
+    "empty_id": 0,
+    "guide_url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/ICONSET.md",
+    "install": "For a new project, back up img/system/IconSet.png first. For an existing game, append the ZIP to a copy with the local tool to preserve IDs.",
+    "runtime_tested": [
+      "RPG Maker MV"
+    ],
+    "licence_directory": "licences/",
+    "sample_ids": [
+      "wafu-teahouse-ui",
+      "age-of-sail-pixel-ui",
+      "china-festival-pixel-ui",
+      "thai-night-market-ui",
+      "indonesia-pasar-malam-ui",
+      "dia-de-muertos-pixel-ui",
+      "india-festival-pixel-ui",
+      "retro-pixel-ui"
+    ]
+  },
   "comparison": {
     "index": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/compare.json",
     "godot": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/GODOT.md",

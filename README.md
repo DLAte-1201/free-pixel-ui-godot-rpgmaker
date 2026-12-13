@@ -1,6 +1,6 @@
 # Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
-[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
+[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
 
 Edit the free art and use it in commercial games. No credit required.
 
@@ -15,7 +15,7 @@ Chart and Sumi use an opaque window and no text outline in these captures. [See 
 
 ## RPG Maker MZ and MV
 
-**[Add icons without changing existing IDs](ICONSET.md)** · Try 72 free icons. The local tool builds a copy of `IconSet.png` and a list of the new numbers in CSV and JSON.
+**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Includes a ready-to-use `IconSet.png` and a CSV index. Already have items in your game? [Add the icons without changing existing IDs](ICONSET.md).
 
 [Download the seven skins](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip), back up `img/system/Window.png` in your project, then replace it with one skin's `Window.png`. Restart playtest. Use a neutral window tone (0, 0, 0) for the original colors.
 
