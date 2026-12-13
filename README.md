@@ -15,6 +15,8 @@ Chart and Sumi use an opaque window and no text outline in these captures. [See 
 
 ## RPG Maker MZ and MV
 
+**[Add icons without changing existing IDs](ICONSET.md)** · Try 72 free icons. The local tool builds a copy of `IconSet.png` and a list of the new numbers in CSV and JSON.
+
 [Download the seven skins](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip), back up `img/system/Window.png` in your project, then replace it with one skin's `Window.png`. Restart playtest. Use a neutral window tone (0, 0, 0) for the original colors.
 
 Click a screenshot for the native 816 × 624 view. These are actual RPG Maker MV captures. Each uses the same items, Galmuri11 font and dialogue. The [inventory icons](https://booth.pm/ja/items/9376250) are sold separately. The seven-skin ZIP contains the window sheets and licences.
