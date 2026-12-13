@@ -1,6 +1,6 @@
 # Godot · 34 pixel themes in one control test
 
-[**Run the free Amber CRT demo**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) · [RPG Maker skins](RPG-MAKER.md) · [All samples](README.md)
+[**Run the free Amber CRT demo**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [RPG Maker skins](RPG-MAKER.md) · [All samples](README.md)
 
 Eight packs with four themes each, plus Hanji and Dancheong. Each individual pack costs $6. The launch price runs through January 5, 2027 at 23:59 KST. The regular price is $24.
 
@@ -40,7 +40,7 @@ Install under `res://sail_ui/`.
 
 ## Retro Pixel UI
 
-[Free Amber demo](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free Amber demo](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 Install under `res://retro_ui/`.
 

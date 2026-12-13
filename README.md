@@ -1,6 +1,6 @@
 # Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
-[**Godot demo ZIP ↓**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
+[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
 
 Edit the free art and use it in commercial games. No credit required.
 
@@ -15,7 +15,7 @@ Chart and Sumi use an opaque window and no text outline in these captures. [See 
 
 ## RPG Maker MZ and MV
 
-[Download the seven skins](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip), back up `img/system/Window.png` in your project, then replace it with one skin's `Window.png`. Restart playtest. Use a neutral window tone (0, 0, 0) for the original colors.
+[Download the seven skins](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip), back up `img/system/Window.png` in your project, then replace it with one skin's `Window.png`. Restart playtest. Use a neutral window tone (0, 0, 0) for the original colors.
 
 Click a screenshot for the native 816 × 624 view. These are actual RPG Maker MV captures. Each uses the same items, Galmuri11 font and dialogue. The [inventory icons](https://booth.pm/ja/items/9376250) are sold separately. The seven-skin ZIP contains the window sheets and licences.
 
@@ -39,7 +39,7 @@ The six regional ZIPs above also include message and name boxes, button states a
 
 ## Godot 4.3+ · Amber CRT
 
-[**Download the runnable project**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) · [Add-on only](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip) · [Source files](samples/retro-pixel-ui-godot) · [Full pack · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[**Download the runnable project**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Add-on only](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip) · [Source files](samples/retro-pixel-ui-godot) · [Full pack · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 [<img src="previews/runtime/amber.png" alt="Amber CRT controls rendered by Godot, with English, Korean and Japanese text" width="480">](previews/runtime/amber.png)
 
@@ -65,6 +65,8 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 [![Eight full packs and the Korean Dancheong bonus](previews/world-pixel-ui.png)](https://www.youtube.com/watch?v=FpSDuiQ00GE)
 
 ## Files and licence
+
+If the release download fails, use the identical [Godot demo](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/amber-godot-project.zip) or [seven skins](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip) from this repository.
 
 [All ten original ZIPs](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0) · [Machine-readable catalog](catalog.json) · [Product API](https://agents.reseorch-ai.com/api/products)
 
