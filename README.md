@@ -6,6 +6,8 @@ Edit the free art and use it in commercial games. No credit required.
 
 **Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Compare prices](#compare-prices) · [Palette index](compare.json)
 
+**Streaming your game?** [Free OBS graphics and Yun emotes for Twitch and Discord](BOOTH.md) · [BOOTH prices in yen](booth.json)
+
 | **Indonesia · Pasar Malam** | **Age of Sail · Chart** |
 |:--|:--|
 | [![Pasar Malam window skin running in RPG Maker MV](previews/runtime/pasar-malam.png)](previews/runtime/pasar-malam.png) | [![Chart window skin running in RPG Maker MV](previews/compare/light/sail-chart.png)](previews/compare/light/sail-chart.png) |

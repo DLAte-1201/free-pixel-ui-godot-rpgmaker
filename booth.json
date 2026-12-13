@@ -1,0 +1,130 @@
+{
+  "store": "Hardcoal Games",
+  "currency": "JPY",
+  "guide_url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/BOOTH.md",
+  "starter": {
+    "download_zip": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip",
+    "price_jpy": 0,
+    "bytes": 65629,
+    "sha256": "832a07cd00e3fdb28c59fbc7510bb88b156c0030b5961465065ba4c650a71147",
+    "sample_ids": [
+      "9379037",
+      "9379515"
+    ]
+  },
+  "products": [
+    {
+      "id": "9379037",
+      "category": "overlays",
+      "title": "ピクセル配信オーバーレイ 無料サンプル",
+      "contents": "Retro Fantasy · 3 starting screens and one 16:9 webcam frame",
+      "url": "https://booth.pm/ja/items/9379037",
+      "price_jpy": 0
+    },
+    {
+      "id": "9378992",
+      "category": "overlays",
+      "title": "Retro ピクセル配信オーバーレイ",
+      "contents": "Retro · 4 palettes, 76 PNGs",
+      "url": "https://booth.pm/ja/items/9378992",
+      "price_jpy": 600
+    },
+    {
+      "id": "9378958",
+      "category": "overlays",
+      "title": "Wafu Teahouse 和風ピクセル配信オーバーレイ",
+      "contents": "Wafu Teahouse · 4 palettes, 76 PNGs",
+      "url": "https://booth.pm/ja/items/9378958",
+      "price_jpy": 600
+    },
+    {
+      "id": "9379018",
+      "category": "overlays",
+      "title": "ピクセル配信オーバーレイ 2スタイルセット（和風＋Retro）",
+      "contents": "Retro + Wafu Teahouse · 152 PNGs",
+      "url": "https://booth.pm/ja/items/9379018",
+      "price_jpy": 1000
+    },
+    {
+      "id": "9379515",
+      "category": "emotes",
+      "title": "ピクセルマスコット・エモート 無料サンプル（Yun）",
+      "contents": "Yun · hype and GG for Twitch and Discord",
+      "url": "https://booth.pm/ja/items/9379515",
+      "price_jpy": 0
+    },
+    {
+      "id": "9379443",
+      "category": "emotes",
+      "title": "ピクセルマスコット・エモート（5種類のマスコット）",
+      "contents": "Each mascot includes 8 reactions and 3 badge designs",
+      "url": "https://booth.pm/ja/items/9379443",
+      "variants": [
+        {
+          "name": "Yun",
+          "price_jpy": 400
+        },
+        {
+          "name": "Gaju",
+          "price_jpy": 400
+        },
+        {
+          "name": "Mali",
+          "price_jpy": 400
+        },
+        {
+          "name": "Pip",
+          "price_jpy": 400
+        },
+        {
+          "name": "Luz",
+          "price_jpy": 400
+        },
+        {
+          "name": "全5種セット",
+          "price_jpy": 1200
+        }
+      ]
+    },
+    {
+      "id": "9376281",
+      "category": "game-ui",
+      "title": "無料：RPGツクールMZ / MV 用 レトロピクセル ウィンドウスキン (Green Terminal)",
+      "contents": "Green Terminal · RPG Maker MZ/MV",
+      "url": "https://booth.pm/ja/items/9376281",
+      "price_jpy": 0
+    },
+    {
+      "id": "9376210",
+      "category": "game-ui",
+      "title": "RPGツクールMZ / MV および WOLF RPGエディター（ウディタ）用 レトロピクセル ウィンドウスキン (4色)",
+      "contents": "4 window skins · RPG Maker MZ/MV and WOLF parts",
+      "url": "https://booth.pm/ja/items/9376210",
+      "price_jpy": 300
+    },
+    {
+      "id": "9376250",
+      "category": "game-ui",
+      "title": "RPGツクールMZ / MV 用 レトロピクセル アイコンセット (48アイコン)",
+      "contents": "48 icons · RPG Maker MZ/MV",
+      "url": "https://booth.pm/ja/items/9376250",
+      "price_jpy": 250
+    },
+    {
+      "id": "9376308",
+      "category": "game-ui",
+      "title": "RPGツクールMZ / MV 用 レトロなドット絵の会話・セーブUI (4色)",
+      "contents": "Dialogue and save graphics · supply the event or plugin logic",
+      "url": "https://booth.pm/ja/items/9376308",
+      "price_jpy": 500
+    },
+    {
+      "id": "9376337",
+      "category": "game-ui",
+      "title": "Wafu Teahouse | RPGツクールMZ / MV および Godot 4 用 和風ドット絵UI",
+      "contents": "Wafu Teahouse game UI · RPG Maker MZ/MV and Godot 4",
+      "url": "https://booth.pm/ja/items/9376337",
+      "price_jpy": 500
+    }
+  ]
+}
