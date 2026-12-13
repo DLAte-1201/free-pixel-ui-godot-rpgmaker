@@ -352,5 +352,10 @@
         "plugin_required": false
       }
     }
-  ]
+  ],
+  "comparison": {
+    "index": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/compare.json",
+    "godot": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/GODOT.md",
+    "rpg_maker": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/RPG-MAKER.md"
+  }
 }
