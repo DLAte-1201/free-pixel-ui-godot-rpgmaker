@@ -4,7 +4,7 @@
 
 Edit the free art and use it in commercial games. No credit required.
 
-**Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Palette index](compare.json)
+**Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Compare prices](#compare-prices) · [Palette index](compare.json)
 
 | **Indonesia · Pasar Malam** | **Age of Sail · Chart** |
 |:--|:--|
@@ -63,6 +63,21 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 **$18 through January 5, 2027 at 23:59 KST (UTC+9), then $24**. Bought individually, the eight packs cost $48. Each has four palettes. The exclusive Korean bonus includes two palettes, hanok lattice frames, 24 icons and a tiger. The Retro RPG Maker products on BOOTH are sold separately.
 
 [![Eight full packs and the Korean Dancheong bonus](previews/world-pixel-ui.png)](https://www.youtube.com/watch?v=FpSDuiQ00GE)
+
+## Compare prices
+
+Sumi and Chart are both free as RPG Maker window skins. Their complete Godot themes come in two separate packs.
+
+| Engine | Palettes | Files or packs you need | USD before tax | Quote |
+|:--|:--|:--|--:|:--|
+| RPG Maker | Sumi + Chart | [Free skins ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) | $0 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Sumi,Chart) |
+| Godot | Sumi + Chart | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) + [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=godot&palettes=Sumi,Chart) |
+| RPG Maker | Shu + Sakura | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) includes both | $6 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Shu,Sakura) |
+| RPG Maker | Hanji + Ice | [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) + [Retro skins](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $21 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
+
+For a custom quote, open a JSON link and replace the names after `palettes=` with comma-separated names from the [palette index](compare.json). Each required pack counts once. The quote includes free matches and checks the bundle price.
+
+MCP clients can connect to `https://agents.reseorch-ai.com/mcp` and use `pixel_ui_samples` for free downloads or `compare_pixel_ui` for quotes. Both work without signing in or placing an order. [Server card](https://agents.reseorch-ai.com/mcp/server-card) · [OpenAPI](https://agents.reseorch-ai.com/openapi.json)
 
 ## Files and licence
 

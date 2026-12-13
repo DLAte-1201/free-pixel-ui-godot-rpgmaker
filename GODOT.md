@@ -1,6 +1,6 @@
 # Godot · 34 pixel themes in one control test
 
-[**Run the free Amber CRT demo**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [RPG Maker skins](RPG-MAKER.md) · [All samples](README.md)
+[**Run the free Amber CRT demo**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Compare prices](README.md#compare-prices) · [RPG Maker skins](RPG-MAKER.md) · [All samples](README.md)
 
 Eight packs with four themes each, plus Hanji and Dancheong. Each individual pack costs $6. The launch price runs through January 5, 2027 at 23:59 KST. The regular price is $24.
 
