@@ -1,8 +1,8 @@
 # Free pixel hotbars for Godot 4
 
-[![Six inventory slots in Godot. The selection moves across a ship's supplies, a Thai night market, a Japanese teahouse and a retro menu.](previews/runtime/godot-hotbars.gif)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-hotbars-godot.zip)
+[![Six inventory slots in Godot. The selection moves across a ship's supplies, a Thai night market, a Japanese teahouse and a retro menu.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[Download the four Godot scenes](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-hotbars-godot.zip)** · [Pick your own icons](#make-your-own-bar) · [Browse all 100](ICONS.md)
+**[Download the four Godot scenes](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Pick your own icons](#make-your-own-bar) · [Browse all 100](ICONS.md)
 
 Unzip the project, import `project.godot` and press **F5**. Click a slot, move with the arrow keys, then press Space or Enter. The gold border marks your selection. Your game decides what a selected item does.
 
@@ -21,7 +21,7 @@ The sample project runs without plugins or scripts. We recorded the 24 selection
 
 ## Make your own bar
 
-**[Get the offline picker](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-ui-icons.zip)** with the 100 original free PNGs and their licenses. Unzip it, open the `pixel-ui-icons` folder and run these commands with Python 3.10 or later. No Python packages, game account or online service needed.
+**[Get the offline picker](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)** with the 100 original free PNGs and their licenses. Unzip it, open the `pixel-ui-icons` folder and run these commands with Python 3.10 or later. No Python packages, game account or online service needed.
 
 ```sh
 python scripts/pick.py --list
