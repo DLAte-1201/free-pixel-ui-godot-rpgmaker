@@ -16,6 +16,14 @@
         "bokjumeoni",
         "moon_jar",
         "persimmon"
+      ],
+      "free_sample": null,
+      "full_pack_only_icons": [
+        "songpyeon",
+        "plum_blossom",
+        "bokjumeoni",
+        "moon_jar",
+        "persimmon"
       ]
     },
     {
@@ -29,6 +37,23 @@
       "icons": [
         "pinisi",
         "chili",
+        "kopi_tubruk",
+        "rambutan",
+        "shell"
+      ],
+      "free_sample": {
+        "id": "indonesia-pasar-malam-ui",
+        "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip",
+        "sha256": "d37a32322adf86fac09a6358e3ccb553e6d54c9c08fbd9f6d74929d1aed56aff",
+        "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt",
+        "icon_count": 12,
+        "mascot_frames": 4,
+        "preview_icons": [
+          "pinisi",
+          "chili"
+        ]
+      },
+      "full_pack_only_icons": [
         "kopi_tubruk",
         "rambutan",
         "shell"
@@ -48,6 +73,23 @@
         "guitar",
         "pan_de_muerto",
         "candle"
+      ],
+      "free_sample": {
+        "id": "dia-de-muertos-pixel-ui",
+        "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip",
+        "sha256": "f5ba083fea65f98f4daf398a74093533ce5067879886ba8475a0e6a964a98f42",
+        "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt",
+        "icon_count": 12,
+        "mascot_frames": 4,
+        "preview_icons": [
+          "marigold",
+          "guitar",
+          "pan_de_muerto",
+          "candle"
+        ]
+      },
+      "full_pack_only_icons": [
+        "sugar_skull_teal"
       ]
     },
     {
@@ -64,6 +106,23 @@
         "dragon_fruit",
         "pad_thai",
         "tuk_tuk"
+      ],
+      "free_sample": {
+        "id": "thai-night-market-ui",
+        "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip",
+        "sha256": "8948c99a9f293a67eddf58ef4124363152be6fda8727576ef6043f17bbe8151b",
+        "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt",
+        "icon_count": 12,
+        "mascot_frames": 4,
+        "preview_icons": [
+          "thai_iced_tea",
+          "mango_sticky_rice",
+          "pad_thai",
+          "tuk_tuk"
+        ]
+      },
+      "full_pack_only_icons": [
+        "dragon_fruit"
       ]
     }
   ],
