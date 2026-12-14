@@ -4,6 +4,16 @@
 
 The ZIP contains `IconSet.png`, a CSV index and the licences for eight free samples. The first slot is empty. IDs 1–100 each contain a different icon. Use them in commercial games without credit.
 
+## Find one picture
+
+[**See all 100 icons with their numbers**](pixel-icon-guide.pdf) · [Download the one-page PDF](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf)
+
+Open the PDF in a reader and select a picture to download its original PNG. The Indian and retro originals are 16 × 16. The other six sets are 32 × 32. Each row links to the licence for that set.
+
+For JSON results, search by [food](https://agents.reseorch-ai.com/api/products?q=food%20icons&max_usd=0), [Mexican sugar skull](https://agents.reseorch-ai.com/api/products?q=Mexican%20sugar%20skull&max_usd=0) or [icon 32](https://agents.reseorch-ai.com/api/products?q=icon%2032&max_usd=0). Each result in `icon_matches` has the original PNG URL, file size, checksum, licence and standalone sheet ID.
+
+## Use the sheet
+
 **Starting with an empty database?** Back up `img/system/IconSet.png`, put the new sheet there and restart playtest. You can use the prebuilt sheet without installing anything.
 
 **Already using icons?** Keep your existing sheet. Save the [Python tool](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/join_icons.py) beside the ZIP. Use Python 3.10 or newer. Change the first path to point to your game.
