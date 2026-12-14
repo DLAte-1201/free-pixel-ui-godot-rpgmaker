@@ -31,7 +31,17 @@
       "bytes": 840802,
       "main_scene": "res://addons/retro_pixel_ui_free/demo.tscn",
       "entry": "project.godot",
-      "sample_id": "retro-pixel-ui-godot"
+      "sample_id": "retro-pixel-ui-godot",
+      "release_url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip",
+      "interaction_preview": {
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/runtime/amber-controls.gif",
+        "engine": "Godot 4.7.2",
+        "sha256": "bbde28313ad2da217290f973e764a85c83b8e2740df5a78ca8903b36decb58a7",
+        "source_sha256": "77d7ce3333e1377038dda2b288a9b604fe7496a6cd6364d901b350bba84b3fda",
+        "duration_ms": 4900,
+        "input": "scripted viewport clicks",
+        "scripts_in_project": false
+      }
     },
     "rpg_maker": {
       "download_zip": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/seven-window-skins.zip",
