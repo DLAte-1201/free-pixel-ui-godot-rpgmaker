@@ -2,9 +2,11 @@
 
 [**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) &nbsp; · &nbsp; [69 free PNGs](PARTS.md) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
 
-**[Pick a dialogue box, nameplate, button or cursor by picture](PARTS.md)** and save the original PNG. You can edit the free art and use it in commercial games. No credit required. [Browse folders](samples).
+[<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
 
-[**Find an icon by picture or number (PDF)**](pixel-icon-guide.pdf) · [Download the clickable guide](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf). Select any of the 100 drawings in your PDF reader to get its original PNG.
+[**Pick a single icon from all 100**](ICONS.md) · [Printable ID guide](pixel-icon-guide.pdf) · [Watch Island Haul](ICONS.md#island-haul)
+
+**[Pick a dialogue box, nameplate, button or cursor by picture](PARTS.md)** and save the original PNG. You can edit the free art and use it in commercial games. No credit required. [Browse folders](samples).
 
 **Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Compare prices](#compare-prices) · [Palette index](compare.json)
 

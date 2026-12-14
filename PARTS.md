@@ -2,7 +2,7 @@
 
 Click any picture to open its original PNG, then save it. Each free ZIP includes the licence. You can edit this art and ship it in commercial games without credit. Do not redistribute it as assets.
 
-[Dialogue boxes](#dialogue-boxes) · [Nine-slice frames](#nine-slice-frames) · [Controls and cursors](#controls-and-cursors) · [Window skins](#window-skins) · [100 more icons](pixel-icon-guide.pdf)
+[Dialogue boxes](#dialogue-boxes) · [Nine-slice frames](#nine-slice-frames) · [Controls and cursors](#controls-and-cursors) · [Window skins](#window-skins) · [100 more icons](ICONS.md)
 
 ## Dialogue boxes
 
