@@ -1,6 +1,6 @@
 # Keep lanterns round in RPG Maker MV
 
-[**Download Window Fit for MV**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip) · [ZIP mirror](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-Fit-MV.zip) · [Watch the 9.6s clip](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4) · [Read the plugin](HardcoalWindowFit.js)
+[**Compare four skins in your browser**](https://reseorch-ai.com/window-fit/) · [**Download Window Fit for MV**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip) · [ZIP mirror](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-Fit-MV.zip) · [Watch the 9.6s clip](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4) · [Read the plugin](HardcoalWindowFit.js)
 
 | MV with the original skin | Same skin with Window Fit |
 |---|---|
