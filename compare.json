@@ -14,6 +14,13 @@
     "paper_preview": {
       "backOpacity": 255,
       "outlineWidth": 0
+    },
+    "window_fit": {
+      "plugin_version": "1.1.0",
+      "engine": "RPG Maker MV",
+      "optional": true,
+      "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip",
+      "paid_art_included": false
     }
   },
   "packs": {
@@ -220,7 +227,8 @@
           },
           "rpg-maker": {
             "window": "thai-night-market-ui-4-palettes/parts/floating_market/img/system/Window.png",
-            "preview": "previews/compare/mv/thai-floating_market.png"
+            "preview": "previews/compare/mv/thai-floating_market.png",
+            "window_fit_preview": "previews/compare/fit/thai-floating_market.png"
           }
         },
         "jasmine_leaf": {
@@ -231,7 +239,8 @@
           },
           "rpg-maker": {
             "window": "thai-night-market-ui-4-palettes/parts/jasmine_leaf/img/system/Window.png",
-            "preview": "previews/compare/mv/thai-jasmine_leaf.png"
+            "preview": "previews/compare/mv/thai-jasmine_leaf.png",
+            "window_fit_preview": "previews/compare/fit/thai-jasmine_leaf.png"
           }
         },
         "night_market": {
@@ -243,7 +252,8 @@
           "rpg-maker": {
             "window": "thai-night-market-ui-4-palettes/parts/night_market/img/system/Window.png",
             "preview": "previews/compare/mv/thai-night_market.png",
-            "same_window_sample_id": "thai-night-market-ui"
+            "same_window_sample_id": "thai-night-market-ui",
+            "window_fit_preview": "previews/compare/fit/thai-night_market.png"
           }
         },
         "songkran": {
@@ -254,7 +264,8 @@
           },
           "rpg-maker": {
             "window": "thai-night-market-ui-4-palettes/parts/songkran/img/system/Window.png",
-            "preview": "previews/compare/mv/thai-songkran.png"
+            "preview": "previews/compare/mv/thai-songkran.png",
+            "window_fit_preview": "previews/compare/fit/thai-songkran.png"
           }
         }
       },
@@ -274,7 +285,8 @@
           },
           "rpg-maker": {
             "window": "indonesia-pasar-malam-ui-4-palettes/parts/pantai/img/system/Window.png",
-            "preview": "previews/compare/mv/indonesia-pantai.png"
+            "preview": "previews/compare/mv/indonesia-pantai.png",
+            "window_fit_preview": "previews/compare/fit/indonesia-pantai.png"
           }
         },
         "pasar_malam": {
@@ -286,7 +298,8 @@
           "rpg-maker": {
             "window": "indonesia-pasar-malam-ui-4-palettes/parts/pasar_malam/img/system/Window.png",
             "preview": "previews/compare/mv/indonesia-pasar_malam.png",
-            "same_window_sample_id": "indonesia-pasar-malam-ui"
+            "same_window_sample_id": "indonesia-pasar-malam-ui",
+            "window_fit_preview": "previews/compare/fit/indonesia-pasar_malam.png"
           }
         },
         "rempah": {
@@ -297,7 +310,8 @@
           },
           "rpg-maker": {
             "window": "indonesia-pasar-malam-ui-4-palettes/parts/rempah/img/system/Window.png",
-            "preview": "previews/compare/mv/indonesia-rempah.png"
+            "preview": "previews/compare/mv/indonesia-rempah.png",
+            "window_fit_preview": "previews/compare/fit/indonesia-rempah.png"
           }
         },
         "sawah": {
@@ -308,7 +322,8 @@
           },
           "rpg-maker": {
             "window": "indonesia-pasar-malam-ui-4-palettes/parts/sawah/img/system/Window.png",
-            "preview": "previews/compare/mv/indonesia-sawah.png"
+            "preview": "previews/compare/mv/indonesia-sawah.png",
+            "window_fit_preview": "previews/compare/fit/indonesia-sawah.png"
           }
         }
       },
@@ -384,7 +399,8 @@
           "rpg-maker": {
             "window": "dia-de-muertos-ui-4-palettes/parts/cempasuchil/img/system/Window.png",
             "preview": "previews/compare/mv/muertos-cempasuchil.png",
-            "same_window_sample_id": "dia-de-muertos-pixel-ui"
+            "same_window_sample_id": "dia-de-muertos-pixel-ui",
+            "window_fit_preview": "previews/compare/fit/muertos-cempasuchil.png"
           }
         },
         "papel": {
@@ -395,7 +411,8 @@
           },
           "rpg-maker": {
             "window": "dia-de-muertos-ui-4-palettes/parts/papel/img/system/Window.png",
-            "preview": "previews/compare/mv/muertos-papel.png"
+            "preview": "previews/compare/mv/muertos-papel.png",
+            "window_fit_preview": "previews/compare/fit/muertos-papel.png"
           }
         },
         "plata": {
@@ -406,7 +423,8 @@
           },
           "rpg-maker": {
             "window": "dia-de-muertos-ui-4-palettes/parts/plata/img/system/Window.png",
-            "preview": "previews/compare/mv/muertos-plata.png"
+            "preview": "previews/compare/mv/muertos-plata.png",
+            "window_fit_preview": "previews/compare/fit/muertos-plata.png"
           }
         },
         "vela": {
@@ -417,7 +435,8 @@
           },
           "rpg-maker": {
             "window": "dia-de-muertos-ui-4-palettes/parts/vela/img/system/Window.png",
-            "preview": "previews/compare/mv/muertos-vela.png"
+            "preview": "previews/compare/mv/muertos-vela.png",
+            "window_fit_preview": "previews/compare/fit/muertos-vela.png"
           }
         }
       },
