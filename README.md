@@ -2,7 +2,7 @@
 
 [**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 free PNGs](PARTS.md)
 
-[**Drag to compare four RPG Maker MV skins**](https://reseorch-ai.com/window-fit/) · [Install Window Fit](mv/README.md) · [Download all seven skins, 100 icons and the optional MV plugin](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip)
+[**Drag to compare four RPG Maker MV skins**](https://reseorch-ai.com/window-fit/) · [Install Window Fit](mv/README.md) · [Download all seven skins, 100 icons and the optional MV plugin](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
 
