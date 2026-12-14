@@ -6,6 +6,8 @@
 
 Unzip, import `project.godot` in Godot 4.3+ and press **F5**. Try ticking **Subtitles** in the sample menu.
 
+Building an inventory? [Try four selectable hotbars](HOTBAR.md) or [make one with your own choice of icons](HOTBAR.md#make-your-own-bar).
+
 ## Use it in your game
 
 Copy `addons/retro_pixel_ui_free` into your project's `addons` folder. Set a parent Control's **Theme** to `amber.tres` and **Texture Filter** to **Nearest**. Button, CheckBox and Label inherit the theme. Use a dark background.
