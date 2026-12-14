@@ -1,6 +1,6 @@
 # RPG Maker · 30 window skins in one inventory
 
-[**Download seven free skins**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [100 free icons](ICONSET.md) · [Compare prices](README.md#compare-prices) · [Godot themes](GODOT.md) · [All samples](README.md)
+[**Download seven free skins**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Dialogue boxes and buttons](PARTS.md) · [100 free icons](ICONSET.md) · [Compare prices](README.md#compare-prices) · [Godot themes](GODOT.md) · [All samples](README.md)
 
 **The bundle contains 26 skins.** Six match the free sheets pixel for pixel. It adds 20 more, including Dancheong and Hanji. The four Retro skins are a separate set. Green Terminal is free.
 
