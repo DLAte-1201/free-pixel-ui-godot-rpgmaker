@@ -2,7 +2,11 @@
 
 [**Download all 14 PNGs**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [OBS graphics](#obs) · [Licences](#licences) · [File index](stream/files.json)
 
-## Yun the dragon
+| [Watch with sound · 12s](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | Yun the dragon |
+| :--: | :-- |
+| <img src="stream/yun-claw.gif" alt="A claw drops Yun on the first try. Five mascots react in chat." width="216"> | The chat uses static PNGs from the five mascot sets. Try Yun’s two free reactions below.<br><br>[**All five mascots · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emotes and 15 subscriber badges<br><br>[Yun alone · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [Buy in yen](https://booth.pm/ja/items/9379443) |
+
+## Yun’s free emotes
 
 Tap a size to open the original transparent PNG. Save the image and add it to your channel or server.
 
@@ -10,8 +14,6 @@ Tap a size to open the original transparent PNG. Save the image and add it to yo
 | :-- | :-- | :-- | :-- | :-- |
 | [![Yun hype](stream/free/yun/twitch/112/yun_hype.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/112/yun_hype.png) | **HYPE** | [28 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/28/yun_hype.png) · [56 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/56/yun_hype.png) · [112 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/112/yun_hype.png) | [128 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/discord/emoji/128/yun_hype.png) | [320 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/discord/stickers/320/yun_hype.png) |
 | [![Yun GG](stream/free/yun/twitch/112/yun_GG.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/112/yun_GG.png) | **GG** | [28 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/28/yun_GG.png) · [56 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/56/yun_GG.png) · [112 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/twitch/112/yun_GG.png) | [128 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/discord/emoji/128/yun_GG.png) | [320 px](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/yun/discord/stickers/320/yun_GG.png) |
-
-[**All five mascots · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · 40 static emotes and 15 subscriber badges. [Yun alone · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [Buy in yen](https://booth.pm/ja/items/9379443)
 
 ## OBS
 
@@ -23,7 +25,7 @@ Tap a size to open the original transparent PNG. Save the image and add it to yo
 
 [**Save the 16∶9 frame**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/retro/webcam-16x9.png). Add the frame as an image source above your camera in OBS. Set the frame at (40, 40) and the 640 × 360 camera feed at (64, 64), both aligned top left.
 
-[Eight overlay palettes on BOOTH](https://booth.pm/ja/items/9379018) · [All stream packs in yen](BOOTH.md)
+[**Eight overlay palettes · $8**](https://reseorchai.gumroad.com/l/pixel-stream-overlays-both?utm_source=github&utm_medium=guide&utm_campaign=pixel_overlays) · 152 static PNGs including chat boxes, alerts and 4∶3 camera frames. [Buy in yen](https://booth.pm/ja/items/9379018) · [All stream packs](BOOTH.md)
 
 ## Licences
 
