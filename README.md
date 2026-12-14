@@ -4,6 +4,8 @@
 
 Edit the free art and use it in commercial games. No credit required.
 
+[**Find an icon by picture or number (PDF)**](pixel-icon-guide.pdf) · [Download the clickable guide](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf). Select any of the 100 drawings in your PDF reader to get its original PNG.
+
 **Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Compare prices](#compare-prices) · [Palette index](compare.json)
 
 **Streaming your game?** [Free OBS graphics and Yun emotes for Twitch and Discord](BOOTH.md) · [BOOTH prices in yen](booth.json)
@@ -59,6 +61,8 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 | [India Festival](samples/india-festival-pixel-ui) | 12 icons, 11 controls, two cursors and Gaju's four idle frames | [Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 
 ## World Pixel UI Bundle
+
+[**Try the free demo**](https://agents.reseorch-ai.com/downloads/world-pixel-ui-demo-godot4-mv-mz.zip) · Open the Amber CRT project in Godot 4.3+ or try six window skins and 100 icons in RPG Maker MV/MZ. Includes the licences and a setup guide.
 
 [26 RPG Maker window skins](RPG-MAKER.md) · Six also appear in the free set. The bundle adds **20 more**. [All 34 Godot themes](GODOT.md) include the two Korean bonus palettes. Retro Pixel UI and India Festival provide Godot themes and PNGs. The four Retro window skins for RPG Maker are separate.
 
