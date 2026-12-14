@@ -1,0 +1,91 @@
+{
+  "loop_length_ms": 9600,
+  "scene_length_ms": 2400,
+  "scenes": [
+    {
+      "start_ms": 0,
+      "mascot": "Tiger",
+      "palette": "Dancheong",
+      "store": "https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=tiger",
+      "price_usd": 18,
+      "bundle_exclusive": true,
+      "icons": [
+        "songpyeon",
+        "plum_blossom",
+        "bokjumeoni",
+        "moon_jar",
+        "persimmon"
+      ]
+    },
+    {
+      "start_ms": 2400,
+      "mascot": "Sea turtle",
+      "palette": "Pasar Malam",
+      "store": "https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=turtle",
+      "price_usd": 6,
+      "bundle_exclusive": false,
+      "icons": [
+        "pinisi",
+        "chili",
+        "kopi_tubruk",
+        "rambutan",
+        "shell"
+      ]
+    },
+    {
+      "start_ms": 4800,
+      "mascot": "Luz",
+      "palette": "Cempasúchil",
+      "store": "https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=luz",
+      "price_usd": 6,
+      "bundle_exclusive": false,
+      "icons": [
+        "sugar_skull_teal",
+        "marigold",
+        "guitar",
+        "pan_de_muerto",
+        "candle"
+      ]
+    },
+    {
+      "start_ms": 7200,
+      "mascot": "Elephant",
+      "palette": "Night Market",
+      "store": "https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant",
+      "price_usd": 6,
+      "bundle_exclusive": false,
+      "icons": [
+        "thai_iced_tea",
+        "mango_sticky_rice",
+        "dragon_fruit",
+        "pad_thai",
+        "tuk_tuk"
+      ]
+    }
+  ],
+  "included_in_full_packs": [
+    "mascot strips",
+    "item icons",
+    "window frames",
+    "slots"
+  ],
+  "preview_only": [
+    "scenery",
+    "music",
+    "selection sequence"
+  ],
+  "files": {
+    "gif": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.gif",
+      "sha256": "7a11968c2a99c2e76b1c891d5ea52c5962d1d32fb2251a30b04fe31040e1d46b",
+      "bytes": 785786,
+      "audio": false
+    },
+    "mp4": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4",
+      "sha256": "96f25008522395bef75328f747d2c1d8065e020ce620eee9b2de7f92c10864d2",
+      "bytes": 785842,
+      "audio": true
+    }
+  }
+}

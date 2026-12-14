@@ -4,7 +4,7 @@
 
 **The bundle contains 26 skins.** Six match the free sheets pixel for pixel. It adds 20 more, including Dancheong and Hanji. The four Retro skins are a separate set. Green Terminal is free.
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
 The launch price runs through January 5, 2027 at 23:59 KST. The regular price is $24.
 
@@ -30,7 +30,7 @@ Six light palettes use custom **paper settings**. [Compare with the default opac
 
 ## Korean Dancheong
 
-Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
 | **Dancheong** | **Hanji** · paper settings |
 |:--|:--|
@@ -136,6 +136,6 @@ MV's dark outline can fill in the gaps between dark letters. The left side uses 
 |:--|:--|
 | ![Porcelain default](previews/compare/mv/china-porcelain.png) | ![Porcelain paper](previews/compare/light/china-porcelain.png) |
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
 
 Screenshots show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.
