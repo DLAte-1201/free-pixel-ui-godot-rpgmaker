@@ -1,0 +1,140 @@
+{
+  "product": "Window Fit for RPG Maker MV",
+  "publisher": "Hardcoal Games (ReSeorch.AI), South Korea",
+  "contact": "reseorchai@gmail.com",
+  "announcement_date_kst": "2026-12-15",
+  "available": true,
+  "canonical": "https://reseorch-ai.com/window-fit/",
+  "press_page": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press",
+  "kit_version": "v1.4.0",
+  "free_kit": {
+    "price_usd": 0,
+    "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip",
+    "sha256": "445384728a17062e055e89548811f44dd11557fff3a46b5de62ec49b400c5fb1",
+    "bytes": 70391,
+    "includes": {
+      "skins": 7,
+      "icons": 100,
+      "optional_mv_plugin": 1
+    },
+    "paid_art_included": false,
+    "licences": "Plugin header for code. Original licence files under Skins/ and Icons/ for art."
+  },
+  "plugin_version": "1.1.0",
+  "tested_runtime": "RPG Maker MV 1.6.1, community-1.3b",
+  "plugin_engine": "RPG Maker MV",
+  "png_compatibility": [
+    "RPG Maker MV",
+    "RPG Maker MZ"
+  ],
+  "paid_art_requires_separate_ownership": true,
+  "optional_packs": [
+    {
+      "name": "Indonesia Pasar Malam UI",
+      "price_usd": 6,
+      "store": "https://dlate-1201.itch.io/indonesia-pasar-malam-ui",
+      "newly_supported": [
+        "Pantai",
+        "Rempah",
+        "Sawah"
+      ]
+    },
+    {
+      "name": "Thai Night Market UI",
+      "price_usd": 6,
+      "store": "https://dlate-1201.itch.io/thai-night-market-ui",
+      "newly_supported": [
+        "Floating Market",
+        "Jasmine Leaf",
+        "Songkran"
+      ]
+    },
+    {
+      "name": "Día de Muertos Pixel UI",
+      "price_usd": 6,
+      "store": "https://dlate-1201.itch.io/dia-de-muertos-pixel-ui",
+      "newly_supported": [
+        "Papel",
+        "Plata",
+        "Vela"
+      ]
+    }
+  ],
+  "primary_clip": {
+    "fps": 20,
+    "frames": 120,
+    "duration_ms": 6000,
+    "audio": false,
+    "top": "Stock RPG Maker MV",
+    "bottom": "Window Fit enabled",
+    "widths_px": [
+      96,
+      100,
+      108,
+      122,
+      142,
+      164,
+      190,
+      216,
+      242,
+      268,
+      290,
+      310,
+      324,
+      332,
+      336
+    ],
+    "source": "Two separate scripted renders using the same public skins and icons. Each icon pair appears when the window has room.",
+    "preview_only": [
+      "width animation",
+      "icon layout"
+    ]
+  },
+  "press_archive": {
+    "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Window-Fit-Press.zip",
+    "sha256": "93aa22fa796e114f046684e211ff9d7cbb2d2f6338d3cbff475d485cfcb80223",
+    "bytes": 1932866,
+    "files": {
+      "Announcement.txt": {
+        "sha256": "5cdae0d48dc2ba580434a7a8827bab7f58e442275962d3a16ceb9cb35f631aa3",
+        "bytes": 1512,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Announcement.txt"
+      },
+      "Captions.txt": {
+        "sha256": "8fdc067ad6e8fb75339c34b5e9028e31c2d191249e0c0eece5d44bfe34ccfb5d",
+        "bytes": 1531,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Captions.txt"
+      },
+      "Jasmine-Leaf-fit.png": {
+        "sha256": "aa59b8f0ef954b25352a2f151f38f79212c1db3f02225d914fece072bbe6e790",
+        "bytes": 93684,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Jasmine-Leaf-fit.png"
+      },
+      "Jasmine-Leaf-stock.png": {
+        "sha256": "243f11c516be8b5c19d75f8ccb11908ae940b0673fba27e83b6daee364816237",
+        "bytes": 104636,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Jasmine-Leaf-stock.png"
+      },
+      "Lanterns-fit.png": {
+        "sha256": "09f02a8c05dbf9045becdcb5247012f2fda96c8f2117222ffc07232ec0bf76a7",
+        "bytes": 58848,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Lanterns-fit.png"
+      },
+      "Lanterns-stock.png": {
+        "sha256": "fccaac05f107c40c2f35d503c82a928b6f0347ccdb0ef5d2c5ad5514dcd381d7",
+        "bytes": 62352,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Lanterns-stock.png"
+      },
+      "Window-widths-MV.gif": {
+        "sha256": "17b153bf156afd7af7ed78d8bfda92e794595a40e622b4966028812a996105ea",
+        "bytes": 1047976,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.gif"
+      },
+      "Window-widths-MV.mp4": {
+        "sha256": "af16d00b0ca757637af8b02df1b90ee15add64ef511f08a35261b2fa3f30c4cc",
+        "bytes": 625965,
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4"
+      }
+    }
+  }
+}

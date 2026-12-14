@@ -6,6 +6,8 @@ Stock MV is on top. Window Fit is below. Both rows use the same PNG, window size
 
 [**Get the free MV kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [Try four skins in your browser](https://reseorch-ai.com/window-fit/) · [Watch the six-second MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
+[Press kit with video, original screenshots and captions](press/)
+
 ## Why the border stretches
 
 The two corners take 24 pixels each. At 96 pixels wide the middle strip fits exactly. At 336 pixels the same 48-pixel strip has to fill 288 pixels. MV stretches it sixfold. Window Fit repeats whole ornaments and leaves the gaps to the rail.
