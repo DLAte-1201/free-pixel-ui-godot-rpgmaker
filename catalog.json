@@ -390,5 +390,16 @@
     "index": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/compare.json",
     "godot": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/GODOT.md",
     "rpg_maker": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/RPG-MAKER.md"
+  },
+  "window_fit_mv": {
+    "manifest": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/kit.json",
+    "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip",
+    "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/mv/README.md",
+    "runtime": "RPG Maker MV 1.6.1",
+    "plugin_version": "1.0.0",
+    "price_usd": 0,
+    "bytes": 67178,
+    "sha256": "003eafebe7928698d3fd9c7d23de873e5462d1212618315447dd5f4a4530b043",
+    "preview": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4"
   }
 }

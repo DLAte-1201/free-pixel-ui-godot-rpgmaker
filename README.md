@@ -2,6 +2,8 @@
 
 [**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 free PNGs](PARTS.md)
 
+[**See the MV lantern fix**](mv/README.md) · [Download all seven skins, 100 icons and the optional MV plugin](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip)
+
 ## World Pixel UI Bundle
 
 [![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
@@ -34,6 +36,10 @@ Each free sample in the table includes a window skin, four mascot frames and 12 
 **Streaming your game?** [Pick a free OBS overlay or a Twitch and Discord emote by size](STREAM.md) · [All 14 PNGs in one ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH prices in yen](BOOTH.md)
 
 ## RPG Maker MZ and MV
+
+[![Seven window skins shown in the same RPG Maker MV inventory](mv/Seven-Windows-MV.gif)](mv/README.md)
+
+**[Window Fit for MV](mv/README.md)** keeps the lanterns and paper flags in shape as the window grows. See the original and fitted frames side by side. The plugin also applies the paper settings for Chart and Sumi.
 
 **[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Includes a ready-to-use `IconSet.png` and a CSV index. Already have items in your game? [Add the icons without changing existing IDs](ICONSET.md).
 

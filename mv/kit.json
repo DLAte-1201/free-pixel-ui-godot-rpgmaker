@@ -1,0 +1,45 @@
+{
+  "name": "Window Fit for RPG Maker MV",
+  "price_usd": 0,
+  "runtime": "RPG Maker MV 1.6.1",
+  "source": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/HardcoalWindowFit.js",
+  "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip",
+  "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-Fit-MV.zip",
+  "release": "v1.3.0",
+  "plugin_version": "1.0.0",
+  "plugin_engine": "RPG Maker MV",
+  "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/mv/README.md",
+  "ornaments": [
+    "muertos-cempasuchil",
+    "pasar-malam",
+    "thai-night"
+  ],
+  "paper": [
+    "sail-chart",
+    "wafu-sumi"
+  ],
+  "standard": [
+    "china-jade",
+    "retro-green"
+  ],
+  "sha256": "003eafebe7928698d3fd9c7d23de873e5462d1212618315447dd5f4a4530b043",
+  "bytes": 67178,
+  "original_zip_sha256": {
+    "seven-window-skins.zip": "2cc4ee9b411dc24baf4e27ed0f7c4de90a26327eae9b29681629e59a5e60012a",
+    "100-free-rpg-maker-icons.zip": "10ac79a10c9839d3c10c36c15771e6c42992cd2fa39ff948afa2f0e00173a558"
+  },
+  "preview": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4",
+  "images": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/media.json",
+  "includes": {
+    "skins": 7,
+    "icons": 100,
+    "optional_mv_plugin": 1
+  },
+  "preview_only": [
+    "Galmuri11 font",
+    "inventory layout",
+    "dialogue",
+    "cursor sequence"
+  ],
+  "licences": "Plugin header for code. Original licence files under Skins/ and Icons/ for art."
+}

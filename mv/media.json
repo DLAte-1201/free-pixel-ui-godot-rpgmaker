@@ -1,0 +1,112 @@
+{
+  "engine": "RPG Maker MV 1.6.1, community-1.3b",
+  "dimensions": [
+    816,
+    624
+  ],
+  "fps": 15,
+  "audio": false,
+  "skin_archive_sha256": "2cc4ee9b411dc24baf4e27ed0f7c4de90a26327eae9b29681629e59a5e60012a",
+  "icon_archive_sha256": "10ac79a10c9839d3c10c36c15771e6c42992cd2fa39ff948afa2f0e00173a558",
+  "plugin_sha256": "207b0193a1324e81866a149fc5ccd8668967607c7581fe967cea9ae1117101ea",
+  "cuts": [
+    {
+      "skin": "sail-chart",
+      "first": 0,
+      "original_start": 23,
+      "original_end": 30,
+      "sheet_sha256": "8bd828c8264f2de7d28eb03450f5f85b65da9544f20cb75d2ca1b0dd56028d47"
+    },
+    {
+      "skin": "china-jade",
+      "first": 8,
+      "original_start": 31,
+      "original_end": 48,
+      "sheet_sha256": "e17007882a3725cf7ea2eb3229693eae68f74752f98787f810f40cca1d8f6c8a"
+    },
+    {
+      "skin": "muertos-cempasuchil",
+      "first": 26,
+      "original_start": 39,
+      "original_end": 59,
+      "sheet_sha256": "4e9bbea19533c0d5269e1b0c23d131c68d8a4507142057ffcdf5c81c839d33d1"
+    },
+    {
+      "skin": "pasar-malam",
+      "first": 47,
+      "original_start": 16,
+      "original_end": 39,
+      "sheet_sha256": "acc577faf33873b9c22439f00110c68cc1e3cb34095f2ff93484db4e6232be3b"
+    },
+    {
+      "skin": "wafu-sumi",
+      "first": 71,
+      "original_start": 37,
+      "original_end": 57,
+      "sheet_sha256": "8e70a5e4d3b586c1b5b55a5cdd35cd5a6c57a55af3dfc836da0747439e95120b"
+    },
+    {
+      "skin": "retro-green",
+      "first": 92,
+      "original_start": 15,
+      "original_end": 38,
+      "sheet_sha256": "f50a4cb52485a42810c4a116ec67b9494a8a141f7dbb505c69052d47682de393"
+    },
+    {
+      "skin": "thai-night",
+      "first": 116,
+      "original_start": 36,
+      "original_end": 56,
+      "sheet_sha256": "efaa7de41b0e4c0646b490ae4f5e828982f1eba9419a92034ff4cf2c7d60f420"
+    },
+    {
+      "skin": "sail-chart",
+      "first": 137,
+      "original_start": 16,
+      "original_end": 22,
+      "sheet_sha256": "8bd828c8264f2de7d28eb03450f5f85b65da9544f20cb75d2ca1b0dd56028d47"
+    }
+  ],
+  "media": {
+    "Chart-fit.png": {
+      "bytes": 81677,
+      "sha256": "afccbc280c5a6a348053b4f9cb74331a21ec5ba10806e2a8f39028668afbbd49"
+    },
+    "Chart-stock.png": {
+      "bytes": 84775,
+      "sha256": "c6a5a630a6b452df339d7350d76afd5857c32bbfb8c537bbd0e70c05a090127c"
+    },
+    "Lanterns-fit.png": {
+      "bytes": 58848,
+      "sha256": "09f02a8c05dbf9045becdcb5247012f2fda96c8f2117222ffc07232ec0bf76a7"
+    },
+    "Lanterns-stock.png": {
+      "bytes": 62352,
+      "sha256": "fccaac05f107c40c2f35d503c82a928b6f0347ccdb0ef5d2c5ad5514dcd381d7"
+    },
+    "Marigold-fit.png": {
+      "bytes": 77924,
+      "sha256": "b3d0d292ff2de6ba7f53a1f8e329ab2a9c8d33dc08c7349774a6502ac4596d79"
+    },
+    "Marigold-stock.png": {
+      "bytes": 81344,
+      "sha256": "57399df6d29d5688c4130c473736aeefdb3a857897bfdc7092489d50c04dfc45"
+    },
+    "Night-fit.png": {
+      "bytes": 56174,
+      "sha256": "dead7d99c6840ea5f4940963824b4d6d1d932b906bd3931920bdbc24b7118bf5"
+    },
+    "Night-stock.png": {
+      "bytes": 58891,
+      "sha256": "d7b68199780a209259aee7d22918f801bdc124eb8c170e160511af26138da379"
+    },
+    "Seven-Windows-MV.gif": {
+      "bytes": 353882,
+      "sha256": "752ba9c14f2df07e12f9526c022bf1c5795c58b130b1715f39f952fdc50f7ee4"
+    },
+    "Seven-Windows-MV.mp4": {
+      "bytes": 792982,
+      "sha256": "42c83aa68f9fcb7504335c93d0a373766d357d87c368f0fa09a77422827e88f7"
+    }
+  }
+}

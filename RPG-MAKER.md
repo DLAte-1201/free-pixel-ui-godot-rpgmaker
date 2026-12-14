@@ -2,6 +2,8 @@
 
 [**Download seven free skins**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Dialogue boxes and buttons](PARTS.md) · [100 free icons](ICONSET.md) · [Compare prices](README.md#compare-prices) · [Godot themes](GODOT.md) · [All samples](README.md)
 
+**[Try Window Fit in MV](mv/README.md)** · Compare the original lanterns with the fitted border. The free kit includes the seven sheets, 100 icons and an optional MV plugin. It also gives the free Chart and Sumi skins the paper settings shown below.
+
 **The bundle contains 26 skins.** Six match the free sheets pixel for pixel. It adds 20 more, including Dancheong and Hanji. The four Retro skins are a separate set. Green Terminal is free.
 
 [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
