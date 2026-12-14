@@ -66,37 +66,43 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 
 [Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Pantai** | **Pasar Malam** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) |
-|:--|:--|
-| [![Pantai in RPG Maker MV](previews/compare/mv/indonesia-pantai.png)](previews/compare/mv/indonesia-pantai.png) | [![Pasar Malam in RPG Maker MV](previews/compare/mv/indonesia-pasar_malam.png)](previews/compare/mv/indonesia-pasar_malam.png) |
+These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** to see each original border without the plugin. The free kit includes one of these four skins.
 
-| **Rempah** | **Sawah** |
+| **Pantai** · [Stock MV](previews/compare/mv/indonesia-pantai.png) | **Pasar Malam** · [Stock MV](previews/compare/mv/indonesia-pasar_malam.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) |
 |:--|:--|
-| [![Rempah in RPG Maker MV](previews/compare/mv/indonesia-rempah.png)](previews/compare/mv/indonesia-rempah.png) | [![Sawah in RPG Maker MV](previews/compare/mv/indonesia-sawah.png)](previews/compare/mv/indonesia-sawah.png) |
+| [![Pantai in RPG Maker MV with Window Fit](previews/compare/fit/indonesia-pantai.png)](previews/compare/fit/indonesia-pantai.png) | [![Pasar Malam in RPG Maker MV with Window Fit](previews/compare/fit/indonesia-pasar_malam.png)](previews/compare/fit/indonesia-pasar_malam.png) |
+
+| **Rempah** · [Stock MV](previews/compare/mv/indonesia-rempah.png) | **Sawah** · [Stock MV](previews/compare/mv/indonesia-sawah.png) |
+|:--|:--|
+| [![Rempah in RPG Maker MV with Window Fit](previews/compare/fit/indonesia-rempah.png)](previews/compare/fit/indonesia-rempah.png) | [![Sawah in RPG Maker MV with Window Fit](previews/compare/fit/indonesia-sawah.png)](previews/compare/fit/indonesia-sawah.png) |
 
 ## Thai Night Market
 
 [Free Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Floating Market** | **Jasmine Leaf** |
-|:--|:--|
-| [![Floating Market in RPG Maker MV](previews/compare/mv/thai-floating_market.png)](previews/compare/mv/thai-floating_market.png) | [![Jasmine Leaf in RPG Maker MV](previews/compare/mv/thai-jasmine_leaf.png)](previews/compare/mv/thai-jasmine_leaf.png) |
+These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** to see each original border without the plugin. The free kit includes one of these four skins.
 
-| **Night Market** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | **Songkran** |
+| **Floating Market** · [Stock MV](previews/compare/mv/thai-floating_market.png) | **Jasmine Leaf** · [Stock MV](previews/compare/mv/thai-jasmine_leaf.png) |
 |:--|:--|
-| [![Night Market in RPG Maker MV](previews/compare/mv/thai-night_market.png)](previews/compare/mv/thai-night_market.png) | [![Songkran in RPG Maker MV](previews/compare/mv/thai-songkran.png)](previews/compare/mv/thai-songkran.png) |
+| [![Floating Market in RPG Maker MV with Window Fit](previews/compare/fit/thai-floating_market.png)](previews/compare/fit/thai-floating_market.png) | [![Jasmine Leaf in RPG Maker MV with Window Fit](previews/compare/fit/thai-jasmine_leaf.png)](previews/compare/fit/thai-jasmine_leaf.png) |
+
+| **Night Market** · [Stock MV](previews/compare/mv/thai-night_market.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | **Songkran** · [Stock MV](previews/compare/mv/thai-songkran.png) |
+|:--|:--|
+| [![Night Market in RPG Maker MV with Window Fit](previews/compare/fit/thai-night_market.png)](previews/compare/fit/thai-night_market.png) | [![Songkran in RPG Maker MV with Window Fit](previews/compare/fit/thai-songkran.png)](previews/compare/fit/thai-songkran.png) |
 
 ## Día de Muertos
 
 [Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Cempasúchil** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | **Papel** |
-|:--|:--|
-| [![Cempasúchil in RPG Maker MV](previews/compare/mv/muertos-cempasuchil.png)](previews/compare/mv/muertos-cempasuchil.png) | [![Papel in RPG Maker MV](previews/compare/mv/muertos-papel.png)](previews/compare/mv/muertos-papel.png) |
+These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** to see each original border without the plugin. The free kit includes one of these four skins.
 
-| **Plata** | **Vela** |
+| **Cempasúchil** · [Stock MV](previews/compare/mv/muertos-cempasuchil.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | **Papel** · [Stock MV](previews/compare/mv/muertos-papel.png) |
 |:--|:--|
-| [![Plata in RPG Maker MV](previews/compare/mv/muertos-plata.png)](previews/compare/mv/muertos-plata.png) | [![Vela in RPG Maker MV](previews/compare/mv/muertos-vela.png)](previews/compare/mv/muertos-vela.png) |
+| [![Cempasúchil in RPG Maker MV with Window Fit](previews/compare/fit/muertos-cempasuchil.png)](previews/compare/fit/muertos-cempasuchil.png) | [![Papel in RPG Maker MV with Window Fit](previews/compare/fit/muertos-papel.png)](previews/compare/fit/muertos-papel.png) |
+
+| **Plata** · [Stock MV](previews/compare/mv/muertos-plata.png) | **Vela** · [Stock MV](previews/compare/mv/muertos-vela.png) |
+|:--|:--|
+| [![Plata in RPG Maker MV with Window Fit](previews/compare/fit/muertos-plata.png)](previews/compare/fit/muertos-plata.png) | [![Vela in RPG Maker MV with Window Fit](previews/compare/fit/muertos-vela.png)](previews/compare/fit/muertos-vela.png) |
 
 ## Retro Window Skins
 

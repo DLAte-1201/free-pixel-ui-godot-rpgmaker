@@ -6,7 +6,7 @@ Stock MV is on top. Window Fit is below. Both rows use the same PNG, window size
 
 [**Get the free MV kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [Try four skins in your browser](https://reseorch-ai.com/window-fit/) · [Watch the six-second MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
-[Press kit with video, original screenshots and captions](press/)
+[Press kit with video, original screenshots and captions](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press#window-fit-for-rpg-maker-mv)
 
 ## Why the border stretches
 
