@@ -6,6 +6,8 @@ The ZIP contains `IconSet.png`, a CSV index and the licences for eight free samp
 
 ## Find one picture
 
+[Look up the free sheet IDs for a list of items](HOTBAR.md#make-your-own-bar) or export matching PNGs. The picker keeps similarly named icons from different themes separate.
+
 [**Pick one of 100 PNGs by picture**](ICONS.md) and save it at its original size.
 
 [**See all 100 icons with their numbers**](pixel-icon-guide.pdf) · [Download the one-page PDF](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf)

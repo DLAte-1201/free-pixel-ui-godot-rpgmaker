@@ -1,2 +1,6 @@
 pixel-icon-guide.pdf binary
 stream/free/** -text
+skills/pixel-ui-icons/** -text
+downloads/pixel-ui-icons.zip binary
+downloads/pixel-hotbars-godot.zip binary
+previews/runtime/godot-hotbars.gif binary

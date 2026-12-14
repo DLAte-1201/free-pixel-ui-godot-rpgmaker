@@ -1,0 +1,63 @@
+# Free pixel hotbars for Godot 4
+
+[![Six inventory slots in Godot. The selection moves across a ship's supplies, a Thai night market, a Japanese teahouse and a retro menu.](previews/runtime/godot-hotbars.gif)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-hotbars-godot.zip)
+
+**[Download the four Godot scenes](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-hotbars-godot.zip)** · [Pick your own icons](#make-your-own-bar) · [Browse all 100](ICONS.md)
+
+Unzip the project, import `project.godot` and press **F5**. Click a slot, move with the arrow keys, then press Space or Enter. The gold border marks your selection. Your game decides what a selected item does.
+
+## Use one in your game
+
+Copy a folder from `ui/panels/` into your Godot project. Open its `Hotbar.tscn` or add it as a child of a Control. Each six-slot bar takes 464 × 86 pixels. Keep its `icons` folder beside it. Every slot is a native Button. Connect its `pressed` signal to your own item logic.
+
+| Folder | Six free icons | Optional full pack |
+|---|---|---|
+| sail | Tall ship, compass, chart, parrot, spyglass, treasure chest | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| thai | Tuk-tuk, mango sticky rice, elephant, basket, boat noodles, iced tea | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| wafu | Paper lantern, bento, koi, lucky cat, teapot, dango | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| retro | Bag, book, chat, clock, coin, flag | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+
+The sample project runs without plugins or scripts. We recorded the 24 selections in Godot 4.7.2 and timed the loop for this page.
+
+## Make your own bar
+
+**[Get the offline picker](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-ui-icons.zip)** with the 100 original free PNGs and their licenses. Unzip it, open the `pixel-ui-icons` folder and run these commands with Python 3.10 or later. No Python packages, game account or online service needed.
+
+```sh
+python scripts/pick.py --list
+python scripts/pick.py --theme sail "tall ship" compass "sea chart" parrot spyglass "treasure chest" --godot --out harbor
+```
+
+The second command creates the bar shown first in the clip. Use one to eight slots. The destination must be new. Omit `--godot` to export just the PNGs, licenses and a JSON index. Each original PNG keeps its 16 × 16 or 32 × 32 resolution.
+
+For **RPG Maker MV and MZ**, read `sheet_id` in `selection.json`. The harbor bar uses IDs **23, 14, 17, 15, 22, 24** on our [free sheet](ICONSET.md). Use the new IDs if you append it to another sheet.
+
+## Does the pack have a whale?
+
+```sh
+python scripts/pick.py --theme sail --show-packs whale
+```
+
+The whale is one of 48 icons in the [US$6 Age of Sail pack](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=example&utm_campaign=pixel_hotbars). The 12 free maritime icons include the ship and parrot. The full pack is also in Part 2 of the [World Pixel UI Bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=example&utm_campaign=pixel_hotbars) as file 07. Buy it only once.
+
+Already own the pack? Supply your original ZIP locally. Substitute its path in this command.
+
+```sh
+python scripts/pick.py --theme sail compass whale parrot --owned "age-of-sail-pixel-ui-4-palettes.zip" --godot --out wharf
+```
+
+The picker recognizes the original individual packs, the full bundle and its two ZIP parts by checksum. Repeat `--owned` for multiple files. Newer or repacked archives may be unrecognized. Free files take priority. For the extra choices, the picker uses one palette per pack. The public download contains no paid icons.
+
+## Use with an assistant
+
+The [Agent Skill](skills/pixel-ui-icons/SKILL.md) uses the same offline picker. With the [skills CLI](https://skills.sh/docs) you can add it to a project.
+
+```sh
+npx skills add DLAte-1201/free-pixel-ui-godot-rpgmaker --skill pixel-ui-icons
+```
+
+> Use $pixel-ui-icons to make a six-slot Godot hotbar with a ship, compass, chart, parrot, spyglass and treasure chest. Use free nautical art, keep this order and put the result in a new folder.
+
+The picker does not send your file names or searches anywhere. Installation through the CLI uses the network. Optional store links include a campaign tag.
+
+ReSeorch.AI sells the full packs. We made the scenes, tools and artwork with AI assistance. You can modify the free art and ship it inside commercial games without credit. The original notices in each folder cover the artwork. Do not resell or redistribute it as an asset pack or template.

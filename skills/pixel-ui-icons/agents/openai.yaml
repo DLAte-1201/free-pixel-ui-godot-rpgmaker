@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel UI Icons"
+  short_description: "Pick inventory PNGs and preview a Godot hotbar"
+  default_prompt: "Use $pixel-ui-icons to find a matching set of free inventory icons, flag missing items and export my selection to a new folder."
