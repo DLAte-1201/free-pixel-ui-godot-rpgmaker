@@ -1,0 +1,267 @@
+{
+  "sheet": "Window.png",
+  "pixel_size": [
+    192,
+    192
+  ],
+  "slots": 32,
+  "normal_index": 0,
+  "system_index": 16,
+  "source": "compare.json",
+  "gallery": "RPG-MAKER.md",
+  "capture_engine": "RPG Maker MV 1.6.1",
+  "scope": "Values sampled from the MV/MZ sheets. Counts compare palettes within one pack.",
+  "packs": {
+    "china": {
+      "name": "China Festival",
+      "in_world_bundle": true,
+      "varying_slots": 32,
+      "shared_slots": 0,
+      "palettes": {
+        "inkwash": {
+          "name": "Ink Wash",
+          "normal": "#1B1B1E",
+          "system": "#C3322B",
+          "mv_capture": "previews/compare/mv/china-inkwash.png"
+        },
+        "jade": {
+          "name": "Jade",
+          "normal": "#F6F1D8",
+          "system": "#F2C443",
+          "mv_capture": "previews/compare/mv/china-jade.png",
+          "free_sample_id": "china-festival-pixel-ui"
+        },
+        "lacquer": {
+          "name": "Lacquer",
+          "normal": "#FFF0D0",
+          "system": "#F5C542",
+          "mv_capture": "previews/compare/mv/china-lacquer.png"
+        },
+        "porcelain": {
+          "name": "Porcelain",
+          "normal": "#0E1A3A",
+          "system": "#3A62C0",
+          "mv_capture": "previews/compare/mv/china-porcelain.png"
+        }
+      }
+    },
+    "wafu": {
+      "name": "Wafu Teahouse",
+      "in_world_bundle": true,
+      "varying_slots": 21,
+      "shared_slots": 11,
+      "palettes": {
+        "ai": {
+          "name": "Ai",
+          "normal": "#FFF5DB",
+          "system": "#FFD47C",
+          "mv_capture": "previews/compare/mv/wafu-ai.png"
+        },
+        "sakura": {
+          "name": "Sakura",
+          "normal": "#502436",
+          "system": "#982C4D",
+          "mv_capture": "previews/compare/mv/wafu-sakura.png"
+        },
+        "shu": {
+          "name": "Shu",
+          "normal": "#FFF0CE",
+          "system": "#FFDB79",
+          "mv_capture": "previews/compare/mv/wafu-shu.png"
+        },
+        "sumi": {
+          "name": "Sumi",
+          "normal": "#242330",
+          "system": "#A52F28",
+          "mv_capture": "previews/compare/mv/wafu-sumi.png",
+          "free_sample_id": "wafu-teahouse-ui"
+        }
+      }
+    },
+    "thai": {
+      "name": "Thai Night Market",
+      "in_world_bundle": true,
+      "varying_slots": 15,
+      "shared_slots": 17,
+      "palettes": {
+        "floating_market": {
+          "name": "Floating Market",
+          "normal": "#FFF8DB",
+          "system": "#66F5DF",
+          "mv_capture": "previews/compare/mv/thai-floating_market.png"
+        },
+        "jasmine_leaf": {
+          "name": "Jasmine Leaf",
+          "normal": "#FFFADB",
+          "system": "#FFCE55",
+          "mv_capture": "previews/compare/mv/thai-jasmine_leaf.png"
+        },
+        "night_market": {
+          "name": "Night Market",
+          "normal": "#FFF4DA",
+          "system": "#FFD654",
+          "mv_capture": "previews/compare/mv/thai-night_market.png",
+          "free_sample_id": "thai-night-market-ui"
+        },
+        "songkran": {
+          "name": "Songkran",
+          "normal": "#FFFFFF",
+          "system": "#FFA83B",
+          "mv_capture": "previews/compare/mv/thai-songkran.png"
+        }
+      }
+    },
+    "indonesia": {
+      "name": "Indonesia Pasar Malam",
+      "in_world_bundle": true,
+      "varying_slots": 15,
+      "shared_slots": 17,
+      "palettes": {
+        "pantai": {
+          "name": "Pantai",
+          "normal": "#FFF4DC",
+          "system": "#FF997D",
+          "mv_capture": "previews/compare/mv/indonesia-pantai.png"
+        },
+        "pasar_malam": {
+          "name": "Pasar Malam",
+          "normal": "#FFF5CF",
+          "system": "#40F3DB",
+          "mv_capture": "previews/compare/mv/indonesia-pasar_malam.png",
+          "free_sample_id": "indonesia-pasar-malam-ui"
+        },
+        "rempah": {
+          "name": "Rempah",
+          "normal": "#FFEAD0",
+          "system": "#FFB737",
+          "mv_capture": "previews/compare/mv/indonesia-rempah.png"
+        },
+        "sawah": {
+          "name": "Sawah",
+          "normal": "#FFFFF0",
+          "system": "#FFE570",
+          "mv_capture": "previews/compare/mv/indonesia-sawah.png"
+        }
+      }
+    },
+    "sail": {
+      "name": "Age of Sail",
+      "in_world_bundle": true,
+      "varying_slots": 21,
+      "shared_slots": 11,
+      "palettes": {
+        "brass": {
+          "name": "Brass",
+          "normal": "#FFF3D6",
+          "system": "#FFC450",
+          "mv_capture": "previews/compare/mv/sail-brass.png"
+        },
+        "chart": {
+          "name": "Chart",
+          "normal": "#422328",
+          "system": "#9A2526",
+          "mv_capture": "previews/compare/mv/sail-chart.png",
+          "free_sample_id": "age-of-sail-pixel-ui"
+        },
+        "storm": {
+          "name": "Storm",
+          "normal": "#FFF9DF",
+          "system": "#FFBC56",
+          "mv_capture": "previews/compare/mv/sail-storm.png"
+        },
+        "tropic": {
+          "name": "Tropic",
+          "normal": "#FFF1C6",
+          "system": "#FF997D",
+          "mv_capture": "previews/compare/mv/sail-tropic.png"
+        }
+      }
+    },
+    "muertos": {
+      "name": "Día de Muertos",
+      "in_world_bundle": true,
+      "varying_slots": 15,
+      "shared_slots": 17,
+      "palettes": {
+        "cempasuchil": {
+          "name": "Cempasúchil",
+          "normal": "#FFF4DE",
+          "system": "#FFCC48",
+          "mv_capture": "previews/compare/mv/muertos-cempasuchil.png",
+          "free_sample_id": "dia-de-muertos-pixel-ui"
+        },
+        "papel": {
+          "name": "Papel",
+          "normal": "#FFF9E4",
+          "system": "#66FFDC",
+          "mv_capture": "previews/compare/mv/muertos-papel.png"
+        },
+        "plata": {
+          "name": "Plata",
+          "normal": "#FFF8EE",
+          "system": "#FF91AC",
+          "mv_capture": "previews/compare/mv/muertos-plata.png"
+        },
+        "vela": {
+          "name": "Vela",
+          "normal": "#FFF3CB",
+          "system": "#FFE298",
+          "mv_capture": "previews/compare/mv/muertos-vela.png"
+        }
+      }
+    },
+    "korea": {
+      "name": "Korean Dancheong",
+      "in_world_bundle": true,
+      "varying_slots": 16,
+      "shared_slots": 16,
+      "palettes": {
+        "dancheong": {
+          "name": "Dancheong",
+          "normal": "#FFF6DC",
+          "system": "#FFD476",
+          "mv_capture": "previews/compare/mv/korea-dancheong.png"
+        },
+        "hanji": {
+          "name": "Hanji",
+          "normal": "#312134",
+          "system": "#922F1E",
+          "mv_capture": "previews/compare/mv/korea-hanji.png"
+        }
+      }
+    },
+    "retro-maker": {
+      "name": "Retro Window Skins",
+      "in_world_bundle": false,
+      "varying_slots": 32,
+      "shared_slots": 0,
+      "palettes": {
+        "amber": {
+          "name": "Amber CRT",
+          "normal": "#FFB000",
+          "system": "#FFE2A6",
+          "mv_capture": "previews/compare/mv/retro-maker-amber.png"
+        },
+        "fantasy": {
+          "name": "Fantasy",
+          "normal": "#F1E6C8",
+          "system": "#F2C14E",
+          "mv_capture": "previews/compare/mv/retro-maker-fantasy.png"
+        },
+        "green": {
+          "name": "Green Terminal",
+          "normal": "#35E04F",
+          "system": "#C2FFC9",
+          "mv_capture": "previews/compare/mv/retro-maker-green.png",
+          "free_sample_id": "rpg-maker-window-skin-green"
+        },
+        "ice": {
+          "name": "Ice LCD",
+          "normal": "#F8FBFF",
+          "system": "#DDE6F5",
+          "mv_capture": "previews/compare/mv/retro-maker-ice.png"
+        }
+      }
+    }
+  }
+}
