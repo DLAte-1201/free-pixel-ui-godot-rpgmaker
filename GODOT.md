@@ -1,18 +1,48 @@
-# Godot · 34 pixel themes in one control test
+# Godot · Amber CRT
 
-[**Run the free Amber CRT demo**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Buttons and cursors](PARTS.md) · [Compare prices](README.md#compare-prices) · [RPG Maker skins](RPG-MAKER.md) · [All samples](README.md)
+![Godot buttons change on hover and press. The Music and Subtitles checkboxes switch on and off.](previews/runtime/amber-controls.gif)
 
-Eight packs with four themes each, plus Hanji and Dancheong. Each individual pack costs $6. The launch price runs through January 5, 2027 at 23:59 KST. The regular price is $24.
+[**Download free ZIP**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Source](samples/retro-pixel-ui-godot) · [Still](previews/runtime/amber.png)
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
+Unzip, import `project.godot` in Godot 4.3+ and press **F5**. Try ticking **Subtitles** in the sample menu.
 
-Each capture uses Godot 4.7.2 with the same Panel, Label, buttons and checkboxes at 240 × 112. Each theme supplies its own background. Dimmed controls show the disabled state.
+## Use it in your game
 
-The packs target Godot 4.3+. Copy the entire theme folder from `godot/` to the project root. Keep its texture paths intact. Assign the chosen `.tres` to a parent Control and set texture filtering to Nearest. Use a Panel for the background so light palettes keep their dark text legible.
+Copy `addons/retro_pixel_ui_free` into your project's `addons` folder. Set a parent Control's **Theme** to `amber.tres` and **Texture Filter** to **Nearest**. Button, CheckBox and Label inherit the theme. Use a dark background.
 
-The free Amber CRT demo uses `addons/retro_pixel_ui_free/` and includes a subset of the Retro controls.
+The free project includes Galmuri11, 16 icons and two cursors. [Commercial game use is allowed](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt). Keep the [font licence](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) with the font. Do not redistribute the art as an asset pack.
 
-[Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [Retro Pixel UI](#retro-pixel-ui) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
+We captured scripted clicks in Godot 4.7.2. The download needs no scripts or plugins. [How we used AI to make the pack](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/README.txt)
+
+## 34 Godot themes
+
+[Retro Pixel UI · USD 6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=amber_crt) adds Fantasy, Green Terminal and Ice LCD to Amber. [Compare all four](#retro-pixel-ui).
+
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) through January 5, 2027 at 23:59 KST, then $24. Includes all eight packs plus Hanji and Dancheong.
+
+[Bundle on Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
+
+The paid themes below use the same 240 × 112 menu in Godot 4.7.2. Each theme supplies its own Panel background. Dimmed controls are disabled.
+
+For a paid theme, copy its entire folder from `godot/` to your project root. Use a Panel behind the controls to keep the text legible on light palettes.
+
+[Buttons and cursors](PARTS.md) · [Compare prices](README.md#compare-prices) · [RPG Maker skins](RPG-MAKER.md) · [All samples](README.md)
+
+[Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
+
+## Retro Pixel UI
+
+[Free Amber demo](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+Install under `res://retro_ui/`.
+
+| **Amber CRT** · `amber.tres` | **Fantasy** · `fantasy.tres` |
+|:--|:--|
+| [![Amber CRT in Godot](previews/compare/godot/retro-amber.png)](previews/compare/godot/retro-amber.png) | [![Fantasy in Godot](previews/compare/godot/retro-fantasy.png)](previews/compare/godot/retro-fantasy.png) |
+
+| **Green Terminal** · `green.tres` | **Ice LCD** · `ice.tres` |
+|:--|:--|
+| [![Green Terminal in Godot](previews/compare/godot/retro-green.png)](previews/compare/godot/retro-green.png) | [![Ice LCD in Godot](previews/compare/godot/retro-ice.png)](previews/compare/godot/retro-ice.png) |
 
 ## Korean Dancheong
 
@@ -37,20 +67,6 @@ Install under `res://sail_ui/`.
 | **Storm** · `storm.tres` | **Tropic** · `tropic.tres` |
 |:--|:--|
 | [![Storm in Godot](previews/compare/godot/sail-storm.png)](previews/compare/godot/sail-storm.png) | [![Tropic in Godot](previews/compare/godot/sail-tropic.png)](previews/compare/godot/sail-tropic.png) |
-
-## Retro Pixel UI
-
-[Free Amber demo](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
-
-Install under `res://retro_ui/`.
-
-| **Amber CRT** · `amber.tres` | **Fantasy** · `fantasy.tres` |
-|:--|:--|
-| [![Amber CRT in Godot](previews/compare/godot/retro-amber.png)](previews/compare/godot/retro-amber.png) | [![Fantasy in Godot](previews/compare/godot/retro-fantasy.png)](previews/compare/godot/retro-fantasy.png) |
-
-| **Green Terminal** · `green.tres` | **Ice LCD** · `ice.tres` |
-|:--|:--|
-| [![Green Terminal in Godot](previews/compare/godot/retro-green.png)](previews/compare/godot/retro-green.png) | [![Ice LCD in Godot](previews/compare/godot/retro-ice.png)](previews/compare/godot/retro-ice.png) |
 
 ## India Festival
 
@@ -138,4 +154,4 @@ Install under `res://muertos_ui/`.
 
 [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
 
-Screenshots show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.
+The comparison tables show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.
