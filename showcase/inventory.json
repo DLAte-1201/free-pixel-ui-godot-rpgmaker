@@ -1,0 +1,165 @@
+{
+  "title": "World Pixel UI Bundle: 8 Packs + Korean Bonus",
+  "publisher": "ReSeorch.AI (Hardcoal Games), South Korea",
+  "catalog": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/catalog.json#/bundle",
+  "store": "https://dlate-1201.itch.io/world-pixel-ui-bundle",
+  "gumroad": "https://reseorchai.gumroad.com/l/world-pixel-ui-bundle",
+  "offer": {
+    "launch_price_usd": 18,
+    "launch_price_ends": "2027-01-05T23:59:00+09:00",
+    "regular_price_usd": 24,
+    "regular_price_from": "2027-01-06T00:00:00+09:00"
+  },
+  "store_checked_utc": "2026-12-14T22:38:19.729817+00:00",
+  "offer_at_check": "available",
+  "engine": "Godot 4.7.2",
+  "width": 1260,
+  "height": 1000,
+  "duration_ms": 4000,
+  "still_at_ms": 400,
+  "audio": false,
+  "files": {
+    "inventory.png": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/inventory.png",
+      "sha256": "0dd6f6c643fcd3cb0c94be06d90ac9f431a1ec1fcc19abc0dc222a2c2b3a51ef",
+      "bytes": 30810
+    },
+    "inventory.gif": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/inventory.gif",
+      "sha256": "5ecef1967d15fb15c51c61350e12b4c8958a0320ba1034146ebbd221f3b54028",
+      "bytes": 423572
+    }
+  },
+  "licence": "Per-pack commercial terms apply. No redistribution of source art. Separate font licences. Respectful-use terms for India, China and Día de Muertos.",
+  "included_art": [
+    "mascot strips",
+    "item icons",
+    "window frames",
+    "slots",
+    "cursors"
+  ],
+  "preview_only": [
+    "four-panel layout",
+    "scripted selection animation",
+    "Godot scene used for this capture"
+  ],
+  "ai_assistance": "AI-assisted drawing scripts, layout and demo code. No image generation model.",
+  "demo": {
+    "url": "https://agents.reseorch-ai.com/downloads/world-pixel-ui-demo-godot4-mv-mz.zip",
+    "sha256": "8de909dc243f7cd2c9b06428c28390fbe2a02bfd2205b1389725bb7683366856",
+    "price_usd": 0,
+    "godot": "Amber CRT",
+    "rpg_maker_window_skins": 6,
+    "rpg_maker_icons": 100
+  },
+  "panels": [
+    {
+      "mascot": "Tiger",
+      "palette": "Dancheong",
+      "icons": [
+        "songpyeon",
+        "plum_blossom",
+        "bokjumeoni",
+        "moon_jar",
+        "persimmon"
+      ],
+      "bundle_exclusive": true,
+      "free_sample": null,
+      "position": "Left",
+      "bundle_part": 2,
+      "bundle_file": "09-bonus-korean-dancheong.zip",
+      "store": "https://dlate-1201.itch.io/world-pixel-ui-bundle"
+    },
+    {
+      "mascot": "Sea turtle",
+      "palette": "Pasar Malam",
+      "icons": [
+        "pinisi",
+        "chili",
+        "kopi_tubruk",
+        "rambutan",
+        "shell"
+      ],
+      "bundle_exclusive": false,
+      "free_sample": {
+        "id": "indonesia-pasar-malam-ui",
+        "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip",
+        "sha256": "d37a32322adf86fac09a6358e3ccb553e6d54c9c08fbd9f6d74929d1aed56aff",
+        "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt",
+        "icon_count": 12,
+        "mascot_frames": 4,
+        "preview_icons": [
+          "pinisi",
+          "chili"
+        ]
+      },
+      "position": "Top right",
+      "bundle_part": 2,
+      "bundle_file": "06-indonesia-pasar-malam-ui.zip",
+      "store": "https://dlate-1201.itch.io/indonesia-pasar-malam-ui",
+      "single_price_usd": 6
+    },
+    {
+      "mascot": "Luz",
+      "palette": "Cempasúchil",
+      "icons": [
+        "sugar_skull_teal",
+        "marigold",
+        "guitar",
+        "pan_de_muerto",
+        "candle"
+      ],
+      "bundle_exclusive": false,
+      "free_sample": {
+        "id": "dia-de-muertos-pixel-ui",
+        "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip",
+        "sha256": "f5ba083fea65f98f4daf398a74093533ce5067879886ba8475a0e6a964a98f42",
+        "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt",
+        "icon_count": 12,
+        "mascot_frames": 4,
+        "preview_icons": [
+          "marigold",
+          "guitar",
+          "pan_de_muerto",
+          "candle"
+        ]
+      },
+      "position": "Middle right",
+      "bundle_part": 2,
+      "bundle_file": "08-dia-de-muertos-pixel-ui.zip",
+      "store": "https://dlate-1201.itch.io/dia-de-muertos-pixel-ui",
+      "single_price_usd": 6
+    },
+    {
+      "mascot": "Elephant",
+      "palette": "Night Market",
+      "icons": [
+        "thai_iced_tea",
+        "mango_sticky_rice",
+        "dragon_fruit",
+        "pad_thai",
+        "tuk_tuk"
+      ],
+      "bundle_exclusive": false,
+      "free_sample": {
+        "id": "thai-night-market-ui",
+        "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip",
+        "sha256": "8948c99a9f293a67eddf58ef4124363152be6fda8727576ef6043f17bbe8151b",
+        "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt",
+        "icon_count": 12,
+        "mascot_frames": 4,
+        "preview_icons": [
+          "thai_iced_tea",
+          "mango_sticky_rice",
+          "pad_thai",
+          "tuk_tuk"
+        ]
+      },
+      "position": "Bottom right",
+      "bundle_part": 2,
+      "bundle_file": "05-thai-night-market-ui.zip",
+      "store": "https://dlate-1201.itch.io/thai-night-market-ui",
+      "single_price_usd": 6
+    }
+  ]
+}

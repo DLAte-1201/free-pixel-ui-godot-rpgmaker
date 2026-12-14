@@ -23,7 +23,7 @@ Each free sample in the table includes a window skin, four mascot frames and 12 
 
 [**Try the free demo**](https://agents.reseorch-ai.com/downloads/world-pixel-ui-demo-godot4-mv-mz.zip) · Open the Amber CRT project in Godot 4.3+ or try six window skins and 100 icons in RPG Maker MV/MZ. Includes the licences and a setup guide.
 
-[All eight packs](previews/world-pixel-ui.png) · [Watch the trailer](https://www.youtube.com/watch?v=FpSDuiQ00GE) · [Download MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4) · [Scene and file index](showcase/scenes.json) · [Compare prices](#compare-prices)
+[Four inventories in Godot](showcase/README.md) · [All eight packs](previews/world-pixel-ui.png) · [Watch the trailer](https://www.youtube.com/watch?v=FpSDuiQ00GE) · [Download MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4) · [Scene and file index](showcase/scenes.json) · [Compare prices](#compare-prices)
 
 ## Free icons and controls
 
