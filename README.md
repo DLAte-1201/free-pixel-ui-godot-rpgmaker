@@ -1,8 +1,8 @@
 # Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
-[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) &nbsp; · &nbsp; [Browse PNGs](samples) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
+[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) &nbsp; · &nbsp; [69 free PNGs](PARTS.md) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
 
-Edit the free art and use it in commercial games. No credit required.
+**[Pick a dialogue box, nameplate, button or cursor by picture](PARTS.md)** and save the original PNG. You can edit the free art and use it in commercial games. No credit required. [Browse folders](samples).
 
 [**Find an icon by picture or number (PDF)**](pixel-icon-guide.pdf) · [Download the clickable guide](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf). Select any of the 100 drawings in your PDF reader to get its original PNG.
 
