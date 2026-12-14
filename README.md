@@ -8,7 +8,7 @@
 
 **Compare the editions** · [30 RPG Maker skins](RPG-MAKER.md) · [34 Godot themes](GODOT.md) · [Compare prices](#compare-prices) · [Palette index](compare.json)
 
-**Streaming your game?** [Free OBS graphics and Yun emotes for Twitch and Discord](BOOTH.md) · [BOOTH prices in yen](booth.json)
+**Streaming your game?** [Pick a free OBS overlay or a Twitch and Discord emote by size](STREAM.md) · [All 14 PNGs in one ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH prices in yen](BOOTH.md)
 
 | **Indonesia · Pasar Malam** | **Age of Sail · Chart** |
 |:--|:--|
