@@ -411,5 +411,113 @@
     "bytes": 70391,
     "sha256": "445384728a17062e055e89548811f44dd11557fff3a46b5de62ec49b400c5fb1",
     "preview": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4"
-  }
+  },
+  "icon_tools": [
+    {
+      "id": "pixel-hotbars-godot",
+      "name": "Four inventory hotbars for Godot 4",
+      "price_usd": 0,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip",
+      "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/64842d507f28a3bb33fe0c1807622b5bb64cb602/downloads/pixel-hotbars-godot.zip",
+      "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/HOTBAR.md",
+      "sha256": "65984f4f9b1c0b6c12cc2463e448178c3030a3673a5c76d1b5208ff1775cf793",
+      "bytes": 23089,
+      "sample_ids": [
+        "age-of-sail-pixel-ui",
+        "thai-night-market-ui",
+        "wafu-teahouse-ui",
+        "retro-pixel-ui"
+      ],
+      "paid_art_included": false,
+      "tested": "Godot 4.7.2",
+      "scripts_in_project": false,
+      "install": "Import project.godot and press F5. Select with a click or the arrow keys and Enter. Connect each button to your own item actions.",
+      "bars": [
+        {
+          "sample_id": "age-of-sail-pixel-ui",
+          "scene": "ui/panels/sail/Hotbar.tscn",
+          "sheet_ids": [
+            23,
+            14,
+            17,
+            15,
+            22,
+            24
+          ]
+        },
+        {
+          "sample_id": "thai-night-market-ui",
+          "scene": "ui/panels/thai/Hotbar.tscn",
+          "sheet_ids": [
+            48,
+            42,
+            40,
+            43,
+            37,
+            47
+          ]
+        },
+        {
+          "sample_id": "wafu-teahouse-ui",
+          "scene": "ui/panels/wafu/Hotbar.tscn",
+          "sheet_ids": [
+            8,
+            2,
+            5,
+            6,
+            12,
+            3
+          ]
+        },
+        {
+          "sample_id": "retro-pixel-ui",
+          "scene": "ui/panels/retro/Hotbar.tscn",
+          "sheet_ids": [
+            89,
+            91,
+            93,
+            96,
+            97,
+            100
+          ]
+        }
+      ],
+      "preview": {
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/64842d507f28a3bb33fe0c1807622b5bb64cb602/previews/runtime/godot-hotbars.gif",
+        "sha256": "196a4a7258cf821af4d749a9dbc4eb28f6c9230f7904f3e43df981cef10783f5",
+        "duration_ms": 8200
+      }
+    },
+    {
+      "id": "pixel-ui-icons",
+      "name": "Offline pixel icon picker and Agent Skill",
+      "price_usd": 0,
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip",
+      "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/64842d507f28a3bb33fe0c1807622b5bb64cb602/downloads/pixel-ui-icons.zip",
+      "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/HOTBAR.md",
+      "sha256": "23e3ee9c104f901034ffc559577c85788c6b7c976c67dc586c7dd4ea6e388497",
+      "bytes": 69794,
+      "sample_ids": [
+        "wafu-teahouse-ui",
+        "age-of-sail-pixel-ui",
+        "china-festival-pixel-ui",
+        "thai-night-market-ui",
+        "indonesia-pasar-malam-ui",
+        "dia-de-muertos-pixel-ui",
+        "india-festival-pixel-ui",
+        "retro-pixel-ui"
+      ],
+      "paid_art_included": false,
+      "runtime": "Python 3.10+ standard library",
+      "skill": "pixel-ui-icons",
+      "instructions": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/64842d507f28a3bb33fe0c1807622b5bb64cb602/skills/pixel-ui-icons/SKILL.md",
+      "free_icons": 100,
+      "optional_godot_slots": [
+        1,
+        8
+      ],
+      "install": "Unzip and open the pixel-ui-icons folder. Run python scripts/pick.py --list to browse names and sheet IDs. Add --godot and --out with a new folder for a selectable bar.",
+      "owned_files": "Optional. Only original matching pack ZIPs supplied locally can unlock additional art. No network needed."
+    }
+  ]
 }
