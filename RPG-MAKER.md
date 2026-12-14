@@ -10,7 +10,7 @@ The launch price runs through January 5, 2027 at 23:59 KST. The regular price is
 
 Click any picture for the 816 × 624 capture. The sheets fit MZ and MV. We tested them in RPG Maker MV 1.6.1. The [inventory icons](https://booth.pm/ja/items/9376250), Galmuri11 font and test scene are separate from the window skins.
 
-Back up your project's `img/system/Window.png`. Replace it with one chosen sheet, keep its name and restart playtest. Try neutral window tone (0, 0, 0).
+Select **Free Window.png** above a preview to open its 192 × 192 sheet. Save the image, back up your project’s `img/system/Window.png`, replace it and restart playtest. Try neutral window tone (0, 0, 0).
 
 Six light palettes use custom **paper settings**. [Compare with the default opacity and outline](#light-backgrounds) before choosing.
 
@@ -20,7 +20,7 @@ Six light palettes use custom **paper settings**. [Compare with the default opac
 
 [Free Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Brass** | **Chart** · free · paper settings |
+| **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · paper settings |
 |:--|:--|
 | [![Brass in RPG Maker MV](previews/compare/mv/sail-brass.png)](previews/compare/mv/sail-brass.png) | [![Chart in RPG Maker MV](previews/compare/light/sail-chart.png)](previews/compare/light/sail-chart.png) |
 
@@ -44,7 +44,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 |:--|:--|
 | [![Ai in RPG Maker MV](previews/compare/mv/wafu-ai.png)](previews/compare/mv/wafu-ai.png) | [![Sakura in RPG Maker MV](previews/compare/light/wafu-sakura.png)](previews/compare/light/wafu-sakura.png) |
 
-| **Shu** | **Sumi** · free · paper settings |
+| **Shu** | **Sumi** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/system/Window.png) · paper settings |
 |:--|:--|
 | [![Shu in RPG Maker MV](previews/compare/mv/wafu-shu.png)](previews/compare/mv/wafu-shu.png) | [![Sumi in RPG Maker MV](previews/compare/light/wafu-sumi.png)](previews/compare/light/wafu-sumi.png) |
 
@@ -52,7 +52,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 
 [Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Ink Wash** · paper settings | **Jade** · free |
+| **Ink Wash** · paper settings | **Jade** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) |
 |:--|:--|
 | [![Ink Wash in RPG Maker MV](previews/compare/light/china-inkwash.png)](previews/compare/light/china-inkwash.png) | [![Jade in RPG Maker MV](previews/compare/mv/china-jade.png)](previews/compare/mv/china-jade.png) |
 
@@ -64,7 +64,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 
 [Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Pantai** | **Pasar Malam** · free |
+| **Pantai** | **Pasar Malam** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) |
 |:--|:--|
 | [![Pantai in RPG Maker MV](previews/compare/mv/indonesia-pantai.png)](previews/compare/mv/indonesia-pantai.png) | [![Pasar Malam in RPG Maker MV](previews/compare/mv/indonesia-pasar_malam.png)](previews/compare/mv/indonesia-pasar_malam.png) |
 
@@ -80,7 +80,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 |:--|:--|
 | [![Floating Market in RPG Maker MV](previews/compare/mv/thai-floating_market.png)](previews/compare/mv/thai-floating_market.png) | [![Jasmine Leaf in RPG Maker MV](previews/compare/mv/thai-jasmine_leaf.png)](previews/compare/mv/thai-jasmine_leaf.png) |
 
-| **Night Market** · free | **Songkran** |
+| **Night Market** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | **Songkran** |
 |:--|:--|
 | [![Night Market in RPG Maker MV](previews/compare/mv/thai-night_market.png)](previews/compare/mv/thai-night_market.png) | [![Songkran in RPG Maker MV](previews/compare/mv/thai-songkran.png)](previews/compare/mv/thai-songkran.png) |
 
@@ -88,7 +88,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 
 [Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-| **Cempasúchil** · free | **Papel** |
+| **Cempasúchil** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | **Papel** |
 |:--|:--|
 | [![Cempasúchil in RPG Maker MV](previews/compare/mv/muertos-cempasuchil.png)](previews/compare/mv/muertos-cempasuchil.png) | [![Papel in RPG Maker MV](previews/compare/mv/muertos-papel.png)](previews/compare/mv/muertos-papel.png) |
 
@@ -104,7 +104,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 |:--|:--|
 | [![Amber CRT in RPG Maker MV](previews/compare/mv/retro-maker-amber.png)](previews/compare/mv/retro-maker-amber.png) | [![Fantasy in RPG Maker MV](previews/compare/mv/retro-maker-fantasy.png)](previews/compare/mv/retro-maker-fantasy.png) |
 
-| **Green Terminal** · free | **Ice LCD** |
+| **Green Terminal** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png) | **Ice LCD** |
 |:--|:--|
 | [![Green Terminal in RPG Maker MV](previews/compare/mv/retro-maker-green.png)](previews/compare/mv/retro-maker-green.png) | [![Ice LCD in RPG Maker MV](previews/compare/mv/retro-maker-ice.png)](previews/compare/mv/retro-maker-ice.png) |
 
