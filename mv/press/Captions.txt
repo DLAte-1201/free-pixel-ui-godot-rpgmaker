@@ -1,0 +1,16 @@
+Window Fit for RPG Maker MV
+Media supplied by Hardcoal Games (ReSeorch.AI) for coverage of Window Fit.
+
+Window-widths-MV.mp4 and Window-widths-MV.gif
+Top row, stock RPG Maker MV. Bottom row, Window Fit 1.1.0. Three free window skins appear at 15 widths from 96 to 336 pixels. The animation cycles through Pasar Malam, Cempasúchil and Thai Night, then returns to Pasar Malam. The two rows are separate recordings of the same scripted sequence.
+
+Jasmine-Leaf-stock.png and Jasmine-Leaf-fit.png
+Jasmine Leaf, one of nine newly supported designs. The same flower border surrounds an inventory, a dialogue box and a choice window. The images show the stock renderer and the plugin enabled respectively. The artwork is from the paid Thai Night Market pack.
+
+Lanterns-stock.png and Lanterns-fit.png
+Pasar Malam, a skin included in the free download. In the stock capture, a 48-pixel section stretches to 672 pixels. In the fitted capture, orange and blue lanterns repeat across the same space.
+
+Capture notes
+The screenshots are 816 by 624 pixels. The silent MP4 is 1056 by 672 at 20 frames per second. The GIF is 704 by 448. The video uses a scripted resizing demo. The screenshots use fixed windows. The inventory layouts, dialogue and resizing are demonstration material. The plugin changes how supported borders and paper skins render.
+
+The studio used the RPG Maker MV 1.6.1 community runtime. The interactive web comparison displays paired captures. The plugin is for MV only. The press files contain no source art or game engine.

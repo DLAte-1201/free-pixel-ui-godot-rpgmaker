@@ -1,0 +1,23 @@
+Free Window Fit plugin fixes stretched borders on nine more RPG Maker MV skins
+
+South Korea, 15 December 2026 (KST)
+
+In a 720-pixel-wide inventory, RPG Maker MV stretches a 48-pixel strip of artwork to fill 672 pixels. A paper lantern becomes a streak fourteen times its original width.
+
+Hardcoal Games has released Window Fit 1.1.0, a free plugin update that repeats whole ornaments across a window frame while keeping the corners in place. A six-second comparison shows three menu designs at 15 widths each. Watch the lanterns on the bottom row as the inventory grows.
+
+The update adds support for nine designs from the Thai Night Market, Indonesia Pasar Malam and Día de Muertos packs. Owners can replace the plugin and keep their original PNGs. Each pack costs US$6 and all three are included in World Pixel UI.
+
+Developers can try the effect with the free Pasar Malam skin. The free kit includes seven window skins, 100 icons and the optional MV plugin. The PNG skins also work in RPG Maker MZ. The paid artwork is sold separately.
+
+Compare the captures and download the free kit
+https://reseorch-ai.com/window-fit/
+
+Press images, video and captions
+https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press
+
+Hardcoal Games is the game label of ReSeorch.AI in South Korea. The studio used AI-assisted Python scripts to draw the pixel art and Claude to write the plugin. This announcement was prepared with AI assistance.
+
+Media contact
+Hardcoal Games (ReSeorch.AI)
+reseorchai@gmail.com
