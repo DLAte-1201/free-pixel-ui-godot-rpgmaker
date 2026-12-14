@@ -50,13 +50,17 @@ The picker recognizes the original individual packs, the full bundle and its two
 
 ## Use with an assistant
 
-The [Agent Skill](skills/pixel-ui-icons/SKILL.md) uses the same offline picker. With the [skills CLI](https://skills.sh/docs) you can add it to a project.
+The [Agent Skill](skills/pixel-ui-icons/SKILL.md) uses the same offline picker. From your project folder, use the [skills CLI](https://skills.sh/docs) to fetch the picker, 100 icons and their licences in one 97 KB archive.
 
 ```sh
-npx skills add DLAte-1201/free-pixel-ui-godot-rpgmaker --skill pixel-ui-icons
+npx skills add https://agents.reseorch-ai.com --skill pixel-ui-icons
 ```
 
-> Use $pixel-ui-icons to make a six-slot Godot hotbar with a ship, compass, chart, parrot, spyglass and treasure chest. Use free nautical art, keep this order and put the result in a new folder.
+[Check the archive digest](https://agents.reseorch-ai.com/.well-known/agent-skills/index.json) · [Compare four inventories](showcase/README.md)
+
+For a GitHub install, use `npx skills add DLAte-1201/free-pixel-ui-godot-rpgmaker --skill pixel-ui-icons`. Both sources provide the same files.
+
+> Use $pixel-ui-icons to make a six-slot Godot hotbar with a tall ship, compass, sea chart, parrot, spyglass and treasure chest. Use free nautical art, keep this order and put the result in a new folder.
 
 The picker does not send your file names or searches anywhere. Installation through the CLI uses the network. Optional store links include a campaign tag.
 
