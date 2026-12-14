@@ -1,6 +1,6 @@
 # Pixel art for OBS, Twitch and Discord
 
-**[Download the free stream starter ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip)** · [Game UI on BOOTH](#game-ui) · [Store data](booth.json)
+**[Download the free stream starter ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip)** · [Save individual PNGs](STREAM.md) · [Game UI on BOOTH](#game-ui) · [Store data](booth.json)
 
 [![Japanese starting screen from the Retro Fantasy sample](stream/starting-ja.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip)
 
