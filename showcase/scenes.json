@@ -4,6 +4,7 @@
   "scenes": [
     {
       "start_ms": 0,
+      "play": "https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4",
       "mascot": "Tiger",
       "palette": "Dancheong",
       "store": "https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=tiger",
@@ -19,6 +20,7 @@
     },
     {
       "start_ms": 2400,
+      "play": "https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8",
       "mascot": "Sea turtle",
       "palette": "Pasar Malam",
       "store": "https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=turtle",
@@ -34,6 +36,7 @@
     },
     {
       "start_ms": 4800,
+      "play": "https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2",
       "mascot": "Luz",
       "palette": "Cempasúchil",
       "store": "https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=luz",
@@ -49,6 +52,7 @@
     },
     {
       "start_ms": 7200,
+      "play": "https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6",
       "mascot": "Elephant",
       "palette": "Night Market",
       "store": "https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant",

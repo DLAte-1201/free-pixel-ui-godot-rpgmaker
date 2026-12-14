@@ -64,16 +64,16 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 
 ## World Pixel UI Bundle
 
-[![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4)
+[![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-[**Video with sound · MP4**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4) · [All eight packs](previews/world-pixel-ui.png) · [Scene and file index](showcase/scenes.json)
+[**Play with sound**](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4) · [Download MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4) · [All eight packs](previews/world-pixel-ui.png) · [Scene and file index](showcase/scenes.json)
 
-| Mascot | Palette | Get the art |
+| Play a scene | Palette | Get the art |
 |:--|:--|:--|
-| Tiger | Dancheong | [Bundle exclusive · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=tiger) |
-| Sea turtle | Pasar Malam | [Indonesia · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=turtle) |
-| Luz | Cempasúchil | [Día de Muertos · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=luz) |
-| Elephant | Night Market | [Thailand · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant) |
+| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | Dancheong | [Bundle exclusive · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=tiger) |
+| [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) | Pasar Malam | [Indonesia · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=turtle) |
+| [Luz](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2) | Cempasúchil | [Día de Muertos · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=luz) |
+| [Elephant](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6) | Night Market | [Thailand · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant) |
 
 The full packs include the animated mascots, icons, frames and slots. The scenery, music and item selection sequence are for this preview only.
 
