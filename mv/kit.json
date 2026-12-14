@@ -3,12 +3,31 @@
   "price_usd": 0,
   "runtime": "RPG Maker MV 1.6.1",
   "source": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/HardcoalWindowFit.js",
-  "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.3.0/Window-Fit-MV.zip",
+  "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip",
   "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-Fit-MV.zip",
-  "release": "v1.3.0",
-  "plugin_version": "1.0.0",
+  "release": "v1.4.0",
+  "plugin_version": "1.1.0",
   "plugin_engine": "RPG Maker MV",
   "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/mv/README.md",
+  "paid_ornaments": {
+    "indonesia-pasar-malam-ui": [
+      "pantai",
+      "rempah",
+      "sawah"
+    ],
+    "thai-night-market-ui": [
+      "floating_market",
+      "jasmine_leaf",
+      "songkran"
+    ],
+    "dia-de-muertos-pixel-ui": [
+      "papel",
+      "plata",
+      "vela"
+    ]
+  },
+  "paid_art_included": false,
+  "interactive": "https://reseorch-ai.com/window-fit/",
   "ornaments": [
     "muertos-cempasuchil",
     "pasar-malam",
@@ -22,8 +41,8 @@
     "china-jade",
     "retro-green"
   ],
-  "sha256": "003eafebe7928698d3fd9c7d23de873e5462d1212618315447dd5f4a4530b043",
-  "bytes": 67178,
+  "sha256": "445384728a17062e055e89548811f44dd11557fff3a46b5de62ec49b400c5fb1",
+  "bytes": 70391,
   "original_zip_sha256": {
     "seven-window-skins.zip": "2cc4ee9b411dc24baf4e27ed0f7c4de90a26327eae9b29681629e59a5e60012a",
     "100-free-rpg-maker-icons.zip": "10ac79a10c9839d3c10c36c15771e6c42992cd2fa39ff948afa2f0e00173a558"
