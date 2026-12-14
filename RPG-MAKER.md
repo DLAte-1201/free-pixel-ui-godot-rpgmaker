@@ -14,6 +14,8 @@ Click any picture for the 816 × 624 capture. The sheets fit MZ and MV. We teste
 
 Select **Free Window.png** above a preview to open its 192 × 192 sheet. Save the image, back up your project’s `img/system/Window.png`, replace it and restart playtest. Try neutral window tone (0, 0, 0).
 
+**Does the skin change text colors?** Yes. Each `Window.png` includes 32 swatches in the lower right. In the MV screenshots, item names use normal text (slot 0) and quantities use system text (slot 16). The tables give both colors from the original sheets. [Color values for all 30 skins](mv-text-colors.json)
+
 Six light palettes use custom **paper settings**. [Compare with the default opacity and outline](#light-backgrounds) before choosing.
 
 [Age of Sail](#age-of-sail) · [Korean Dancheong](#korean-dancheong) · [Wafu Teahouse](#wafu-teahouse) · [China Festival](#china-festival) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Thai Night Market](#thai-night-market) · [Día de Muertos](#día-de-muertos) · [Retro Window Skins](#retro-window-skins)
@@ -30,6 +32,13 @@ Six light palettes use custom **paper settings**. [Compare with the default opac
 |:--|:--|
 | [![Storm in RPG Maker MV](previews/compare/mv/sail-storm.png)](previews/compare/mv/sail-storm.png) | [![Tropic in RPG Maker MV](previews/compare/mv/sail-tropic.png)](previews/compare/mv/sail-tropic.png) |
 
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Brass | `#FFF3D6` | `#FFC450` |
+| Chart | `#422328` | `#9A2526` |
+| Storm | `#FFF9DF` | `#FFBC56` |
+| Tropic | `#FFF1C6` | `#FF997D` |
+
 ## Korean Dancheong
 
 Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
@@ -37,6 +46,11 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 | **Dancheong** | **Hanji** · paper settings |
 |:--|:--|
 | [![Dancheong in RPG Maker MV](previews/compare/mv/korea-dancheong.png)](previews/compare/mv/korea-dancheong.png) | [![Hanji in RPG Maker MV](previews/compare/light/korea-hanji.png)](previews/compare/light/korea-hanji.png) |
+
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Dancheong | `#FFF6DC` | `#FFD476` |
+| Hanji | `#312134` | `#922F1E` |
 
 ## Wafu Teahouse
 
@@ -50,6 +64,13 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 |:--|:--|
 | [![Shu in RPG Maker MV](previews/compare/mv/wafu-shu.png)](previews/compare/mv/wafu-shu.png) | [![Sumi in RPG Maker MV](previews/compare/light/wafu-sumi.png)](previews/compare/light/wafu-sumi.png) |
 
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Ai | `#FFF5DB` | `#FFD47C` |
+| Sakura | `#502436` | `#982C4D` |
+| Shu | `#FFF0CE` | `#FFDB79` |
+| Sumi | `#242330` | `#A52F28` |
+
 ## China Festival
 
 [Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
@@ -62,9 +83,18 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 |:--|:--|
 | [![Lacquer in RPG Maker MV](previews/compare/mv/china-lacquer.png)](previews/compare/mv/china-lacquer.png) | [![Porcelain in RPG Maker MV](previews/compare/light/china-porcelain.png)](previews/compare/light/china-porcelain.png) |
 
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Ink Wash | `#1B1B1E` | `#C3322B` |
+| Jade | `#F6F1D8` | `#F2C443` |
+| Lacquer | `#FFF0D0` | `#F5C542` |
+| Porcelain | `#0E1A3A` | `#3A62C0` |
+
 ## Indonesia Pasar Malam
 
 [Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+
+**Text colors change with the palette.** Of the 32 swatches, 15 vary and 17 stay the same. The free Pasar Malam `Window.png` is identical to the one in the full pack.
 
 These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** to see each original border without the plugin. The free kit includes one of these four skins.
 
@@ -75,6 +105,13 @@ These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** t
 | **Rempah** · [Stock MV](previews/compare/mv/indonesia-rempah.png) | **Sawah** · [Stock MV](previews/compare/mv/indonesia-sawah.png) |
 |:--|:--|
 | [![Rempah in RPG Maker MV with Window Fit](previews/compare/fit/indonesia-rempah.png)](previews/compare/fit/indonesia-rempah.png) | [![Sawah in RPG Maker MV with Window Fit](previews/compare/fit/indonesia-sawah.png)](previews/compare/fit/indonesia-sawah.png) |
+
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Pantai | `#FFF4DC` | `#FF997D` |
+| Pasar Malam | `#FFF5CF` | `#40F3DB` |
+| Rempah | `#FFEAD0` | `#FFB737` |
+| Sawah | `#FFFFF0` | `#FFE570` |
 
 ## Thai Night Market
 
@@ -90,6 +127,13 @@ These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** t
 |:--|:--|
 | [![Night Market in RPG Maker MV with Window Fit](previews/compare/fit/thai-night_market.png)](previews/compare/fit/thai-night_market.png) | [![Songkran in RPG Maker MV with Window Fit](previews/compare/fit/thai-songkran.png)](previews/compare/fit/thai-songkran.png) |
 
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Floating Market | `#FFF8DB` | `#66F5DF` |
+| Jasmine Leaf | `#FFFADB` | `#FFCE55` |
+| Night Market | `#FFF4DA` | `#FFD654` |
+| Songkran | `#FFFFFF` | `#FFA83B` |
+
 ## Día de Muertos
 
 [Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
@@ -104,6 +148,13 @@ These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** t
 |:--|:--|
 | [![Plata in RPG Maker MV with Window Fit](previews/compare/fit/muertos-plata.png)](previews/compare/fit/muertos-plata.png) | [![Vela in RPG Maker MV with Window Fit](previews/compare/fit/muertos-vela.png)](previews/compare/fit/muertos-vela.png) |
 
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Cempasúchil | `#FFF4DE` | `#FFCC48` |
+| Papel | `#FFF9E4` | `#66FFDC` |
+| Plata | `#FFF8EE` | `#FF91AC` |
+| Vela | `#FFF3CB` | `#FFE298` |
+
 ## Retro Window Skins
 
 [Free Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [Full pack · USD 3 on Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 on BOOTH](https://booth.pm/ja/items/9376210)
@@ -115,6 +166,13 @@ These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** t
 | **Green Terminal** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png) | **Ice LCD** |
 |:--|:--|
 | [![Green Terminal in RPG Maker MV](previews/compare/mv/retro-maker-green.png)](previews/compare/mv/retro-maker-green.png) | [![Ice LCD in RPG Maker MV](previews/compare/mv/retro-maker-ice.png)](previews/compare/mv/retro-maker-ice.png) |
+
+| Skin | Normal (0) | System (16) |
+|:--|:--|:--|
+| Amber CRT | `#FFB000` | `#FFE2A6` |
+| Fantasy | `#F1E6C8` | `#F2C14E` |
+| Green Terminal | `#35E04F` | `#C2FFC9` |
+| Ice LCD | `#F8FBFF` | `#DDE6F5` |
 
 ## Light backgrounds
 
