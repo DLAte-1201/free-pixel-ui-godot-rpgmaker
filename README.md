@@ -37,9 +37,9 @@ Each free sample in the table includes a window skin, four mascot frames and 12 
 
 ## RPG Maker MZ and MV
 
-[![Seven window skins shown in the same RPG Maker MV inventory](mv/Seven-Windows-MV.gif)](mv/README.md)
+[![Two copies of the same menu change width. The upper border stretches and the lower border repeats whole lanterns and flags.](mv/Window-widths-MV.gif)](mv/README.md)
 
-**[Window Fit for MV](mv/README.md)** keeps the lanterns and paper flags in shape as the window grows. See the original and fitted frames side by side. The plugin also applies the paper settings for Chart and Sumi.
+Stock MV is on top and [Window Fit for MV](mv/README.md) is below. Both use the same skin at every width. [Try four skins](https://reseorch-ai.com/window-fit/) or [see all seven in one inventory](mv/README.md#seven-skins-in-one-scene).
 
 **[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Includes a ready-to-use `IconSet.png` and a CSV index. Already have items in your game? [Add the icons without changing existing IDs](ICONSET.md).
 

@@ -1,12 +1,40 @@
 # Keep lanterns round in RPG Maker MV
 
-[**Compare four skins in your browser**](https://reseorch-ai.com/window-fit/) · [**Download Window Fit for MV**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [ZIP mirror](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-Fit-MV.zip) · [Watch the 9.6s clip](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4) · [Read the plugin](HardcoalWindowFit.js)
+[![The same three window skins at 15 widths. Stock MV stretches each ornament on the top row. Window Fit repeats them on the bottom row.](Window-widths-MV.gif)](https://reseorch-ai.com/window-fit/)
+
+Stock MV is on top. Window Fit is below. Both rows use the same PNG, window size and icons. Watch the orange lanterns as the menu opens.
+
+[**Get the free MV kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [Try four skins in your browser](https://reseorch-ai.com/window-fit/) · [Watch the six-second MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
+
+## Why the border stretches
+
+The two corners take 24 pixels each. At 96 pixels wide the middle strip fits exactly. At 336 pixels the same 48-pixel strip has to fill 288 pixels. MV stretches it sixfold. Window Fit repeats whole ornaments and leaves the gaps to the rail.
+
+We captured each row separately in the MV 1.6.1 community runtime. The demo cycles through 15 widths per skin. It adds or removes pairs of icons as space changes. The demo layout and resizing are separate from the plugin.
+
+**Thai Night at 96 pixels.** The plugin mirrors the yellow lantern on the right even at this width. This is an exception to the 96-pixel note in the v1.1.0 plugin help. Pasar Malam and Cempasúchil match stock MV at 96 × 96.
+
+## Try the three free skins
+
+Save a PNG as `img/system/Window.png` in a test copy of your project. The PNGs work in MV and MZ. The plugin runs in MV only.
+
+| Free Window.png | Optional pack on itch.io |
+|---|---|
+| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+| [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+| [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+
+All three packs are already in [World Pixel UI](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths_bundle). If you own the bundle, use Part 2, files 05, 06 and 08.
+
+## Compare a full inventory
 
 | MV with the original skin | Same skin with Window Fit |
 |---|---|
 | [![Long streaks along the inventory edge in stock MV](Lanterns-stock.png)](Lanterns-stock.png) | [![A row of individual paper lanterns over the same items](Lanterns-fit.png)](Lanterns-fit.png) |
 
 Our 720-pixel inventory stretched a 48-pixel strip to 672 pixels. That made each lantern fourteen times as wide. Window Fit repeats whole ornaments across the gap and keeps the corners in place. Both pictures use exactly the same `Window.png`.
+
+[ZIP mirror](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-Fit-MV.zip) · [Watch the 9.6s clip](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4) · [Read the plugin](HardcoalWindowFit.js)
 
 ## Try it on your own inventory
 

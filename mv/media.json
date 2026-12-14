@@ -107,6 +107,79 @@
     "Seven-Windows-MV.mp4": {
       "bytes": 792982,
       "sha256": "42c83aa68f9fcb7504335c93d0a373766d357d87c368f0fa09a77422827e88f7"
+    },
+    "Window-widths-MV.gif": {
+      "bytes": 1047976,
+      "sha256": "17b153bf156afd7af7ed78d8bfda92e794595a40e622b4966028812a996105ea"
+    },
+    "Window-widths-MV.mp4": {
+      "bytes": 625965,
+      "sha256": "af16d00b0ca757637af8b02df1b90ee15add64ef511f08a35261b2fa3f30c4cc"
+    }
+  },
+  "width_demo": {
+    "runtime": "RPG Maker MV 1.6.1, community-1.3b",
+    "plugin_version": "1.1.0",
+    "fps": 20,
+    "frames": 120,
+    "duration_ms": 6000,
+    "audio": false,
+    "top": "Stock RPG Maker MV",
+    "bottom": "Window Fit enabled",
+    "height_px": 96,
+    "widths_px": [
+      96,
+      100,
+      108,
+      122,
+      142,
+      164,
+      190,
+      216,
+      242,
+      268,
+      290,
+      310,
+      324,
+      332,
+      336
+    ],
+    "cuts": [
+      {
+        "first_frame": 0,
+        "skin": "pasar-malam"
+      },
+      {
+        "first_frame": 20,
+        "skin": "muertos-cempasuchil"
+      },
+      {
+        "first_frame": 60,
+        "skin": "thai-night"
+      },
+      {
+        "first_frame": 100,
+        "skin": "pasar-malam"
+      }
+    ],
+    "release_zip_sha256": "445384728a17062e055e89548811f44dd11557fff3a46b5de62ec49b400c5fb1",
+    "source": "Two separate scripted renders using the same public skins and icons. Each icon pair appears when the window has room.",
+    "preview_only": [
+      "width animation",
+      "icon layout"
+    ],
+    "thai_night_note": "The right yellow lantern mirrors the left even at 96 px wide.",
+    "formats": {
+      "mp4": {
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4",
+        "width": 1056,
+        "height": 672
+      },
+      "gif": {
+        "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.gif",
+        "width": 704,
+        "height": 448
+      }
     }
   }
 }
