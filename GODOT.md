@@ -4,7 +4,7 @@
 
 Eight packs with four themes each, plus Hanji and Dancheong. Each individual pack costs $6. The launch price runs through January 5, 2027 at 23:59 KST. The regular price is $24.
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
 Each capture uses Godot 4.7.2 with the same Panel, Label, buttons and checkboxes at 240 × 112. Each theme supplies its own background. Dimmed controls show the disabled state.
 
@@ -16,7 +16,7 @@ The free Amber CRT demo uses `addons/retro_pixel_ui_free/` and includes a subset
 
 ## Korean Dancheong
 
-Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
 Install under `res://korea_bonus/`.
 
@@ -136,6 +136,6 @@ Install under `res://muertos_ui/`.
 |:--|:--|
 | [![Plata in Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela in Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
 
 Screenshots show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.

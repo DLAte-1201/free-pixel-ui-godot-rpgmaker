@@ -1,6 +1,6 @@
 # Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
-[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) &nbsp; · &nbsp; [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) &nbsp; · &nbsp; [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) &nbsp; · &nbsp; [69 free PNGs](PARTS.md) &nbsp; · &nbsp; [Eight-pack bundle](#world-pixel-ui-bundle)
+[**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 free PNGs](PARTS.md) · [See the full packs in motion](#world-pixel-ui-bundle)
 
 [<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
 
@@ -64,6 +64,19 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 
 ## World Pixel UI Bundle
 
+[![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4)
+
+[**Video with sound · MP4**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/showcase/World-Pixel-UI.mp4) · [All eight packs](previews/world-pixel-ui.png) · [Scene and file index](showcase/scenes.json)
+
+| Mascot | Palette | Get the art |
+|:--|:--|:--|
+| Tiger | Dancheong | [Bundle exclusive · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=tiger) |
+| Sea turtle | Pasar Malam | [Indonesia · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=turtle) |
+| Luz | Cempasúchil | [Día de Muertos · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=luz) |
+| Elephant | Night Market | [Thailand · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant) |
+
+The full packs include the animated mascots, icons, frames and slots. The scenery, music and item selection sequence are for this preview only.
+
 [**Try the free demo**](https://agents.reseorch-ai.com/downloads/world-pixel-ui-demo-godot4-mv-mz.zip) · Open the Amber CRT project in Godot 4.3+ or try six window skins and 100 icons in RPG Maker MV/MZ. Includes the licences and a setup guide.
 
 [26 RPG Maker window skins](RPG-MAKER.md) · Six also appear in the free set. The bundle adds **20 more**. [All 34 Godot themes](GODOT.md) include the two Korean bonus palettes. Retro Pixel UI and India Festival provide Godot themes and PNGs. The four Retro window skins for RPG Maker are separate.
@@ -71,8 +84,6 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 [**Eight full packs and the Korean Dancheong bonus on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the trailer](https://www.youtube.com/watch?v=FpSDuiQ00GE)
 
 **$18 through January 5, 2027 at 23:59 KST (UTC+9), then $24**. Bought individually, the eight packs cost $48. Each has four palettes. The exclusive Korean bonus includes two palettes, hanok lattice frames, 24 icons and a tiger. The Retro RPG Maker products on BOOTH are sold separately.
-
-[![Eight full packs and the Korean Dancheong bonus](previews/world-pixel-ui.png)](https://www.youtube.com/watch?v=FpSDuiQ00GE)
 
 ## Compare prices
 
