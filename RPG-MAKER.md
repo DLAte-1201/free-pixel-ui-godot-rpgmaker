@@ -14,7 +14,7 @@ Click any picture for the 816 × 624 capture. The sheets fit MZ and MV. We teste
 
 Select **Free Window.png** above a preview to open its 192 × 192 sheet. Save the image, back up your project’s `img/system/Window.png`, replace it and restart playtest. Try neutral window tone (0, 0, 0).
 
-**Does the skin change text colors?** Yes. Each `Window.png` includes 32 swatches in the lower right. In the MV screenshots, item names use normal text (slot 0) and quantities use system text (slot 16). The tables give both colors from the original sheets. [Color values for all 30 skins](mv-text-colors.json)
+**Does the skin change text colors?** Yes. Each `Window.png` includes 32 swatches in the lower right. In the MV screenshots, item names use normal text (slot 0) and quantities use system text (slot 16). The tables give both colors from the original sheets. [Color values for all 30 skins](mv-text-colors.json) [Compare 16 MV captures and copy both hex colors](https://reseorch-ai.com/window-fit/colors/)
 
 Six light palettes use custom **paper settings**. [Compare with the default opacity and outline](#light-backgrounds) before choosing.
 
@@ -94,7 +94,7 @@ Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io
 
 [Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
-**Text colors change with the palette.** Of the 32 swatches, 15 vary and 17 stay the same. The free Pasar Malam `Window.png` is identical to the one in the full pack.
+**Text colors change with the palette.** Of the 32 swatches, 15 vary and 17 stay the same. The free Pasar Malam `Window.png` is identical to the one in the full pack. [Try the Sawah palette](https://reseorch-ai.com/window-fit/colors/#sawah).
 
 These four captures use [Window Fit for MV](mv/README.md). Select **Stock MV** to see each original border without the plugin. The free kit includes one of these four skins.
 
