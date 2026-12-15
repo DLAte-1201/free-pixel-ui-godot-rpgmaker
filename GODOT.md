@@ -6,7 +6,7 @@
 
 Unzip, import `project.godot` in Godot 4.3+ and press **F5**. Try ticking **Subtitles** in the sample menu.
 
-Building an inventory? [Try four selectable hotbars](HOTBAR.md) or [make one with your own choice of icons](HOTBAR.md#make-your-own-bar).
+Building an inventory? [Edit a retro hotbar in your browser](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) and export a free scene, or [try four ready-made hotbars](HOTBAR.md).
 
 ## Use it in your game
 

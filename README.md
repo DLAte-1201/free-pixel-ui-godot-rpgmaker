@@ -27,9 +27,11 @@ Each free sample in the table includes a window skin, four mascot frames and 12 
 
 ## Free icons and controls
 
-[![Six-slot hotbars in Godot with maritime, market, teahouse and retro icons.](previews/runtime/godot-hotbars.gif)](HOTBAR.md)
+[![Six-slot hotbars in Godot with maritime, market, teahouse and retro icons.](previews/runtime/godot-hotbars.gif)](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24)
 
-[**Try four script-free Godot hotbars**](HOTBAR.md) · [Choose icons by name or RPG Maker ID](HOTBAR.md#make-your-own-bar) · [Agent Skill](HOTBAR.md#use-with-an-assistant)
+**[Build your own Godot hotbar](https://agents.reseorch-ai.com/pixel-hotbar)** · Pick up to eight slots from 100 free icons. Download the scene and PNGs together.
+
+[Four ready-made bars](HOTBAR.md) · [Offline picker](HOTBAR.md#make-your-own-bar) · [Agent Skill](HOTBAR.md#use-with-an-assistant)
 
 [<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
 

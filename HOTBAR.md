@@ -2,7 +2,7 @@
 
 [![Six inventory slots in Godot. The selection moves across a ship's supplies, a Thai night market, a Japanese teahouse and a retro menu.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[Download the four Godot scenes](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Pick your own icons](#make-your-own-bar) · [Browse all 100](ICONS.md)
+**[Download the four Godot scenes](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edit a bar online](https://agents.reseorch-ai.com/pixel-hotbar) · [Offline picker](#make-your-own-bar) · [Browse all 100](ICONS.md)
 
 Unzip the project, import `project.godot` and press **F5**. Click a slot, move with the arrow keys, then press Space or Enter. The gold border marks your selection. Your game decides what a selected item does.
 
@@ -12,14 +12,16 @@ Copy a folder from `ui/panels/` into your Godot project. Open its `Hotbar.tscn` 
 
 | Folder | Six free icons | Optional full pack |
 |---|---|---|
-| sail | Tall ship, compass, chart, parrot, spyglass, treasure chest | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| thai | Tuk-tuk, mango sticky rice, elephant, basket, boat noodles, iced tea | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| wafu | Paper lantern, bento, koi, lucky cat, teapot, dango | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| retro | Bag, book, chat, clock, coin, flag | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| sail · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) | Tall ship, compass, chart, parrot, spyglass, treasure chest | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | Tuk-tuk, mango sticky rice, elephant, basket, boat noodles, iced tea | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| wafu · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#8,2,5,6,12,3) | Paper lantern, bento, koi, lucky cat, teapot, dango | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| retro · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) | Bag, book, chat, clock, coin, flag | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 
 The sample project runs without plugins or scripts. We recorded the 24 selections in Godot 4.7.2 and timed the loop for this page.
 
 ## Make your own bar
+
+[Build a hotbar in your browser](https://agents.reseorch-ai.com/pixel-hotbar). Pick a slot, tap an icon and export a ZIP. Copy the PixelHotbar folder into your Godot 4.3+ project. It includes the scene, the PNGs you picked and their licenses. The browser builds the file on your device. No sign-in or upload required.
 
 **[Get the offline picker](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)** with the 100 original free PNGs and their licenses. Unzip it, open the `pixel-ui-icons` folder and run these commands with Python 3.10 or later. No Python packages, game account or online service needed.
 
