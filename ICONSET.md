@@ -6,7 +6,7 @@ The ZIP contains `IconSet.png`, a CSV index and the licences for eight free samp
 
 ## Find one picture
 
-[Look up the free sheet IDs for a list of items](HOTBAR.md#make-your-own-bar) or export matching PNGs. The picker keeps similarly named icons from different themes separate.
+[Search by name or sheet ID](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) in your browser. Try `23` for the tall ship. **Export Godot scene** includes the selected PNGs and licences. [Offline picker](HOTBAR.md#make-your-own-bar)
 
 [**Pick one of 100 PNGs by picture**](ICONS.md) and save it at its original size.
 
