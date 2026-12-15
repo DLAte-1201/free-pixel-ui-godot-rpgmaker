@@ -92,16 +92,16 @@ To use the theme in an existing project, copy `addons/retro_pixel_ui_free` into 
 
 | Sample | Free files | Download | More palettes |
 |:--|:--|:--|:--|
-| [Retro Pixel UI](samples/retro-pixel-ui) | 16 icons, 11 controls, two cursors and Galmuri11 | [Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
-| [India Festival](samples/india-festival-pixel-ui) | 12 icons, 11 controls, two cursors and Gaju's four idle frames | [Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
+| [Retro Pixel UI](samples/retro-pixel-ui) | 16 icons, 11 controls, two cursors and Galmuri11 | [Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Compare bundle](#whats-in-the-bundle) |
+| [India Festival](samples/india-festival-pixel-ui) | 12 icons, 11 controls, two cursors and Gaju's four idle frames | [Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) | [Full pack · $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Compare bundle](#whats-in-the-bundle) |
 
 ## What's in the bundle
 
-Each of the eight packs has four palettes. The Korean bonus includes two more palettes, hanok lattice frames, 24 icons and the tiger.
+Each of the eight packs has four palettes. The Korean bonus includes two more palettes, hanok lattice frames, 24 icons and the tiger. The full Retro Pixel UI and India Festival packs are already in the bundle, so owners need not buy them twice.
 
-[26 RPG Maker window skins](RPG-MAKER.md) · Six also appear in the free set. The bundle adds **20 more**. [All 34 Godot themes](GODOT.md) include the two Korean bonus palettes. Retro Pixel UI and India Festival provide Godot themes and PNGs. The four Retro window skins for RPG Maker are separate.
+[26 RPG Maker window skins](RPG-MAKER.md) are included in the bundle. Six also appear in the free set, so the bundle adds **20 more**. [All 34 Godot themes](GODOT.md) include the two Korean bonus palettes. Retro Pixel UI and India Festival provide Godot themes and PNGs. The four Retro RPG Maker window skins are a separate pack and not in the bundle.
 
-[All 30 RPG Maker skins](RPG-MAKER.md) · [Palette index](compare.json) · [**Get the bundle · $18**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Palette index](compare.json) · [**Get the bundle · $18**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 ## Compare prices
 
