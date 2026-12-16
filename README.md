@@ -47,7 +47,7 @@ Each free sample in the table includes a window skin, four mascot frames and 12 
 
 Stock MV is on top and [Window Fit for MV](mv/README.md) is below. Both use the same skin at every width. [Try four skins](https://reseorch-ai.com/window-fit/) or [see all seven in one inventory](mv/README.md#seven-skins-in-one-scene).
 
-**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Includes a ready-to-use `IconSet.png` and a CSV index. Already have items in your game? [Add the icons without changing existing IDs](ICONSET.md).
+**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Includes a ready-to-use `IconSet.png` and a CSV index. Already have items in your game? [Add the icons without changing existing IDs](ICONSET.md). · [日本語版](ICONSET.ja.md)
 
 Open **Window.png** beside a preview and save the 192 × 192 image, or [download all seven skins](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip). Back up `img/system/Window.png`, replace it with your chosen sheet and restart playtest. Use a neutral window tone (0, 0, 0) for the original colors.
 
