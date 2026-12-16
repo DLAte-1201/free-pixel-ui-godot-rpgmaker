@@ -25,10 +25,19 @@ Tap a size to open the original transparent PNG. Save the image and add it to yo
 
 [**Save the 16∶9 frame**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/free/retro/webcam-16x9.png). Add the frame as an image source above your camera in OBS. Set the frame at (40, 40) and the 640 × 360 camera feed at (64, 64), both aligned top left.
 
+<details>
+<summary>Preview all 8 paid OBS palettes (Wafu + Retro)</summary>
+
+![Eight paid OBS overlay palettes in eight rows. Four Wafu styles (Ai, Sakura, Shu, Sumi) and four Retro styles (Fantasy, Green, Amber, Ice). Each shows a starting screen, a LIVE badge, a camera frame, a new follower alert and a bottom bar.](stream/eight-palettes.png)
+
+[Full-size version](stream/eight-palettes.png)
+
+</details>
+
 [**Eight overlay palettes · $8**](https://reseorchai.gumroad.com/l/pixel-stream-overlays-both?utm_source=github&utm_medium=guide&utm_campaign=pixel_overlays) · 152 static PNGs including chat boxes, alerts and 4∶3 camera frames. [Buy in yen](https://booth.pm/ja/items/9379018) · [All stream packs](BOOTH.md)
 
 ## Licences
 
-Use and edit these images on your own channels, including paid streams. No credit required. Please keep the files out of asset packs and sharing sites. [Yun terms](stream/free/yun/LICENSE.txt) · [OBS terms](stream/free/retro/LICENSE.txt) · [Font licence](stream/free/retro/OFL.txt)
+Use and edit these 14 free PNGs on your own channels, including paid streams. No credit required. Please keep the files out of asset packs and sharing sites. The paid palette preview above is for display only and grants no licence. [Yun terms](stream/free/yun/LICENSE.txt) · [OBS terms](stream/free/retro/LICENSE.txt) · [Font licence](stream/free/retro/OFL.txt)
 
 Created by Hardcoal Games with AI-written drawing scripts. [Game UI and demo projects](README.md)
