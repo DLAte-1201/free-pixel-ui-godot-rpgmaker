@@ -128,7 +128,13 @@ Install under `res://thai_ui/`.
 
 ## Indonesia Pasar Malam
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[<img src="previews/runtime/Pip-four-palettes.gif" width="315" alt="Under strings of lanterns, a turtle waves next to a satay skewer. The cursor skips to a cake and then a green parcel. The shop changes from blue to teal to green to red. Pip takes a bite, a heart pops up and Pip jumps.">](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/runtime/Pip-four-palettes.mp4)
+
+**Pip picks a snack** · [Watch all four palettes in 4 seconds](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/runtime/Pip-four-palettes.mp4)
+
+Staged in Godot with the paid pack's art and themes. Bring your own shop logic.
+
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=guide&utm_campaign=pip_four_palettes)
 
 Install under `res://indo_ui/`.
 
