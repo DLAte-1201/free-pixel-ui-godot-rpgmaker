@@ -22,9 +22,9 @@ Save a PNG as `img/system/Window.png` in a test copy of your project. The PNGs w
 
 | Free Window.png | Optional pack on itch.io |
 |---|---|
-| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
-| [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
-| [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · regular $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+| [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · regular $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+| [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · regular $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
 
 All three packs are already in [World Pixel UI](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths_bundle). If you own the bundle, use Part 2, files 05, 06 and 08.
 
@@ -80,9 +80,9 @@ Version 1.1 supports these nine additional MV borders. The art comes with the pa
 
 ## More palettes for the same inventory
 
-Pasar Malam is free. [See the Pantai, Rempah and Sawah windows](../RPG-MAKER.md#indonesia-pasar-malam) in the [$6 Indonesia pack](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit). World Pixel UI includes this pack too. Window Fit 1.1 also fits the borders on all three of these palettes.
+Pasar Malam is free. [See the Pantai, Rempah and Sawah windows](../RPG-MAKER.md#indonesia-pasar-malam) in the [Indonesia pack (regular $6)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit). World Pixel UI includes this pack too. Window Fit 1.1 also fits the borders on all three of these palettes.
 
-Chart is free. Brass, Storm and Tropic use the standard MV renderer. [Compare Brass, Storm and Tropic on the same inventory](../RPG-MAKER.md#age-of-sail). The [Age of Sail pack on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit) costs $6 and includes all four. If you own World Pixel UI, look for file 07 in Part 2. You already have it.
+Chart is free. Brass, Storm and Tropic use the standard MV renderer. [Compare Brass, Storm and Tropic on the same inventory](../RPG-MAKER.md#age-of-sail). The [Age of Sail pack on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit) has a regular price of $6 and includes all four. If you own World Pixel UI, look for file 07 in Part 2. You already have it.
 
 You can edit the included art and use it in commercial games without credit. Keep it inside your game. Each folder includes its licence. See the [plugin header](HardcoalWindowFit.js) for the code terms.
 

@@ -40,7 +40,7 @@ For **RPG Maker MV and MZ**, read `sheet_id` in `selection.json`. The harbor bar
 python scripts/pick.py --theme sail --show-packs whale
 ```
 
-The whale is one of 48 icons in the [US$6 Age of Sail pack](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=example&utm_campaign=pixel_hotbars). The 12 free maritime icons include the ship and parrot. The full pack is also in Part 2 of the [World Pixel UI Bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=example&utm_campaign=pixel_hotbars) as file 07. Buy it only once.
+The whale is one of 48 icons in the [Age of Sail pack (regular US$6)](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=example&utm_campaign=pixel_hotbars). The 12 free maritime icons include the ship and parrot. The full pack is also in Part 2 of the [World Pixel UI Bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=example&utm_campaign=pixel_hotbars) as file 07. Buy it only once.
 
 Already own the pack? Supply your original ZIP locally. Substitute its path in this command.
 
