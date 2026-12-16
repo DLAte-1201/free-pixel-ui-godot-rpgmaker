@@ -64,6 +64,8 @@ Click a screenshot for the native 816 × 624 view. These are actual RPG Maker MV
 | [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) · [Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · regular $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · [Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · regular $6](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) |
 | [Compare with 3 paid palettes](https://reseorch-ai.com/window-fit/colors/#pasar-malam) | [Compare with 3 paid palettes](https://reseorch-ai.com/window-fit/colors/#chart) |
 
+[Compare my Window.png](https://reseorch-ai.com/window-fit/colors/#fit) checks all 32 MV/MZ text colors against a free skin of your choice. Your file stays in your browser.
+
 Chart and Sumi use an opaque window and no text outline in these captures. [See both with stock MV settings](RPG-MAKER.md#light-backgrounds).
 
 | **Wafu Teahouse · Sumi** | **China Festival · Jade** |

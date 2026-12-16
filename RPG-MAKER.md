@@ -16,6 +16,8 @@ Select **Free Window.png** above a preview to open its 192 × 192 sheet. Save th
 
 **Does the skin change text colors?** Yes. Each `Window.png` includes 32 swatches in the lower right. In the MV screenshots, item names use normal text (slot 0) and quantities use system text (slot 16). The tables give both colors from the original sheets. [Color values for all 30 skins](mv-text-colors.json) [Compare 16 MV captures and copy both hex colors](https://reseorch-ai.com/window-fit/colors/)
 
+[Compare my Window.png](https://reseorch-ai.com/window-fit/colors/#fit) checks all 32 MV/MZ text colors against a free skin of your choice. Your file stays in your browser.
+
 Six light palettes use custom **paper settings**. [Compare with the default opacity and outline](#light-backgrounds) before choosing.
 
 [Age of Sail](#age-of-sail) · [Korean Dancheong](#korean-dancheong) · [Wafu Teahouse](#wafu-teahouse) · [China Festival](#china-festival) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Thai Night Market](#thai-night-market) · [Día de Muertos](#día-de-muertos) · [Retro Window Skins](#retro-window-skins)
