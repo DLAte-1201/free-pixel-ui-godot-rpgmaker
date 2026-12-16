@@ -18,4 +18,8 @@
 
 [有料版 World Pixel UI Bundle（itch.io）](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=guide&utm_campaign=iconset100_ja)
 
+[レトロピクセル アイコンセット（BOOTH・¥250）](https://booth.pm/ja/items/9376250) は、48種類のデザインをFantasyとAmberの2色で収録しています。
+
+無料シートのID 85〜100は、Amber版の16個と同じ絵柄です。この16個だけなら購入は不要です。残り32個は無料シートには含まれません。並び順が違うので、差し替える前にIDをご確認ください。
+
 [English](ICONSET.md) · ReSeorch.AI (Hardcoal Games)

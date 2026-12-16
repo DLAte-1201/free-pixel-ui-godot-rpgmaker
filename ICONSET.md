@@ -66,6 +66,8 @@ If your original sheet has 20 rows, IDs 0–319 keep their pictures. The two sam
 
 The [Retro Pixel Icon Set · $2](https://reseorchai.gumroad.com/l/maker-iconset-48?utm_source=github&utm_medium=guide&utm_campaign=iconset) contains 48 designs in Fantasy and Amber. Use its ZIP for Fantasy or pass the extracted `IconSet_amber.png` for Amber. You can also pass both together.
 
+The same set is available on [BOOTH for ¥250](https://booth.pm/ja/items/9376250). Free IDs 85–100 match 16 Amber icons exactly, in a different order. If you only need those 16, the free sheet has them. Check the slot IDs before replacing an existing sheet.
+
 ```sh
 python join_icons.py --base "My Game/img/system/IconSet.png" maker-iconset-48.zip --out retro
 ```
