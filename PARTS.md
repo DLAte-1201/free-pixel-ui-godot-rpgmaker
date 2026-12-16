@@ -20,7 +20,7 @@ Each set has an **816 × 180** dialogue box, a **216 × 56** nameplate and four 
 
 [Free Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Brass, Storm and Tropic with [Age of Sail · $6](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui) ([also on Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
+Add Brass, Storm and Tropic with [Age of Sail · regular $6](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui) ([also on Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
 
 ### Cempasúchil
 
@@ -34,7 +34,7 @@ Add Brass, Storm and Tropic with [Age of Sail · $6](https://dlate-1201.itch.io/
 
 [Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Papel, Plata and Vela with [Día de Muertos · $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Papel, Plata and Vela with [Día de Muertos · regular $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ### Sumi
 
@@ -48,7 +48,7 @@ Add Papel, Plata and Vela with [Día de Muertos · $6](https://dlate-1201.itch.i
 
 [Free Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
 
-Add Ai, Sakura and Shu with [Wafu Teahouse · $6](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Ai, Sakura and Shu with [Wafu Teahouse · regular $6](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ### Night Market
 
@@ -62,7 +62,7 @@ Add Ai, Sakura and Shu with [Wafu Teahouse · $6](https://dlate-1201.itch.io/waf
 
 [Free Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
-Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · regular $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ### Pasar Malam
 
@@ -76,7 +76,7 @@ Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · $6](ht
 
 [Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
-Add Pantai, Rempah and Sawah with [Indonesia Pasar Malam · $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Pantai, Rempah and Sawah with [Indonesia Pasar Malam · regular $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ## Nine-slice frames
 
@@ -97,7 +97,7 @@ For a box that fits different amounts of text, keep the corners fixed. The margi
 
 [Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Ink Wash, Lacquer and Porcelain with [China Festival · $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Ink Wash, Lacquer and Porcelain with [China Festival · regular $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ## Controls and cursors
 
@@ -119,7 +119,7 @@ Use the focus graphic for keyboard or controller navigation. Buttons, checkboxes
 
 [Free Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · regular $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ### Diwali
 
@@ -137,7 +137,7 @@ Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · $6](https://dlat
 
 [Free Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Ganesh Chaturthi, Holi and Temple with [India Festival · $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Ganesh Chaturthi, Holi and Temple with [India Festival · regular $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 
 ## Window skins
 
