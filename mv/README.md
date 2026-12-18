@@ -1,5 +1,9 @@
 # Keep lanterns round in RPG Maker MV
 
+[<img src="../showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
+
+Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.
+
 [![The same three window skins at 15 widths. Stock MV stretches each ornament on the top row. Window Fit repeats them on the bottom row.](Window-widths-MV.gif)](https://reseorch-ai.com/window-fit/)
 
 Stock MV is on top. Window Fit is below. Both rows use the same PNG, window size and icons. Watch the orange lanterns as the menu opens.
@@ -22,11 +26,11 @@ Save a PNG as `img/system/Window.png` in a test copy of your project. The PNGs w
 
 | Free Window.png | Optional pack on itch.io |
 |---|---|
-| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · regular $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
-| [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · regular $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
-| [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · regular $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths) |
+| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
+| [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · $3.00 winter](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
+| [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · $4.80 winter](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
 
-All three packs are already in [World Pixel UI](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit&utm_content=widths_bundle). If you own the bundle, use Part 2, files 05, 06 and 08.
+All three packs are already in [World Pixel UI](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths_bundle). If you own the bundle, use Part 2, files 05, 06 and 08.
 
 ## Compare a full inventory
 
@@ -80,10 +84,10 @@ Version 1.1 supports these nine additional MV borders. The art comes with the pa
 
 ## More palettes for the same inventory
 
-Pasar Malam is free. [See the Pantai, Rempah and Sawah windows](../RPG-MAKER.md#indonesia-pasar-malam) in the [Indonesia pack (regular $6)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit). World Pixel UI includes this pack too. Window Fit 1.1 also fits the borders on all three of these palettes.
+Pasar Malam is free. [See the Pantai, Rempah and Sawah windows](../RPG-MAKER.md#indonesia-pasar-malam) in the [Indonesia pack ($4.80 winter)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui). World Pixel UI includes this pack too. Window Fit 1.1 also fits the borders on all three of these palettes.
 
-Chart is free. Brass, Storm and Tropic use the standard MV renderer. [Compare Brass, Storm and Tropic on the same inventory](../RPG-MAKER.md#age-of-sail). The [Age of Sail pack on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv_guide&utm_campaign=window_fit) has a regular price of $6 and includes all four. If you own World Pixel UI, look for file 07 in Part 2. You already have it.
+Chart is free. Brass, Storm and Tropic use the standard MV renderer. [Compare Brass, Storm and Tropic on the same inventory](../RPG-MAKER.md#age-of-sail). The [Age of Sail pack on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) includes all four for $4.80 during the winter sale (usually $6). If you own World Pixel UI, look for file 07 in Part 2. You already have it.
 
 You can edit the included art and use it in commercial games without credit. Keep it inside your game. Each folder includes its licence. See the [plugin header](HardcoalWindowFit.js) for the code terms.
 
-Hardcoal Games used AI-assisted Python scripts to draw the original artwork and Claude to write the optional plugin. [Kit contents and checksum](kit.json) · [Capture details](media.json)
+[Kit contents and checksum](kit.json) · [Capture details](media.json)
