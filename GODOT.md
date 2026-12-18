@@ -1,5 +1,9 @@
 # Godot · Amber CRT
 
+[<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
+
+Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.
+
 ![Godot buttons change on hover and press. The Music and Subtitles checkboxes switch on and off.](previews/runtime/amber-controls.gif)
 
 [**Download free ZIP**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Source](samples/retro-pixel-ui-godot) · [Still](previews/runtime/amber.png)
@@ -18,9 +22,9 @@ We captured scripted clicks in Godot 4.7.2. The download needs no scripts or plu
 
 ## 34 Godot themes
 
-[Retro Pixel UI · regular USD 6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=amber_crt) adds Fantasy, Green Terminal and Ice LCD to Amber. [Compare all four](#retro-pixel-ui).
+[Retro Pixel UI · $4.80 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) adds Fantasy, Green Terminal and Ice LCD to Amber. [Compare all four](#retro-pixel-ui).
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) through January 5, 2027 at 23:59 KST, then $24. Includes all eight packs plus Hanji and Dancheong.
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) through January 5, 2027 at 23:59 KST, then $24. Includes all eight packs plus Hanji and Dancheong.
 
 [Bundle on Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
@@ -34,7 +38,7 @@ For a paid theme, copy its entire folder from `godot/` to your project root. Use
 
 ## Retro Pixel UI
 
-[Free Amber demo](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free Amber demo](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · $4.80 winter on itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 Install under `res://retro_ui/`.
 
@@ -48,7 +52,7 @@ Install under `res://retro_ui/`.
 
 ## Korean Dancheong
 
-Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
+Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
 Install under `res://korea_bonus/`.
 
@@ -58,7 +62,7 @@ Install under `res://korea_bonus/`.
 
 ## Age of Sail
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Full pack · $4.80 winter on itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 Install under `res://sail_ui/`.
 
@@ -72,7 +76,7 @@ Install under `res://sail_ui/`.
 
 ## India Festival
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [Full pack · $3.00 winter on itch.io](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui)
 
 Install under `res://india_ui/`.
 
@@ -86,7 +90,7 @@ Install under `res://india_ui/`.
 
 ## China Festival
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 Install under `res://china_ui/`.
 
@@ -100,7 +104,7 @@ Install under `res://china_ui/`.
 
 ## Wafu Teahouse
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥500 on BOOTH](https://booth.pm/ja/items/9376337)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $3.00 winter on itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 on BOOTH](https://booth.pm/ja/items/9376337)
 
 Install under `res://wafu_ui/`.
 
@@ -114,7 +118,7 @@ Install under `res://wafu_ui/`.
 
 ## Thai Night Market
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Full pack · $4.80 winter on itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
 
 Install under `res://thai_ui/`.
 
@@ -134,7 +138,7 @@ Install under `res://thai_ui/`.
 
 Staged in Godot with the paid pack's art and themes. Bring your own shop logic.
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=guide&utm_campaign=pip_four_palettes)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Full pack · $4.80 winter on itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 Install under `res://indo_ui/`.
 
@@ -148,7 +152,7 @@ Install under `res://indo_ui/`.
 
 ## Día de Muertos
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · $3.00 winter on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
 
 Install under `res://muertos_ui/`.
 
@@ -160,6 +164,6 @@ Install under `res://muertos_ui/`.
 |:--|:--|
 | [![Plata in Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela in Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
+[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
 
 The comparison tables show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.

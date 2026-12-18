@@ -1,5 +1,11 @@
 # 69 free pixel UI PNGs for games
 
+[<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
+
+Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.
+
+[![Watch four working inventory menus with different icons, frames and mascots](showcase/World-Pixel-UI.gif)](showcase/README.md)
+
 Click any picture to open its original PNG, then save it. Each free ZIP includes the licence. You can edit this art and ship it in commercial games without credit. Do not redistribute it as assets.
 
 [Dialogue boxes](#dialogue-boxes) · [Nine-slice frames](#nine-slice-frames) · [Controls and cursors](#controls-and-cursors) · [Window skins](#window-skins) · [100 more icons](ICONS.md)
@@ -20,7 +26,7 @@ Each set has an **816 × 180** dialogue box, a **216 × 56** nameplate and four 
 
 [Free Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Brass, Storm and Tropic with [Age of Sail · regular $6](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui) ([also on Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
+Add Brass, Storm and Tropic with [Age of Sail · $4.80 winter](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([also on Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
 
 ### Cempasúchil
 
@@ -34,7 +40,7 @@ Add Brass, Storm and Tropic with [Age of Sail · regular $6](https://dlate-1201.
 
 [Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Papel, Plata and Vela with [Día de Muertos · regular $6](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Papel, Plata and Vela with [Día de Muertos · $3.00 winter](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui).
 
 ### Sumi
 
@@ -48,7 +54,7 @@ Add Papel, Plata and Vela with [Día de Muertos · regular $6](https://dlate-120
 
 [Free Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
 
-Add Ai, Sakura and Shu with [Wafu Teahouse · regular $6](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Ai, Sakura and Shu with [Wafu Teahouse · $3.00 winter](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui).
 
 ### Night Market
 
@@ -62,7 +68,7 @@ Add Ai, Sakura and Shu with [Wafu Teahouse · regular $6](https://dlate-1201.itc
 
 [Free Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
-Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · regular $6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · $4.80 winter](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui).
 
 ### Pasar Malam
 
@@ -76,7 +82,7 @@ Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · regula
 
 [Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
-Add Pantai, Rempah and Sawah with [Indonesia Pasar Malam · regular $6](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Pantai, Rempah and Sawah with [Indonesia Pasar Malam · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui).
 
 ## Nine-slice frames
 
@@ -97,7 +103,7 @@ For a box that fits different amounts of text, keep the corners fixed. The margi
 
 [Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Ink Wash, Lacquer and Porcelain with [China Festival · regular $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Ink Wash, Lacquer and Porcelain with [China Festival · regular $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui).
 
 ## Controls and cursors
 
@@ -119,7 +125,7 @@ Use the focus graphic for keyboard or controller navigation. Buttons, checkboxes
 
 [Free Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · regular $6](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · $4.80 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui).
 
 ### Diwali
 
@@ -137,7 +143,7 @@ Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · regular $6](http
 
 [Free Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Ganesh Chaturthi, Holi and Temple with [India Festival · regular $6](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
+Add Ganesh Chaturthi, Holi and Temple with [India Festival · $3.00 winter](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui).
 
 ## Window skins
 
@@ -169,6 +175,6 @@ Add Amber CRT, Fantasy and Ice LCD with [Retro Window Skins · $3](https://reseo
 
 [Compare the Godot themes](GODOT.md) · [Compare the RPG Maker skins](RPG-MAKER.md)
 
-[World Pixel UI Bundle · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui) includes the eight regional and retro UI packs plus the Korean bonus. The Retro Window Skins pack for RPG Maker is sold separately. [Check which packs fit your project](README.md#compare-prices).
+[World Pixel UI Bundle · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) includes the eight regional and retro UI packs plus the Korean bonus. The Retro Window Skins pack for RPG Maker is sold separately. [Check which packs fit your project](README.md#compare-prices).
 
 [Browse the sample folders](samples) · [All free downloads](README.md)
