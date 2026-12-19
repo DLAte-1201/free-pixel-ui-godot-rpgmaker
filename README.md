@@ -14,7 +14,7 @@
 
 [**8 packs + Korean Dancheong bonus · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Play with sound](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**$9, 50% off the $18 regular price, through January 5, 2027 at 15:00 UTC, then $18**. The eight packs cost $31.20 together at winter prices, or $48 at regular prices. The bundle adds two Korean palettes.
+**$9 on itch.io until January 5, 2027 at 15:00 UTC, then $24.** The winter sale takes 50% off the $18 launch price. The eight packs cost $31.20 together at winter prices, or $48 at regular prices. The bundle adds two Korean palettes.
 
 | Play scene | Free sample | Full pack |
 |:--|:--|:--|
