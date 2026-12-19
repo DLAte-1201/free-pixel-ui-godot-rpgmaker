@@ -103,7 +103,7 @@ For a box that fits different amounts of text, keep the corners fixed. The margi
 
 [Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
-Add Ink Wash, Lacquer and Porcelain with [China Festival · regular $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui).
+Add Ink Wash, Lacquer and Porcelain with [China Festival · $3.00 winter](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui).
 
 ## Controls and cursors
 
@@ -175,6 +175,6 @@ Add Amber CRT, Fantasy and Ice LCD with [Retro Window Skins · $3](https://reseo
 
 [Compare the Godot themes](GODOT.md) · [Compare the RPG Maker skins](RPG-MAKER.md)
 
-[World Pixel UI Bundle · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) includes the eight regional and retro UI packs plus the Korean bonus. The Retro Window Skins pack for RPG Maker is sold separately. [Check which packs fit your project](README.md#compare-prices).
+[World Pixel UI Bundle · $9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) includes the eight regional and retro UI packs plus the Korean bonus. The Retro Window Skins pack for RPG Maker is sold separately. [Check which packs fit your project](README.md#compare-prices).
 
 [Browse the sample folders](samples) · [All free downloads](README.md)
