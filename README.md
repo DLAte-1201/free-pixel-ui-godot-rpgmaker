@@ -120,6 +120,10 @@ Each of the eight packs has four palettes. The Korean bonus includes two more pa
 
 Sumi and Chart are both free as RPG Maker window skins. Their complete Godot themes come in two separate packs.
 
+**Need the dialogue art too?** The individual [Sumi](PARTS.md#sumi) and [Chart](PARTS.md#chart) samples each include a window skin, six dialogue and button PNGs, and 12 icons. All 19 files match the full pack byte for byte. You can ship them in a [commercial game](LICENSE.md#free-samples) for free.
+
+For the menus shown in the [Sumi](previews/compare/godot/wafu-sumi.png) and [Chart](previews/compare/godot/sail-chart.png) Godot previews, each full pack adds four ready-made themes, three more window skins and save-slot artwork. During the winter sale, the [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) costs $1.20 more than the two packs together and adds six other packs plus the Korean bonus.
+
 These examples use itch.io winter prices until January 5, 2027 at 15:00 UTC. Check the linked stores for current prices.
 
 | Engine | Palettes | Files or packs you need | Winter USD before tax | Quote |
