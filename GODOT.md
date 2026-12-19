@@ -24,7 +24,7 @@ We captured scripted clicks in Godot 4.7.2. The download needs no scripts or plu
 
 [Retro Pixel UI · $4.80 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) adds Fantasy, Green Terminal and Ice LCD to Amber. [Compare all four](#retro-pixel-ui).
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) through January 5, 2027 at 23:59 KST, then $24. Includes all eight packs plus Hanji and Dancheong.
+[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) through January 5, 2027 at 15:00 UTC, then $18. Includes all eight packs plus Hanji and Dancheong.
 
 [Bundle on Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
@@ -52,7 +52,7 @@ Install under `res://retro_ui/`.
 
 ## Korean Dancheong
 
-Bundle exclusive · [World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
+Bundle exclusive · [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
 Install under `res://korea_bonus/`.
 
@@ -90,7 +90,7 @@ Install under `res://india_ui/`.
 
 ## China Festival
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · regular USD 6 on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · $3.00 winter on itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 Install under `res://china_ui/`.
 
@@ -164,6 +164,6 @@ Install under `res://muertos_ui/`.
 |:--|:--|
 | [![Plata in Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela in Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
+[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle) · [Free samples and licences](README.md#files-and-licence) · [File index](compare.json)
 
 The comparison tables show the paid editions. Each pack has its own licence. India, China and Día de Muertos include additional respectful-use terms. The guides contain previews only.

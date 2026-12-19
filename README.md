@@ -6,27 +6,27 @@
 
 [**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 free PNGs](PARTS.md)
 
-[**See the eight-pack bundle in action · $18**](#world-pixel-ui-bundle) · [**Drag to compare four RPG Maker MV skins**](https://reseorch-ai.com/window-fit/) · [Install Window Fit](mv/README.md) · [Download all seven skins, 100 icons and the optional MV plugin](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
+[**See the eight-pack bundle in action · $9**](#world-pixel-ui-bundle) · [**Drag to compare four RPG Maker MV skins**](https://reseorch-ai.com/window-fit/) · [Install Window Fit](mv/README.md) · [Download all seven skins, 100 icons and the optional MV plugin](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
 
 [![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-[**8 packs + Korean Dancheong bonus · $18 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Play with sound](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+[**8 packs + Korean Dancheong bonus · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Play with sound](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**$18 through January 5, 2027 at 23:59 KST (UTC+9), then $24**. The eight packs cost $34.20 together at winter prices, or $48 at regular prices. The bundle adds two Korean palettes.
+**$9, 50% off the $18 regular price, through January 5, 2027 at 15:00 UTC, then $18**. The eight packs cost $31.20 together at winter prices, or $48 at regular prices. The bundle adds two Korean palettes.
 
 | Play scene | Free sample | Full pack |
 |:--|:--|:--|
-| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | Bundle only | [Bundle · $18](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
+| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | Bundle only | [Bundle · $9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
 | [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [Four Godot palettes](GODOT.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 preview icons | [Indonesia · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
 | [Luz](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · 4/5 preview icons | [Día de Muertos · $3.00 winter](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=luz) |
 | [Elephant](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · 4/5 preview icons | [Thailand · $4.80 winter](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=elephant) |
 
-**Winter Sale on itch.io, 2026-12-17 18:00 UTC until 2027-01-05 15:00 UTC.** Each of these seven packs is $6 before and after those times. The bundle, China Festival and emotes are not in this sale.
+**Winter Sale on itch.io, 2026-12-17 18:00 UTC until 2027-01-05 15:00 UTC.** Each of these eight packs is $6 before and after those times. The emotes are not in this sale.
 
 - **20% off, $4.80**  [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) · [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) · [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui) · [Indonesia Pasar Malam](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
-- **50% off, $3.00**  [Día de Muertos](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui) · [India Festival](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui) · [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui)
+- **50% off, $3.00**  [Día de Muertos](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui) · [India Festival](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui) · [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [China Festival](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 Each free sample in the table includes a window skin, four mascot frames and 12 icons. Each full pack includes all five icons from its scene. The scenery, music and selection sequence are for this preview only.
 
@@ -75,7 +75,7 @@ Chart and Sumi use an opaque window and no text outline in these captures. [See 
 | **Wafu Teahouse · Sumi** | **China Festival · Jade** |
 |:--|:--|
 | [![Sumi window skin running in RPG Maker MV](previews/compare/light/wafu-sumi.png)](previews/compare/light/wafu-sumi.png) | [![Jade window skin running in RPG Maker MV](previews/runtime/china-jade.png)](previews/runtime/china-jade.png) |
-| [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/system/Window.png) · [Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $3.00 winter](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) | [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) · [Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · regular $6](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui) |
+| [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/system/Window.png) · [Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $3.00 winter](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) | [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) · [Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Full pack · $3.00 winter](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui) |
 
 | **Día de Muertos · Cempasúchil** | **Thailand · Night Market** |
 |:--|:--|
@@ -114,20 +114,20 @@ Each of the eight packs has four palettes. The Korean bonus includes two more pa
 
 [26 RPG Maker window skins](RPG-MAKER.md) are included in the bundle. Six also appear in the free set, so the bundle adds **20 more**. [All 34 Godot themes](GODOT.md) include the two Korean bonus palettes. Retro Pixel UI and India Festival provide Godot themes and PNGs. The four Retro RPG Maker window skins are a separate pack and not in the bundle.
 
-[Palette index](compare.json) · [**Get the bundle · $18**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Palette index](compare.json) · [**Get the bundle · $9 winter**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 ## Compare prices
 
 Sumi and Chart are both free as RPG Maker window skins. Their complete Godot themes come in two separate packs.
 
-These examples use itch.io winter prices until January 5, 2027 at 15:00 UTC. The $18 bundle offer ends one minute earlier. Check the linked stores for current prices.
+These examples use itch.io winter prices until January 5, 2027 at 15:00 UTC. Check the linked stores for current prices.
 
 | Engine | Palettes | Files or packs you need | Winter USD before tax | Quote |
 |:--|:--|:--|--:|:--|
 | RPG Maker | Sumi + Chart | [Free skins ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) | $0 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Sumi,Chart) |
 | Godot | Sumi + Chart | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) + [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) | $7.80 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=godot&palettes=Sumi,Chart) |
 | RPG Maker | Shu + Sakura | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) includes both | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Shu,Sakura) |
-| RPG Maker | Hanji + Ice | [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [Retro skins](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $21 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
+| RPG Maker | Hanji + Ice | [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [Retro skins](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
 
 For a custom quote, open a JSON link and replace the names after `palettes=` with comma-separated names from the [palette index](compare.json). Each required pack counts once. The quote includes free matches and checks the bundle price.
 
