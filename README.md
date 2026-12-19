@@ -2,7 +2,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**Pick your engine.** [Try a working Godot menu](GODOT.md) or [compare RPG Maker window skins](RPG-MAKER.md). The samples are free for commercial games.
+**Pick your engine.** [Try a working Godot menu](GODOT.md) or [compare RPG Maker window skins](RPG-MAKER.md). The samples are free for commercial games. [Set up keyboard navigation in Godot 4](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
 
 [**Godot demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 free icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 free PNGs](PARTS.md)
 

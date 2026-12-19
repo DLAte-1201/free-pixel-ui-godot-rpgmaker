@@ -12,6 +12,18 @@ Unzip, import `project.godot` in Godot 4.3+ and press **F5**. Try ticking **Subt
 
 Building an inventory? [Edit a retro hotbar in your browser](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) and export a free scene, or [try four ready-made hotbars](HOTBAR.md).
 
+## Skip disabled controls with Tab in Godot 4
+
+Try this in a copy of the [Amber demo scene](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/demo.tscn). Both dimmed controls still receive keyboard focus in the original sample. You can skip them without changing the artwork.
+
+1. Under `Margin/Root/Controls`, select `Buttons/Disabled` and `Checks/CheckDisabled`.
+2. In the Inspector, set **Focus → Mode** to **None** on both. Leave the other controls alone. [Godot’s focus modes](https://docs.godotengine.org/en/stable/classes/class_control.html#enum-control-focusmode) determine which controls can receive focus.
+3. Run the scene, focus **Button**, then press Tab four times. Expect **Toggled → Music → Subtitles → Button**. Shift+Tab should take you back to **Subtitles**. Press Enter to toggle it.
+
+We tested this focus order in Godot 4.7.2. The GIF above shows the original mouse controls. The free project includes everything needed for this exercise.
+
+For three more color palettes, see [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=amber_keyboard_1220&utm_content=retro-pixel-ui). For all eight packs and the Korean bonus, see the [World Pixel UI Bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=amber_keyboard_1220&utm_content=world-pixel-ui-bundle).
+
 ## Use it in your game
 
 Copy `addons/retro_pixel_ui_free` into your project's `addons` folder. Set a parent Control's **Theme** to `amber.tres` and **Texture Filter** to **Nearest**. Button, CheckBox and Label inherit the theme. Use a dark background.
