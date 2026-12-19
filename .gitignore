@@ -1,0 +1,17 @@
+# Files that Godot, Python and operating systems create on each machine.
+# Godot template: https://github.com/aaronfranke/gitignore/blob/main/Godot.gitignore
+
+# Godot editor cache and per-machine import settings
+.godot/
+*.import
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Windows, macOS and editors
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+*.swp
