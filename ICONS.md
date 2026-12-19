@@ -89,7 +89,7 @@ Pick a theme, edit six free icons in your browser, then download the hotbar as a
 
 ## Matching game UI
 
-[**All eight UI packs and the Korean bonus · $9 winter through January 5, 2027 at 15:00 UTC, then $18**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**All eight UI packs and the Korean bonus · $9 on itch.io until January 5, 2027 at 15:00 UTC, then $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [Try 69 more free PNGs](PARTS.md) · [Compare window skins](RPG-MAKER.md) · [Compare Godot themes](GODOT.md)
 

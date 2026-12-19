@@ -14,7 +14,7 @@ Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return t
 
 [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
-The winter price runs through January 5, 2027 at 15:00 UTC. The regular price is $18.
+The $9 winter price on itch.io ends January 5, 2027 at 15:00 UTC. The bundle then costs $24.
 
 Click any picture for the 816 × 624 capture. The sheets fit MZ and MV. We tested them in RPG Maker MV 1.6.1. The [inventory icons](https://booth.pm/ja/items/9376250), Galmuri11 font and test scene are separate from the window skins.
 

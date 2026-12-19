@@ -24,7 +24,7 @@ We captured scripted clicks in Godot 4.7.2. The download needs no scripts or plu
 
 [Retro Pixel UI · $4.80 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) adds Fantasy, Green Terminal and Ice LCD to Amber. [Compare all four](#retro-pixel-ui).
 
-[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) through January 5, 2027 at 15:00 UTC, then $18. Includes all eight packs plus Hanji and Dancheong.
+[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) until January 5, 2027 at 15:00 UTC, then $24. Includes all eight packs plus Hanji and Dancheong.
 
 [Bundle on Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Watch the mascots and inventory in motion](README.md#world-pixel-ui-bundle)
 
