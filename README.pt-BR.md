@@ -14,7 +14,7 @@
 
 [**8 packs + bônus Korean Dancheong · $9 no itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Reproduzir com som](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**$9 no itch.io até 5 de janeiro de 2027 às 15:00 UTC, depois $24.** A winter sale oferece 50% de desconto sobre o preço de lançamento de $18. Os oito packs custam $31.20 juntos nos preços de winter, ou $48 nos preços regulares. O bundle adiciona duas paletas Korean.
+**$9 no itch.io até 5 de janeiro de 2027 às 15:00 UTC, depois $24.** A promoção de inverno oferece 50% de desconto sobre o preço de lançamento de $18. Os oito packs custam $31.20 juntos nos preços de inverno, ou $48 nos preços regulares. O bundle adiciona duas paletas coreanas.
 
 | Testar cena | Amostra grátis | Pack completo |
 |:--|:--|:--|
