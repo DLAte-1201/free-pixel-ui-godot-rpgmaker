@@ -1,5 +1,7 @@
 # Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
+**Languages:** [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md) · [Português (Brasil)](README.pt-BR.md) · [简体中文](README.zh-Hans.md)
+
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
 **Pick your engine.** [Try a working Godot menu](GODOT.md) or [compare RPG Maker window skins](RPG-MAKER.md). The samples are free for commercial games. [Set up keyboard navigation in Godot 4](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).

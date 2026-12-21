@@ -1,5 +1,7 @@
 # Four inventories in Godot 4
 
+**Languages:** [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md) · [Português (Brasil)](README.pt-BR.md) · [简体中文](README.zh-Hans.md)
+
 [<img src="../showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
 Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.
