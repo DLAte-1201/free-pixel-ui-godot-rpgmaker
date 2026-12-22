@@ -43,4 +43,4 @@ Abra o **START-HERE.txt** depois de extrair o ZIP. O uso comercial nos seus pró
 
 Todos os preços estão em ienes. A página do BOOTH exibe o preço e os termos atuais de cada item.
 
-[Amostras gratuitas de UI de jogos](README.pt-BR.md) · [Skins de RPG Maker](RPG-MAKER.md) · [Temas de Godot](GODOT.pt-BR.md)
+[Amostras gratuitas de UI de jogos](README.pt-BR.md) · [Skins de RPG Maker](RPG-MAKER.pt-BR.md) · [Temas de Godot](GODOT.pt-BR.md)

@@ -10,7 +10,7 @@ Die Winter-Angebote auf itch.io enden am 5. Januar 2027 um 15:00 UTC. Einzelpake
 
 Entpacken, `project.godot` in Godot 4.3+ importieren und **F5** drücken. Aktiviere zum Testen **Subtitles** im Beispielmenü.
 
-Baust du gerade ein Inventar? [Bearbeite eine Retro-Hotbar direkt im Browser](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) und exportiere eine kostenlose Szene, oder [probiere vier fertige Hotbars aus](HOTBAR.md).
+Baust du gerade ein Inventar? [Bearbeite eine Retro-Hotbar direkt im Browser](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) und exportiere eine kostenlose Szene, oder [probiere vier fertige Hotbars aus](HOTBAR.de.md).
 
 ## Deaktivierte Steuerelemente in Godot 4 mit Tab überspringen
 
@@ -38,13 +38,13 @@ Wir haben die geskripteten Klicks in Godot 4.7.2 aufgenommen. Der Download benö
 
 [World Pixel UI Bundle · USD 9 Winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) bis zum 5. Januar 2027 um 15:00 UTC, danach $24. Enthält alle acht Packs plus Hanji und Dancheong.
 
-[Bundle auf Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Sieh dir die Maskottchen und das Inventar in Aktion an](README.md#world-pixel-ui-bundle)
+[Bundle auf Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Sieh dir die Maskottchen und das Inventar in Aktion an](README.de.md#world-pixel-ui-bundle)
 
 Die folgenden Premium-Themes nutzen dasselbe 240 × 112 Menü in Godot 4.7.2. Jedes Theme enthält einen eigenen Panel-Hintergrund. Abgedunkelte Steuerelemente sind deaktiviert.
 
 Kopiere bei einem Premium-Theme den gesamten Ordner aus `godot/` in dein Projektverzeichnis. Verwende ein Panel hinter den Steuerelementen, um die Lesbarkeit des Textes auf hellen Farbpaletten zu gewährleisten.
 
-[Buttons und Cursor](PARTS.md) · [Preise vergleichen](README.md#compare-prices) · [RPG Maker Skins](RPG-MAKER.md) · [Alle Samples](README.de.md)
+[Buttons und Cursor](PARTS.md) · [Preise vergleichen](README.md#compare-prices) · [RPG Maker Skins](RPG-MAKER.de.md) · [Alle Samples](README.de.md)
 
 [Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
 
@@ -64,7 +64,7 @@ Installieren unter `res://retro_ui/`.
 
 ## Korean Dancheong
 
-Exklusiv im Bundle · [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Maskottchen und Inventar in Aktion ansehen](README.md#world-pixel-ui-bundle)
+Exklusiv im Bundle · [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Maskottchen und Inventar in Aktion ansehen](README.de.md#world-pixel-ui-bundle)
 
 Installieren unter `res://korea_bonus/`.
 
@@ -176,6 +176,6 @@ Installieren unter `res://muertos_ui/`.
 |:--|:--|
 | [![Plata in Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela in Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 9 Winter-Angebot](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Maskottchen und Inventar in Aktion ansehen](README.md#world-pixel-ui-bundle) · [Kostenlose Samples und Lizenzen](README.md#files-and-licence) · [Dateiverzeichnis](compare.json)
+[World Pixel UI Bundle · USD 9 Winter-Angebot](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Maskottchen und Inventar in Aktion ansehen](README.de.md#world-pixel-ui-bundle) · [Kostenlose Samples und Lizenzen](README.md#files-and-licence) · [Dateiverzeichnis](compare.json)
 
 Die Vergleichstabellen zeigen die kostenpflichtigen Editionen. Jedes Pack hat eine eigene Lizenz. India, China und Día de Muertos enthalten zusätzliche Bestimmungen zur respektvollen Nutzung. Die Guides enthalten nur Vorschau-Material.

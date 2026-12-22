@@ -43,4 +43,4 @@ ZIPを展開した後、**START-HERE.txt**を開いてください。ご自身�
 
 価格はすべて日本円です。各商品の最新価格と利用条件はBOOTHの商品ページをご確認ください。
 
-[無料ゲームUIサンプル](README.ja.md) · [RPGツクール用スキン](RPG-MAKER.md) · [Godotテーマ](GODOT.md)
+[無料ゲームUIサンプル](README.ja.md) · [RPGツクール用スキン](RPG-MAKER.ja.md) · [Godotテーマ](GODOT.md)

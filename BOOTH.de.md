@@ -43,4 +43,4 @@
 
 Alle Preise sind in Yen angegeben. Die jeweilige BOOTH-Seite zeigt den aktuellen Preis und die Bedingungen für jeden Artikel.
 
-[Kostenlose Spiel-UI-Vorlagen](README.de.md) · [RPG-Maker-Skins](RPG-MAKER.md) · [Godot-Themes](GODOT.de.md)
+[Kostenlose Spiel-UI-Vorlagen](README.de.md) · [RPG-Maker-Skins](RPG-MAKER.de.md) · [Godot-Themes](GODOT.de.md)

@@ -2,7 +2,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**使用するエンジンを選択してください。** [動作するGodotメニューを試す](GODOT.md) または [RPG Makerのウィンドウスキンを比較する](RPG-MAKER.md)。サンプルは商用ゲームで無料で使用できます。[Godot 4でのキーボードナビゲーションの設定方法](GODOT.md#skip-disabled-controls-with-tab-in-godot-4)。
+**使用するエンジンを選択してください。** [動作するGodotメニューを試す](GODOT.md) または [RPG Makerのウィンドウスキンを比較する](RPG-MAKER.ja.md)。サンプルは商用ゲームで無料で使用できます。[Godot 4でのキーボードナビゲーションの設定方法](GODOT.md#skip-disabled-controls-with-tab-in-godot-4)。
 
 [**Godotデモ ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**RPG Maker用スキン7種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**無料アイコン100種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [無料PNG素材69種](PARTS.md)
 
@@ -40,7 +40,7 @@
 
 **[自分だけのGodotホットバーを作成](https://agents.reseorch-ai.com/pixel-hotbar)** · 100種類の無料アイコンから最大8スロットを選択可能。シーンファイルとPNG画像をセットでダウンロードできます。
 
-[4種類のプリセットバー](HOTBAR.md) · [オフラインピッカー](HOTBAR.md#make-your-own-bar) · [Agent Skill](HOTBAR.md#use-with-an-assistant)
+[4種類のプリセットバー](HOTBAR.ja.md) · [オフラインピッカー](HOTBAR.ja.md#make-your-own-bar) · [Agent Skill](HOTBAR.md#use-with-an-assistant)
 
 [<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
 
@@ -56,7 +56,7 @@
 
 上段は標準のMV、下段は [Window Fit for MV](mv/README.md) です。どちらもすべての幅において同じスキンを使用しています。 [4種類のスキンを試す](https://reseorch-ai.com/window-fit/) か、[インベントリ画面で全7種類を確認する](mv/README.md#seven-skins-in-one-scene)。
 
-**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · すぐに使える `IconSet.png` とCSVインデックスが含まれています。すでにゲーム内にアイテムがある場合でも、[既存のIDを変更せずにアイコンを追加できます](ICONSET.md)。 · [日本語版](ICONSET.ja.md)
+**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · すぐに使える `IconSet.png` とCSVインデックスが含まれています。すでにゲーム内にアイテムがある場合でも、[既存のIDを変更せずにアイコンを追加できます](ICONSET.ja.md)。 · [日本語版](ICONSET.ja.md)
 
 プレビューの横で **Window.png** を開き、192 × 192 の画像を保存するか、[7種類のスキンをすべてダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip)してください。`img/system/Window.png` をバックアップした後、選択したシートに置き換えてからプレイテストを再起動します。元の色を使用する場合は、ニュートラルなウィンドウカラー (0, 0, 0) を使用してください。
 
@@ -70,7 +70,7 @@
 
 [Window.png を比較する](https://reseorch-ai.com/window-fit/colors/#fit) では、選択した無料スキンと MV/MZ の全 32 色のテキストカラーを照合できます。ファイルがブラウザ外に送信されることはありません。
 
-これらのスクリーンショットでは、Chart と Sumi は不透明なウィンドウを使用しており、テキストの縁取りはありません。[MV の標準設定で両方を確認する](RPG-MAKER.md#light-backgrounds)
+これらのスクリーンショットでは、Chart と Sumi は不透明なウィンドウを使用しており、テキストの縁取りはありません。[MV の標準設定で両方を確認する](RPG-MAKER.ja.md#light-backgrounds)
 
 | **Wafu Teahouse · Sumi** | **China Festival · Jade** |
 |:--|:--|
@@ -112,7 +112,7 @@
 
 8つのパックにはそれぞれ4つのパレットが含まれています。韓国語ボーナスには、さらに2つのパレット、韓屋（ハノク）の格子模様フレーム、24個のアイコン、そして虎が含まれています。Retro Pixel UIおよびIndia Festivalパックはすでにバンドルに含まれているため、すでに所有している場合は再度購入する必要はありません。
 
-このバンドルには [26 RPG Maker window skins](RPG-MAKER.md) が含まれています。そのうち6つは無料セットにも含まれているため、バンドルによって**さらに20個**が追加されます。[All 34 Godot themes](GODOT.md) には、2つの韓国語ボーナスパレットが含まれています。Retro Pixel UI と India Festival は、GodotテーマとPNGを提供します。4つの Retro RPG Maker window skins は別パックであり、バンドルには含まれていません。
+このバンドルには [26 RPG Maker window skins](RPG-MAKER.ja.md) が含まれています。そのうち6つは無料セットにも含まれているため、バンドルによって**さらに20個**が追加されます。[All 34 Godot themes](GODOT.md) には、2つの韓国語ボーナスパレットが含まれています。Retro Pixel UI と India Festival は、GodotテーマとPNGを提供します。4つの Retro RPG Maker window skins は別パックであり、バンドルには含まれていません。
 
 [パレット・インデックス](compare.json) · [**バンドルを購入する · $9 winter**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 

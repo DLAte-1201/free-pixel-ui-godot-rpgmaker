@@ -10,7 +10,7 @@
 
 แตกไฟล์แล้วนำเข้า `project.godot` ใน Godot 4.3+ จากนั้นกด **F5** ลองติ๊กเลือก **Subtitles** ในเมนูตัวอย่าง
 
-กำลังทำระบบ Inventory อยู่ใช่ไหม? [แก้ไข retro hotbar ผ่านเบราว์เซอร์](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) และ export scene ไปใช้ได้ฟรี หรือ [ลองเลือกใช้ hotbar แบบสำเร็จรูป 4 แบบ](HOTBAR.md)
+กำลังทำระบบ Inventory อยู่ใช่ไหม? [แก้ไข retro hotbar ผ่านเบราว์เซอร์](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) และ export scene ไปใช้ได้ฟรี หรือ [ลองเลือกใช้ hotbar แบบสำเร็จรูป 4 แบบ](HOTBAR.th.md)
 
 ## วิธีข้าม Control ที่ถูก Disable ด้วยปุ่ม Tab ใน Godot 4
 
@@ -44,7 +44,7 @@
 
 สำหรับธีมแบบชำระเงิน ให้คัดลอกโฟลเดอร์ทั้งหมดจาก `godot/` ไปยัง root ของโปรเจกต์ แนะนำให้ใช้ Panel วางไว้ด้านหลังคอนโทรล เพื่อให้อ่านข้อความได้ชัดเจนเมื่อใช้กับพาเลทสีโทนสว่าง
 
-[ปุ่มและเคอร์เซอร์](PARTS.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [สกิน RPG Maker](RPG-MAKER.md) · [ตัวอย่างทั้งหมด](README.md)
+[ปุ่มและเคอร์เซอร์](PARTS.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [สกิน RPG Maker](RPG-MAKER.th.md) · [ตัวอย่างทั้งหมด](README.md)
 
 [Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
 

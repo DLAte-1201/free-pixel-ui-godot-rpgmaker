@@ -43,4 +43,4 @@ Buka **START-HERE.txt** setelah mengekstrak ZIP. Penggunaan komersial di kanal A
 
 Semua harga dalam yen. Halaman produk BOOTH menampilkan harga dan ketentuan terbaru untuk setiap item.
 
-[Sampel UI game gratis](README.md) · [Skin RPG Maker](RPG-MAKER.md) · [Tema Godot](GODOT.id.md)
+[Sampel UI game gratis](README.md) · [Skin RPG Maker](RPG-MAKER.id.md) · [Tema Godot](GODOT.id.md)

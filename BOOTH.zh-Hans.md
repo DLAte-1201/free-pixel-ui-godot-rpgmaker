@@ -43,4 +43,4 @@
 
 所有价格均以日元计价。各商品的最新价格与使用条款请以 BOOTH 商品页面为准。
 
-[免费游戏 UI 示例](README.zh-Hans.md) · [RPG Maker 皮肤](RPG-MAKER.md) · [Godot 主题](GODOT.md)
+[免费游戏 UI 示例](README.zh-Hans.md) · [RPG Maker 皮肤](RPG-MAKER.zh-Hans.md) · [Godot 主题](GODOT.md)

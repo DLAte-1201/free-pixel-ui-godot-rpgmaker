@@ -2,7 +2,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**Escolha sua engine.** [Teste um menu funcional no Godot](GODOT.pt-BR.md) ou [compare skins de janela para RPG Maker](RPG-MAKER.md). As amostras são gratuitas para jogos comerciais. [Configure a navegação por teclado no Godot 4](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
+**Escolha sua engine.** [Teste um menu funcional no Godot](GODOT.pt-BR.md) ou [compare skins de janela para RPG Maker](RPG-MAKER.pt-BR.md). As amostras são gratuitas para jogos comerciais. [Configure a navegação por teclado no Godot 4](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
 
 [**Demo Godot ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**7 skins para RPG Maker ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 ícones gratuitos ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 PNGs gratuitos](PARTS.md)
 
@@ -19,7 +19,7 @@
 | Testar cena | Amostra grátis | Pack completo |
 |:--|:--|:--|
 | [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | Apenas no Bundle | [Bundle · $9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
-| [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [Quatro paletas Godot](GODOT.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 ícones de preview | [Indonesia · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
+| [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [Quatro paletas Godot](GODOT.pt-BR.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 ícones de preview | [Indonesia · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
 | [Luz](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · 4/5 ícones de preview | [Día de Muertos · $3.00 winter](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=luz) |
 | [Elephant](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · 4/5 ícones de preview | [Thailand · $4.80 winter](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=elephant) |
 
@@ -40,7 +40,7 @@ Cada amostra gratuita na tabela inclui uma skin de janela, quatro frames de masc
 
 **[Crie sua própria hotbar no Godot](https://agents.reseorch-ai.com/pixel-hotbar)** · Escolha até oito slots entre 100 ícones gratuitos. Baixe a cena e os PNGs juntos.
 
-[Quatro barras prontas](HOTBAR.md) · [Seletor offline](HOTBAR.md#make-your-own-bar) · [Agent Skill](HOTBAR.md#use-with-an-assistant)
+[Quatro barras prontas](HOTBAR.pt-BR.md) · [Seletor offline](HOTBAR.pt-BR.md#make-your-own-bar) · [Agent Skill](HOTBAR.md#use-with-an-assistant)
 
 [<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
 
@@ -70,7 +70,7 @@ Clique em uma captura de tela para ver a visualização nativa de 816 × 624. Es
 
 [Compare meu Window.png](https://reseorch-ai.com/window-fit/colors/#fit) verifica todas as 32 cores de texto do MV/MZ contra uma skin gratuita de sua escolha. Seu arquivo permanece no seu navegador.
 
-Chart e Sumi utilizam uma janela opaca e sem contorno de texto nestas capturas. [Veja ambos com as configurações padrão do MV](RPG-MAKER.md#light-backgrounds).
+Chart e Sumi utilizam uma janela opaca e sem contorno de texto nestas capturas. [Veja ambos com as configurações padrão do MV](RPG-MAKER.pt-BR.md#light-backgrounds).
 
 | **Wafu Teahouse · Sumi** | **China Festival · Jade** |
 |:--|:--|
@@ -112,7 +112,7 @@ Para usar o tema em um projeto existente, copie `addons/retro_pixel_ui_free` par
 
 Cada um dos oito pacotes possui quatro paletas. O bônus coreano inclui mais duas paletas, molduras de treliça hanok, 24 ícones e o tigre. Os pacotes completos Retro Pixel UI e India Festival já estão incluídos no bundle, portanto, os proprietários não precisam comprá-los novamente.
 
-[26 RPG Maker window skins](RPG-MAKER.md) estão incluídos no bundle. Seis também aparecem no conjunto gratuito, então o bundle adiciona **mais 20**. [Todos os 34 Godot themes](GODOT.pt-BR.md) incluem as duas paletas bônus coreanas. Retro Pixel UI e India Festival fornecem temas para Godot e PNGs. As quatro Retro RPG Maker window skins são um pacote separado e não estão no bundle.
+[26 RPG Maker window skins](RPG-MAKER.pt-BR.md) estão incluídos no bundle. Seis também aparecem no conjunto gratuito, então o bundle adiciona **mais 20**. [Todos os 34 Godot themes](GODOT.pt-BR.md) incluem as duas paletas bônus coreanas. Retro Pixel UI e India Festival fornecem temas para Godot e PNGs. As quatro Retro RPG Maker window skins são um pacote separado e não estão no bundle.
 
 [Índice de paletas](compare.json) · [**Garanta o bundle · $9 winter**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 

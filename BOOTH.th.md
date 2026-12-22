@@ -43,4 +43,4 @@
 
 ราคาทั้งหมดเป็นเงินเยน หน้าสินค้าบน BOOTH จะแสดงราคาและเงื่อนไขปัจจุบันของแต่ละรายการ
 
-[ตัวอย่าง UI เกมฟรี](README.md) · [สกิน RPG Maker](RPG-MAKER.md) · [ธีม Godot](GODOT.th.md)
+[ตัวอย่าง UI เกมฟรี](README.md) · [สกิน RPG Maker](RPG-MAKER.th.md) · [ธีม Godot](GODOT.th.md)

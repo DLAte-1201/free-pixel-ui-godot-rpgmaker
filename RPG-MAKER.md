@@ -1,5 +1,7 @@
 # RPG Maker · 30 window skins in one inventory
 
+**Languages:** [Deutsch](RPG-MAKER.de.md) · [Español](RPG-MAKER.es.md) · [Bahasa Indonesia](RPG-MAKER.id.md) · [日本語](RPG-MAKER.ja.md) · [Português (Brasil)](RPG-MAKER.pt-BR.md) · [ไทย](RPG-MAKER.th.md) · [简体中文](RPG-MAKER.zh-Hans.md)
+
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
 Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.

@@ -10,7 +10,7 @@ Harga Winter di itch.io berakhir pada 5 Januari 2027 pukul 15:00 UTC. Paket tung
 
 Ekstrak, impor `project.godot` ke Godot 4.3+ dan tekan **F5**. Coba centang **Subtitles** di menu sampel.
 
-Sedang membuat inventaris? [Edit hotbar retro di browser](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) dan ekspor scene secara gratis, atau [coba empat hotbar siap pakai](HOTBAR.md).
+Sedang membuat inventaris? [Edit hotbar retro di browser](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) dan ekspor scene secara gratis, atau [coba empat hotbar siap pakai](HOTBAR.id.md).
 
 ## Lewati kontrol yang dinonaktifkan dengan Tab di Godot 4
 
@@ -44,7 +44,7 @@ Tema berbayar di bawah ini menggunakan menu 240 × 112 yang sama di Godot 4.7.2.
 
 Untuk tema berbayar, salin seluruh foldernya dari `godot/` ke root proyek Anda. Gunakan Panel di belakang kontrol agar teks tetap terbaca jelas pada palet warna terang.
 
-[Tombol dan kursor](PARTS.md) · [Bandingkan harga](README.md#compare-prices) · [Skin RPG Maker](RPG-MAKER.md) · [Semua sampel](README.md)
+[Tombol dan kursor](PARTS.md) · [Bandingkan harga](README.md#compare-prices) · [Skin RPG Maker](RPG-MAKER.id.md) · [Semua sampel](README.md)
 
 [Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
 

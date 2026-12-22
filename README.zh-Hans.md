@@ -2,7 +2,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**选择您的引擎。** [试用可运行 Godot 菜单](GODOT.md) 或 [对比 RPG Maker 窗口皮肤](RPG-MAKER.md)。示例资源可免费用于商业游戏。[在 Godot 4 中设置键盘导航](GODOT.md#skip-disabled-controls-with-tab-in-godot-4)。
+**选择您的引擎。** [试用可运行 Godot 菜单](GODOT.md) 或 [对比 RPG Maker 窗口皮肤](RPG-MAKER.zh-Hans.md)。示例资源可免费用于商业游戏。[在 Godot 4 中设置键盘导航](GODOT.md#skip-disabled-controls-with-tab-in-godot-4)。
 
 [**Godot 演示工程 ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**7 款 RPG Maker 皮肤 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 个免费图标 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 个免费 PNG](PARTS.md)
 
@@ -40,7 +40,7 @@
 
 **[打造您专属的 Godot 快捷栏](https://agents.reseorch-ai.com/pixel-hotbar)** · 从 100 个免费图标中任选最多 8 个槽位。场景文件与 PNG 图片打包下载。
 
-[四个现成的快捷栏](HOTBAR.md) · [离线选择器](HOTBAR.md#make-your-own-bar) · [智能体技能](HOTBAR.md#use-with-an-assistant)
+[四个现成的快捷栏](HOTBAR.zh-Hans.md) · [离线选择器](HOTBAR.zh-Hans.md#make-your-own-bar) · [智能体技能](HOTBAR.md#use-with-an-assistant)
 
 [<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
 
@@ -70,7 +70,7 @@
 
 [对比我的 Window.png](https://reseorch-ai.com/window-fit/colors/#fit) 可将所有 32 种 MV/MZ 文本颜色与您选择的免费皮肤进行对比。您的文件将保留在浏览器中。
 
-在这些截图中，Chart 和 Sumi 使用的是不透明窗口且没有文本描边。[查看使用 MV 默认设置的效果](RPG-MAKER.md#light-backgrounds)。
+在这些截图中，Chart 和 Sumi 使用的是不透明窗口且没有文本描边。[查看使用 MV 默认设置的效果](RPG-MAKER.zh-Hans.md#light-backgrounds)。
 
 | **Wafu Teahouse · Sumi** | **China Festival · Jade** |
 |:--|:--|
@@ -112,7 +112,7 @@
 
 这八个资源包中，每个都包含四套配色方案。韩国版赠品额外包含两套配色方案、韩屋格纹边框、24 个图标以及老虎图标。捆绑包已包含完整的 Retro Pixel UI 和 India Festival 资源包，因此已有这些资源包的用户无需重复购买。
 
-该捆绑包包含 [26 款 RPG Maker 窗口皮肤](RPG-MAKER.md)。其中 6 款已包含在免费套装中，因此捆绑包额外增加了 **20 款**。[全部 34 款 Godot 主题](GODOT.md)均包含两套韩国版赠送配色方案。Retro Pixel UI 和 India Festival 提供 Godot 主题及 PNG 图片。另外，那 4 款 Retro RPG Maker 窗口皮肤属于独立资源包，不包含在此捆绑包内。
+该捆绑包包含 [26 款 RPG Maker 窗口皮肤](RPG-MAKER.zh-Hans.md)。其中 6 款已包含在免费套装中，因此捆绑包额外增加了 **20 款**。[全部 34 款 Godot 主题](GODOT.md)均包含两套韩国版赠送配色方案。Retro Pixel UI 和 India Festival 提供 Godot 主题及 PNG 图片。另外，那 4 款 Retro RPG Maker 窗口皮肤属于独立资源包，不包含在此捆绑包内。
 
 [配色索引](compare.json) · [**立即获取捆绑包 · $9 冬季优惠**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 

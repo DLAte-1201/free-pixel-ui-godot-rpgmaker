@@ -43,4 +43,4 @@ Abre **START-HERE.txt** después de descomprimir el ZIP. El uso comercial en tus
 
 Todos los precios están en yenes. La página de BOOTH muestra el precio y las condiciones actuales de cada artículo.
 
-[Muestras gratuitas de UI para juegos](README.es.md) · [Skins de RPG Maker](RPG-MAKER.md) · [Temas de Godot](GODOT.md)
+[Muestras gratuitas de UI para juegos](README.es.md) · [Skins de RPG Maker](RPG-MAKER.es.md) · [Temas de Godot](GODOT.md)

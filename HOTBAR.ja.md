@@ -36,7 +36,7 @@ python scripts/pick.py --theme sail "tall ship" compass "sea chart" parrot spygl
 
 2つ目のコマンドは、動画の最初に表示されるバーを作成します。スロット数は1〜8個から選べます。出力先は新しいフォルダを指定してください。`--godot`を省略すると、PNG、ライセンス、JSONインデックスのみがエクスポートされます。各オリジナルPNGは16 × 16または32 × 32の解像度を維持します。
 
-**RPG Maker MV / MZ**では、`selection.json`内の`sheet_id`を参照してください。harborバーは[無料シート](ICONSET.md)上のID **23, 14, 17, 15, 22, 24**を使用します。別のシートに追記する場合は新しいIDを使用してください。
+**RPG Maker MV / MZ**では、`selection.json`内の`sheet_id`を参照してください。harborバーは[無料シート](ICONSET.ja.md)上のID **23, 14, 17, 15, 22, 24**を使用します。別のシートに追記する場合は新しいIDを使用してください。
 
 ## パックにクジラは含まれますか？
 
