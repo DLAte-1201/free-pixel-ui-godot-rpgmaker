@@ -1,5 +1,7 @@
 # 69 free pixel UI PNGs for games
 
+**Languages:** [Deutsch](PARTS.de.md) · [Español](PARTS.es.md) · [Bahasa Indonesia](PARTS.id.md) · [日本語](PARTS.ja.md) · [Português (Brasil)](PARTS.pt-BR.md) · [ไทย](PARTS.th.md) · [简体中文](PARTS.zh-Hans.md)
+
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
 Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.

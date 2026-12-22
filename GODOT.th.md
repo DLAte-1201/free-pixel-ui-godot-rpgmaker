@@ -44,7 +44,7 @@
 
 สำหรับธีมแบบชำระเงิน ให้คัดลอกโฟลเดอร์ทั้งหมดจาก `godot/` ไปยัง root ของโปรเจกต์ แนะนำให้ใช้ Panel วางไว้ด้านหลังคอนโทรล เพื่อให้อ่านข้อความได้ชัดเจนเมื่อใช้กับพาเลทสีโทนสว่าง
 
-[ปุ่มและเคอร์เซอร์](PARTS.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [สกิน RPG Maker](RPG-MAKER.th.md) · [ตัวอย่างทั้งหมด](README.md)
+[ปุ่มและเคอร์เซอร์](PARTS.th.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [สกิน RPG Maker](RPG-MAKER.th.md) · [ตัวอย่างทั้งหมด](README.md)
 
 [Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
 

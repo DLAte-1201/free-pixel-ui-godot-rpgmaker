@@ -4,7 +4,7 @@
 
 **使用するエンジンを選択してください。** [動作するGodotメニューを試す](GODOT.md) または [RPG Makerのウィンドウスキンを比較する](RPG-MAKER.ja.md)。サンプルは商用ゲームで無料で使用できます。[Godot 4でのキーボードナビゲーションの設定方法](GODOT.md#skip-disabled-controls-with-tab-in-godot-4)。
 
-[**Godotデモ ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**RPG Maker用スキン7種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**無料アイコン100種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [無料PNG素材69種](PARTS.md)
+[**Godotデモ ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**RPG Maker用スキン7種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**無料アイコン100種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [無料PNG素材69種](PARTS.ja.md)
 
 [**8種セットの動作デモを見る · $9**](#world-pixel-ui-bundle) · [**RPG Maker MV用スキン4種をスライド比較**](https://reseorch-ai.com/window-fit/) · [Window Fitの導入方法](mv/README.ja.md) · [全7種のスキン、100種のアイコン、およびオプションのMVプラグインをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
@@ -46,7 +46,7 @@
 
 [**全100種類からアイコンを1つ選択**](ICONS.md) · [印刷可能なIDガイド](pixel-icon-guide.pdf) · [Island Haul動画を見る](ICONS.md#island-haul)
 
-**[画像からダイアログボックス、ネームプレート、ボタン、カーソルを選択](PARTS.md)** して、元のPNGファイルを保存してください。フリー素材として編集し、商用ゲームで使用することも可能です。クレジット表記は不要です。[フォルダを見る](samples)。
+**[画像からダイアログボックス、ネームプレート、ボタン、カーソルを選択](PARTS.ja.md)** して、元のPNGファイルを保存してください。フリー素材として編集し、商用ゲームで使用することも可能です。クレジット表記は不要です。[フォルダを見る](samples)。
 
 **ゲーム配信を行いますか？** [無料のOBSオーバーレイ、またはサイズ別のTwitch/Discord用エモートはこちら](STREAM.ja.md) · [全14枚のPNGをまとめたZIPファイル](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTHでの日本円価格を確認](BOOTH.ja.md)
 
@@ -120,7 +120,7 @@
 
 SumiとChartは、RPG Maker用のウィンドウスキンとして無料で提供されています。Godot用の完全なテーマセットは、2つの別々のパックとして販売されています。
 
-**会話用アートも必要ですか？** [Sumi](PARTS.md#sumi) と [Chart](PARTS.md#chart) の各サンプルには、ウィンドウスキン、会話用およびボタン用のPNG 6種、アイコン12種が含まれています。全19ファイルは、フルパックの内容と完全に一致しています。これらは[商用ゲーム](LICENSE.md#free-samples)に無料で同梱して使用できます。
+**会話用アートも必要ですか？** [Sumi](PARTS.ja.md#sumi) と [Chart](PARTS.ja.md#chart) の各サンプルには、ウィンドウスキン、会話用およびボタン用のPNG 6種、アイコン12種が含まれています。全19ファイルは、フルパックの内容と完全に一致しています。これらは[商用ゲーム](LICENSE.md#free-samples)に無料で同梱して使用できます。
 
 [Sumi](previews/compare/godot/wafu-sumi.png) および [Chart](previews/compare/godot/sail-chart.png) の Godot プレビューに表示されているメニューについて、フルパックを購入するごとに、4種類の完成済みテーマ、3種類の追加ウィンドウスキン、およびセーブスロット用アートワークが追加されます。ウィンターセール期間中、[World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) は、2つのパックを個別に購入するよりも $1.20 お得になり、さらに他の6つのパックと韓国語ボーナスが含まれます。
 

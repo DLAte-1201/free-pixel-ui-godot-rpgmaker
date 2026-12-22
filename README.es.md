@@ -4,7 +4,7 @@
 
 **Elige tu motor.** [Prueba un menú funcional en Godot](GODOT.md) o [compara skins de ventana para RPG Maker](RPG-MAKER.es.md). Las muestras son gratuitas para juegos comerciales. [Configura la navegación por teclado en Godot 4](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
 
-[**Demo de Godot ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven skins para RPG Maker ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 iconos gratis ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 PNGs gratis](PARTS.md)
+[**Demo de Godot ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven skins para RPG Maker ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 iconos gratis ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 PNGs gratis](PARTS.es.md)
 
 [**Mira el bundle de ocho packs en acción · $9**](#world-pixel-ui-bundle) · [**Arrastra para comparar cuatro skins de RPG Maker MV**](https://reseorch-ai.com/window-fit/) · [Instalar Window Fit](mv/README.es.md) · [Descarga los siete skins, 100 iconos y el plugin opcional para MV](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
@@ -46,7 +46,7 @@ Cada muestra gratuita de la tabla incluye una skin de ventana, cuatro marcos de 
 
 [**Elige un solo icono de los 100**](ICONS.md) · [Guía de IDs imprimible](pixel-icon-guide.pdf) · [Ver Island Haul](ICONS.md#island-haul)
 
-**[Elige un cuadro de diálogo, placa de nombre, botón o cursor mediante imágenes](PARTS.md)** y guarda el PNG original. Puedes editar el arte gratuito y usarlo en juegos comerciales. No se requiere atribución. [Explorar carpetas](samples).
+**[Elige un cuadro de diálogo, placa de nombre, botón o cursor mediante imágenes](PARTS.es.md)** y guarda el PNG original. Puedes editar el arte gratuito y usarlo en juegos comerciales. No se requiere atribución. [Explorar carpetas](samples).
 
 **¿Vas a hacer streaming de tu juego?** [Elige un overlay gratuito para OBS o un emote para Twitch y Discord por tamaño](STREAM.es.md) · [Los 14 PNGs en un solo ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [Precios de BOOTH en yenes](BOOTH.es.md)
 
@@ -120,7 +120,7 @@ Cada uno de los ocho packs incluye cuatro paletas. El bonus de Corea incluye dos
 
 Tanto Sumi como Chart son gratuitos como skins de ventana para RPG Maker. Sus temas completos para Godot se venden en dos packs independientes.
 
-**¿También necesitas el arte de los diálogos?** Las muestras individuales de [Sumi](PARTS.md#sumi) y [Chart](PARTS.md#chart) incluyen una skin de ventana, seis PNGs de diálogos y botones, y 12 iconos. Los 19 archivos coinciden byte por byte con el pack completo. Puedes incluirlos en un [juego comercial](LICENSE.md#free-samples) de forma gratuita.
+**¿También necesitas el arte de los diálogos?** Las muestras individuales de [Sumi](PARTS.es.md#sumi) y [Chart](PARTS.es.md#chart) incluyen una skin de ventana, seis PNGs de diálogos y botones, y 12 iconos. Los 19 archivos coinciden byte por byte con el pack completo. Puedes incluirlos en un [juego comercial](LICENSE.md#free-samples) de forma gratuita.
 
 Para los menús que se muestran en las vistas previas de Godot de [Sumi](previews/compare/godot/wafu-sumi.png) y [Chart](previews/compare/godot/sail-chart.png), cada pack completo añade cuatro temas listos para usar, tres skins de ventana adicionales y arte para las ranuras de guardado. Durante la oferta de invierno, el [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) cuesta $1.20 más que los dos packs juntos e incluye otros seis packs más el bonus coreano.
 

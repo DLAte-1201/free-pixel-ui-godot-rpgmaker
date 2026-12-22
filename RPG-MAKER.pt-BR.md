@@ -8,7 +8,7 @@ Os preços de inverno no itch.io terminam em 5 de janeiro de 2027, às 15:00 UTC
 
 [![Assista a quatro menus de inventário funcionando com ícones, bordas e mascotes diferentes](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**Baixe sete skins grátis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Caixas de diálogo e botões](PARTS.md) · [100 ícones grátis](ICONSET.pt-BR.md) · [Comparar preços](README.md#compare-prices) · [Temas para Godot](GODOT.pt-BR.md) · [Todas as amostras](README.pt-BR.md)
+[**Baixe sete skins grátis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Caixas de diálogo e botões](PARTS.pt-BR.md) · [100 ícones grátis](ICONSET.pt-BR.md) · [Comparar preços](README.md#compare-prices) · [Temas para Godot](GODOT.pt-BR.md) · [Todas as amostras](README.pt-BR.md)
 
 **[Deslize entre MV padrão e Window Fit](https://reseorch-ai.com/window-fit/)** · [Instale o plugin](mv/README.pt-BR.md). O kit gratuito inclui as sete folhas, 100 ícones e um plugin opcional para MV. Ele também aplica as configurações de papel mostradas abaixo às skins gratuitas Chart e Sumi.
 

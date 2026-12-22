@@ -44,7 +44,7 @@ Os temas pagos abaixo utilizam o mesmo menu de 240 × 112 no Godot 4.7.2. Cada t
 
 Para um tema pago, copie a pasta inteira de `godot/` para a raiz do seu projeto. Use um Panel atrás dos controles para manter o texto legível em paletas claras.
 
-[Botões e cursores](PARTS.md) · [Comparar preços](README.md#compare-prices) · [Skins para RPG Maker](RPG-MAKER.pt-BR.md) · [Todas as amostras](README.pt-BR.md)
+[Botões e cursores](PARTS.pt-BR.md) · [Comparar preços](README.md#compare-prices) · [Skins para RPG Maker](RPG-MAKER.pt-BR.md) · [Todas as amostras](README.pt-BR.md)
 
 [Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
 

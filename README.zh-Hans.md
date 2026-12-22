@@ -4,7 +4,7 @@
 
 **选择您的引擎。** [试用可运行 Godot 菜单](GODOT.md) 或 [对比 RPG Maker 窗口皮肤](RPG-MAKER.zh-Hans.md)。示例资源可免费用于商业游戏。[在 Godot 4 中设置键盘导航](GODOT.md#skip-disabled-controls-with-tab-in-godot-4)。
 
-[**Godot 演示工程 ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**7 款 RPG Maker 皮肤 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 个免费图标 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 个免费 PNG](PARTS.md)
+[**Godot 演示工程 ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**7 款 RPG Maker 皮肤 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 个免费图标 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 个免费 PNG](PARTS.zh-Hans.md)
 
 [**查看 8 件套捆绑包演示 · $9**](#world-pixel-ui-bundle) · [**拖动对比四款 RPG Maker MV 皮肤**](https://reseorch-ai.com/window-fit/) · [安装 Window Fit](mv/README.zh-Hans.md) · [下载全部 7 款皮肤、100 个图标及可选的 MV 插件](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
@@ -46,7 +46,7 @@
 
 [**从全部 100 个图标中挑选一个**](ICONS.md) · [可打印 ID 指南](pixel-icon-guide.pdf) · [观看 Island Haul 展示](ICONS.md#island-haul)
 
-**[通过图片挑选对话框、姓名栏、按钮或光标](PARTS.md)** 并保存原始 PNG 文件。您可以编辑这些免费美术资源并将其用于商业游戏。无需署名。[浏览文件夹](samples)。
+**[通过图片挑选对话框、姓名栏、按钮或光标](PARTS.zh-Hans.md)** 并保存原始 PNG 文件。您可以编辑这些免费美术资源并将其用于商业游戏。无需署名。[浏览文件夹](samples)。
 
 **正在进行游戏直播？** [按尺寸挑选免费的 OBS 覆盖层或 Twitch/Discord 表情包](STREAM.zh-Hans.md) · [一键下载包含全部 14 张 PNG 的 ZIP 包](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [查看 BOOTH 日元价格](BOOTH.zh-Hans.md)
 
@@ -120,7 +120,7 @@
 
 Sumi 和 Chart 均提供免费的 RPG Maker 窗口皮肤版本。它们的完整 Godot 主题则分为两个独立的资源包进行销售。
 
-**也需要对话艺术资源吗？** 单独的 [Sumi](PARTS.md#sumi) 和 [Chart](PARTS.md#chart) 示例包均包含一个窗口皮肤、六张对话与按钮 PNG 以及 12 个图标。所有 19 个文件都与完整资源包完全一致。您可以免费将它们用于[商业游戏](LICENSE.md#free-samples)。
+**也需要对话艺术资源吗？** 单独的 [Sumi](PARTS.zh-Hans.md#sumi) 和 [Chart](PARTS.zh-Hans.md#chart) 示例包均包含一个窗口皮肤、六张对话与按钮 PNG 以及 12 个图标。所有 19 个文件都与完整资源包完全一致。您可以免费将它们用于[商业游戏](LICENSE.md#free-samples)。
 
 在 [Sumi](previews/compare/godot/wafu-sumi.png) 和 [Chart](previews/compare/godot/sail-chart.png) 的 Godot 预览图中所示的菜单中，每个完整资源包都额外增加了四个现成的皮肤主题、三个窗口皮肤以及存档槽插画。在冬季促销期间，购买 [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) 仅比单独购买这两个包多花费 $1.20，即可额外获得另外六个资源包以及韩语奖励内容。
 

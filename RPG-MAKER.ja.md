@@ -8,7 +8,7 @@ itch.ioのウィンターセール価格は2027年1月5日 15:00 UTCまでです
 
 [![アイコン・枠・マスコットが異なる4つの動作中のインベントリメニューを見る](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**無料スキン7種をダウンロード**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [メッセージウィンドウとボタン](PARTS.md) · [無料アイコン100種](ICONSET.ja.md) · [価格を比較](README.md#compare-prices) · [Godotテーマ](GODOT.md) · [全サンプル](README.ja.md)
+[**無料スキン7種をダウンロード**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [メッセージウィンドウとボタン](PARTS.ja.md) · [無料アイコン100種](ICONSET.ja.md) · [価格を比較](README.md#compare-prices) · [Godotテーマ](GODOT.md) · [全サンプル](README.ja.md)
 
 **[標準MVとWindow Fitをスライド比較](https://reseorch-ai.com/window-fit/)** · [プラグインを導入](mv/README.ja.md)。無料キットには7枚のシート、100個のアイコン、オプションのMVプラグインが含まれています。また、無料のChartスキンとSumiスキンに下記の紙設定が適用されています。
 

@@ -8,7 +8,7 @@ Harga Winter di itch.io berakhir pada 5 Januari 2027 pukul 15:00 UTC. Paket tung
 
 [![Tonton empat menu inventaris aktif dengan ikon, bingkai, dan maskot berbeda](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**Unduh tujuh skin gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Kotak dialog dan tombol](PARTS.md) · [100 ikon gratis](ICONSET.id.md) · [Bandingkan harga](README.md#compare-prices) · [Tema Godot](GODOT.id.md) · [Semua sampel](README.md)
+[**Unduh tujuh skin gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Kotak dialog dan tombol](PARTS.id.md) · [100 ikon gratis](ICONSET.id.md) · [Bandingkan harga](README.md#compare-prices) · [Tema Godot](GODOT.id.md) · [Semua sampel](README.md)
 
 **[Geser perbandingan antara MV bawaan dan Window Fit](https://reseorch-ai.com/window-fit/)** · [Pasang plugin](mv/README.md). Paket gratis ini berisi tujuh lembar skin, 100 ikon, dan plugin MV opsional. Paket ini juga memberikan pengaturan kertas seperti di bawah ini pada skin gratis Chart dan Sumi.
 

@@ -4,7 +4,7 @@
 
 **Wähle deine Engine.** [Probiere ein funktionierendes Godot-Menü aus](GODOT.de.md) oder [vergleiche RPG Maker Window Skins](RPG-MAKER.de.md). Die Samples sind kostenlos für kommerzielle Spiele. [Richte die Tastaturnavigation in Godot 4 ein](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
 
-[**Godot Demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker Skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 kostenlose Icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 kostenlose PNGs](PARTS.md)
+[**Godot Demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker Skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 kostenlose Icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 kostenlose PNGs](PARTS.de.md)
 
 [**Das Acht-Pack Bundle in Aktion sehen · $9**](#world-pixel-ui-bundle) · [**Ziehen zum Vergleichen von vier RPG Maker MV Skins**](https://reseorch-ai.com/window-fit/) · [Window Fit installieren](mv/README.de.md) · [Alle sieben Skins, 100 Icons und das optionale MV-Plugin herunterladen](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
@@ -46,7 +46,7 @@ Jede kostenlose Demo in der Tabelle enthält einen Window-Skin, vier Mascot-Fram
 
 [**Wähle ein einzelnes Icon aus allen 100**](ICONS.md) · [Druckbare ID-Übersicht](pixel-icon-guide.pdf) · [Island Haul ansehen](ICONS.md#island-haul)
 
-**[Wähle ein Dialogfeld, Namensschild, Button oder Cursor nach Bild aus](PARTS.md)** und speichere das originale PNG. Du kannst die kostenlose Kunst bearbeiten und in kommerziellen Spielen verwenden. Keine Namensnennung erforderlich. [Ordner durchsuchen](samples).
+**[Wähle ein Dialogfeld, Namensschild, Button oder Cursor nach Bild aus](PARTS.de.md)** und speichere das originale PNG. Du kannst die kostenlose Kunst bearbeiten und in kommerziellen Spielen verwenden. Keine Namensnennung erforderlich. [Ordner durchsuchen](samples).
 
 **Streamst du dein Spiel?** [Wähle ein kostenloses OBS-Overlay oder Twitch- und Discord-Emotes nach Größe aus](STREAM.de.md) · [Alle 14 PNGs in einer ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH-Preise in Yen](BOOTH.de.md)
 
@@ -120,7 +120,7 @@ Jedes der acht Packs enthält vier Paletten. Der koreanische Bonus umfasst zwei 
 
 Sumi und Chart sind beide als RPG Maker Window Skins kostenlos verfügbar. Ihre vollständigen Godot-Themes sind in zwei separaten Packs erhältlich.
 
-**Benötigst du auch die Dialog-Grafiken?** Die einzelnen [Sumi](PARTS.md#sumi) und [Chart](PARTS.md#chart) Samples enthalten jeweils einen Window Skin, sechs Dialog- und Button-PNGs sowie 12 Icons. Alle 19 Dateien stimmen bytegenau mit dem Komplettpaket überein. Du kannst sie kostenlos in einem [kommerziellen Spiel](LICENSE.md#free-samples) verwenden.
+**Benötigst du auch die Dialog-Grafiken?** Die einzelnen [Sumi](PARTS.de.md#sumi) und [Chart](PARTS.de.md#chart) Samples enthalten jeweils einen Window Skin, sechs Dialog- und Button-PNGs sowie 12 Icons. Alle 19 Dateien stimmen bytegenau mit dem Komplettpaket überein. Du kannst sie kostenlos in einem [kommerziellen Spiel](LICENSE.md#free-samples) verwenden.
 
 Für die Menüs in den [Sumi](previews/compare/godot/wafu-sumi.png) und [Chart](previews/compare/godot/sail-chart.png) Godot-Vorschauen bietet jedes Komplettpaket vier fertige Themes, drei weitere Window Skins und Save-Slot-Grafiken. Während des Winter Sales kostet das [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) nur $1.20 mehr als beide Packs zusammen und enthält zusätzlich sechs weitere Packs sowie den koreanischen Bonus.
 

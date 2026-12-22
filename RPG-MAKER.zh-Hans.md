@@ -8,7 +8,7 @@ itch.io 冬季促销价有效期至 2027 年 1 月 5 日 15:00 UTC，之后单�
 
 [![观看四个使用不同图标、边框和吉祥物的实机物品栏菜单](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**下载七款免费皮肤**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [对话框与按钮](PARTS.md) · [100 个免费图标](ICONSET.zh-Hans.md) · [价格对比](README.md#compare-prices) · [Godot 主题](GODOT.md) · [全部免费示例](README.zh-Hans.md)
+[**下载七款免费皮肤**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [对话框与按钮](PARTS.zh-Hans.md) · [100 个免费图标](ICONSET.zh-Hans.md) · [价格对比](README.md#compare-prices) · [Godot 主题](GODOT.md) · [全部免费示例](README.zh-Hans.md)
 
 **[滑动对比默认 MV 与 Window Fit](https://reseorch-ai.com/window-fit/)** · [安装插件](mv/README.zh-Hans.md)。免费工具包包含七张图集、100 个图标以及一个可选的 MV 插件。它还为免费的 Chart 和 Sumi 皮肤提供了下方展示的纸质背景设置。
 
