@@ -1,5 +1,7 @@
 # 【無料】RPGツクールMV/MZ用アイコン100個 32px
 
+[English](ICONSET.md) · [Deutsch](ICONSET.de.md) · [Español](ICONSET.es.md) · [Bahasa Indonesia](ICONSET.id.md) · 日本語 · [Português (Brasil)](ICONSET.pt-BR.md) · [ไทย](ICONSET.th.md) · [简体中文](ICONSET.zh-Hans.md)
+
 [<img src="previews/island-haul.gif" width="180" alt="A treasure chest opens on an island at sunset and fills an inventory with all 100 icons.">](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/Island-Haul-100-Icons.mp4)
 
 [無料ダウンロード（ZIP）](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)

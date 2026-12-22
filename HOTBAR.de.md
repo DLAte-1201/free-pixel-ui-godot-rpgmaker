@@ -36,7 +36,7 @@ python scripts/pick.py --theme sail "tall ship" compass "sea chart" parrot spygl
 
 Der zweite Befehl erstellt die Leiste, die im Clip zuerst gezeigt wird. Nutze ein bis acht Slots. Der Zielordner muss neu sein. Lasse `--godot` weg, um nur die PNGs, Lizenzen und einen JSON-Index zu exportieren. Jedes Original-PNG behält seine Auflösung von 16 × 16 oder 32 × 32.
 
-Für **RPG Maker MV und MZ** lies `sheet_id` in `selection.json` aus. Die harbor-Leiste nutzt die IDs **23, 14, 17, 15, 22, 24** auf unserem [kostenlosen Sheet](ICONSET.md). Verwende die neuen IDs, wenn du sie an ein anderes Sheet anhängst.
+Für **RPG Maker MV und MZ** lies `sheet_id` in `selection.json` aus. Die harbor-Leiste nutzt die IDs **23, 14, 17, 15, 22, 24** auf unserem [kostenlosen Sheet](ICONSET.de.md). Verwende die neuen IDs, wenn du sie an ein anderes Sheet anhängst.
 
 ## Enthält das Paket einen Wal?
 

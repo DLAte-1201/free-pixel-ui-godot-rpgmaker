@@ -48,7 +48,7 @@ Unser 720-Pixel-Inventar hat einen 48-Pixel-Streifen auf 672 Pixel gestreckt. Da
 2. Kopiere `js/plugins/HardcoalWindowFit.js` in den Ordner `js/plugins/` deines Projekts. Füge **HardcoalWindowFit** im Plugin-Manager hinzu, aktiviere es, speichere und starte den Playtest neu.
 3. Öffne dasselbe Inventar. Deaktiviere das Plugin, um zum Standard-Look zurückzukehren.
 
-Der kostenlose Download enthält sieben Skins, 100 Icons und das optionale MV-Plugin. **Behalte deine vorhandene IconSet.png**, falls du bereits Items in deinem Spiel hast. [So fügst du Icons hinzu, ohne die IDs zu verschieben](../ICONSET.md).
+Der kostenlose Download enthält sieben Skins, 100 Icons und das optionale MV-Plugin. **Behalte deine vorhandene IconSet.png**, falls du bereits Items in deinem Spiel hast. [So fügst du Icons hinzu, ohne die IDs zu verschieben](../ICONSET.de.md).
 
 ## Sieben Skins in einer Szene
 

@@ -36,7 +36,7 @@ python scripts/pick.py --theme sail "tall ship" compass "sea chart" parrot spygl
 
 第二条命令会创建动图中最先展示的快捷栏。支持一到八个格子，目标文件夹必须为新目录。省略 `--godot` 则仅导出 PNG、许可证和 JSON 索引。每张原始 PNG 均保留 16 × 16 或 32 × 32 分辨率。
 
-对于 **RPG Maker MV 和 MZ**，请查看 `selection.json` 中的 `sheet_id`。harbor 快捷栏使用的是我们[免费图集](ICONSET.md)上的 ID **23, 14, 17, 15, 22, 24**。若将其追加到其他图集，请使用新的 ID。
+对于 **RPG Maker MV 和 MZ**，请查看 `selection.json` 中的 `sheet_id`。harbor 快捷栏使用的是我们[免费图集](ICONSET.zh-Hans.md)上的 ID **23, 14, 17, 15, 22, 24**。若将其追加到其他图集，请使用新的 ID。
 
 ## 素材包里有鲸鱼吗？
 

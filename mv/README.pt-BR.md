@@ -48,7 +48,7 @@ Nosso inventário de 720 pixels esticou uma faixa de 48 pixels para 672 pixels. 
 2. Copie `js/plugins/HardcoalWindowFit.js` para a pasta `js/plugins/` do seu projeto. Adicione o **HardcoalWindowFit** no Plugin Manager, ative-o, salve e reinicie o playtest.
 3. Abra o mesmo inventário. Desative o plugin para retornar ao visual padrão.
 
-O download gratuito inclui sete skins, 100 ícones e o plugin opcional para MV. **Mantenha o seu IconSet.png atual** se você já tiver itens no seu jogo. [Como adicionar ícones sem alterar os IDs](../ICONSET.md).
+O download gratuito inclui sete skins, 100 ícones e o plugin opcional para MV. **Mantenha o seu IconSet.png atual** se você já tiver itens no seu jogo. [Como adicionar ícones sem alterar os IDs](../ICONSET.pt-BR.md).
 
 ## Sete skins em uma única cena
 

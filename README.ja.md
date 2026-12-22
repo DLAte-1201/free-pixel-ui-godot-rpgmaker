@@ -6,7 +6,7 @@
 
 [**Godotデモ ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**RPG Maker用スキン7種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**無料アイコン100種 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [無料PNG素材69種](PARTS.md)
 
-[**8種セットの動作デモを見る · $9**](#world-pixel-ui-bundle) · [**RPG Maker MV用スキン4種をスライド比較**](https://reseorch-ai.com/window-fit/) · [Window Fitの導入方法](mv/README.md) · [全7種のスキン、100種のアイコン、およびオプションのMVプラグインをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
+[**8種セットの動作デモを見る · $9**](#world-pixel-ui-bundle) · [**RPG Maker MV用スキン4種をスライド比較**](https://reseorch-ai.com/window-fit/) · [Window Fitの導入方法](mv/README.ja.md) · [全7種のスキン、100種のアイコン、およびオプションのMVプラグインをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
 
@@ -52,9 +52,9 @@
 
 ## RPG Maker MZ および MV
 
-[![同じメニューを2つ並べると幅が変わります。上の境界線は引き伸ばされ、下の境界線はランタンと旗が繰り返されます。](mv/Window-widths-MV.gif)](mv/README.md)
+[![同じメニューを2つ並べると幅が変わります。上の境界線は引き伸ばされ、下の境界線はランタンと旗が繰り返されます。](mv/Window-widths-MV.gif)](mv/README.ja.md)
 
-上段は標準のMV、下段は [Window Fit for MV](mv/README.md) です。どちらもすべての幅において同じスキンを使用しています。 [4種類のスキンを試す](https://reseorch-ai.com/window-fit/) か、[インベントリ画面で全7種類を確認する](mv/README.md#seven-skins-in-one-scene)。
+上段は標準のMV、下段は [Window Fit for MV](mv/README.ja.md) です。どちらもすべての幅において同じスキンを使用しています。 [4種類のスキンを試す](https://reseorch-ai.com/window-fit/) か、[インベントリ画面で全7種類を確認する](mv/README.md#seven-skins-in-one-scene)。
 
 **[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · すぐに使える `IconSet.png` とCSVインデックスが含まれています。すでにゲーム内にアイテムがある場合でも、[既存のIDを変更せずにアイコンを追加できます](ICONSET.ja.md)。 · [日本語版](ICONSET.ja.md)
 

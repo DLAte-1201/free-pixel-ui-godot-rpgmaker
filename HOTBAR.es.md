@@ -36,7 +36,7 @@ python scripts/pick.py --theme sail "tall ship" compass "sea chart" parrot spygl
 
 El segundo comando crea la barra que aparece primero en el clip. Usa de una a ocho ranuras. La carpeta de destino debe ser nueva. Omite `--godot` para exportar solo los PNG, las licencias y un índice JSON. Cada PNG original conserva su resolución de 16 × 16 o 32 × 32.
 
-Para **RPG Maker MV y MZ**, consulta `sheet_id` en `selection.json`. La barra harbor usa los IDs **23, 14, 17, 15, 22, 24** en nuestra [hoja gratuita](ICONSET.md). Usa los nuevos IDs si la añades a otra hoja.
+Para **RPG Maker MV y MZ**, consulta `sheet_id` en `selection.json`. La barra harbor usa los IDs **23, 14, 17, 15, 22, 24** en nuestra [hoja gratuita](ICONSET.es.md). Usa los nuevos IDs si la añades a otra hoja.
 
 ## ¿El paquete incluye una ballena?
 

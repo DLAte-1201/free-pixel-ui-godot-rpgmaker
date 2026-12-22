@@ -36,7 +36,7 @@ python scripts/pick.py --theme sail "tall ship" compass "sea chart" parrot spygl
 
 Perintah kedua membuat bar yang ditampilkan pertama dalam klip. Gunakan satu hingga delapan slot. Folder tujuan harus baru. Hapus `--godot` untuk mengekspor PNG, lisensi, dan indeks JSON saja. Setiap PNG asli tetap mempertahankan resolusi 16 × 16 atau 32 × 32.
 
-Untuk **RPG Maker MV dan MZ**, baca `sheet_id` di `selection.json`. Bar harbor menggunakan ID **23, 14, 17, 15, 22, 24** pada [lembar gratis](ICONSET.md) kami. Gunakan ID baru jika Anda menambahkannya ke lembar lain.
+Untuk **RPG Maker MV dan MZ**, baca `sheet_id` di `selection.json`. Bar harbor menggunakan ID **23, 14, 17, 15, 22, 24** pada [lembar gratis](ICONSET.id.md) kami. Gunakan ID baru jika Anda menambahkannya ke lembar lain.
 
 ## Apakah paket ini memiliki paus?
 

@@ -48,7 +48,7 @@ Stock MV 在上方。Window Fit 在下方。两行均使用相同的 PNG、窗�
 2. 将 `js/plugins/HardcoalWindowFit.js` 复制到你项目的 `js/plugins/` 文件夹中。在插件管理器中添加 **HardcoalWindowFit**，将其启用，保存并重启测试。
 3. 再次打开背包界面。禁用该插件即可恢复默认外观。
 
-免费版包含 7 款皮肤、100 个图标以及可选的 MV 插件。如果你的游戏中已经有了物品，请**保留现有的 IconSet.png**。[如何在不改变 ID 的情况下添加图标](../ICONSET.md)。
+免费版包含 7 款皮肤、100 个图标以及可选的 MV 插件。如果你的游戏中已经有了物品，请**保留现有的 IconSet.png**。[如何在不改变 ID 的情况下添加图标](../ICONSET.zh-Hans.md)。
 
 ## 一个场景内包含 7 款皮肤
 

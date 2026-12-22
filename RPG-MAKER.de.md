@@ -8,9 +8,9 @@ Die Winter-Angebote auf itch.io enden am 5. Januar 2027 um 15:00 UTC. Einzelpake
 
 [![Vier funktionierende Inventarmenüs mit verschiedenen Icons, Rahmen und Maskottchen ansehen](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**Sieben kostenlose Skins herunterladen**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Dialogboxen und Buttons](PARTS.md) · [100 kostenlose Icons](ICONSET.md) · [Preise vergleichen](README.md#compare-prices) · [Godot-Themes](GODOT.de.md) · [Alle Beispiele](README.de.md)
+[**Sieben kostenlose Skins herunterladen**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Dialogboxen und Buttons](PARTS.md) · [100 kostenlose Icons](ICONSET.de.md) · [Preise vergleichen](README.md#compare-prices) · [Godot-Themes](GODOT.de.md) · [Alle Beispiele](README.de.md)
 
-**[Zwischen Standard-MV und Window Fit umschalten](https://reseorch-ai.com/window-fit/)** · [Plugin installieren](mv/README.md). Das kostenlose Kit enthält die sieben Sheets, 100 Icons und ein optionales MV-Plugin. Es wendet außerdem die unten gezeigten Papiereinstellungen auf die kostenlosen Skins Chart und Sumi an.
+**[Zwischen Standard-MV und Window Fit umschalten](https://reseorch-ai.com/window-fit/)** · [Plugin installieren](mv/README.de.md). Das kostenlose Kit enthält die sieben Sheets, 100 Icons und ein optionales MV-Plugin. Es wendet außerdem die unten gezeigten Papiereinstellungen auf die kostenlosen Skins Chart und Sumi an.
 
 **Das Bundle enthält 26 Skins.** Sechs stimmen Pixel für Pixel mit den kostenlosen Sheets überein. Es fügt 20 weitere hinzu, darunter Dancheong und Hanji. Die vier Retro-Skins sind ein separates Set. Green Terminal ist kostenlos.
 
@@ -106,7 +106,7 @@ Bundle-exklusiv · [World Pixel UI Bundle · USD 9 Winter](https://dlate-1201.it
 
 **Textfarben ändern sich mit der Palette.** Von den 32 Farbfeldern variieren 15 und 17 bleiben gleich. Die kostenlose Pasar Malam `Window.png` ist identisch mit der im Komplettpaket. [Probiere die Sawah-Palette](https://reseorch-ai.com/window-fit/colors/#sawah).
 
-Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.md). Wähle **Stock MV**, um jeden Originalrahmen ohne Plugin zu sehen. Das kostenlose Kit enthält einen dieser vier Skins.
+Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.de.md). Wähle **Stock MV**, um jeden Originalrahmen ohne Plugin zu sehen. Das kostenlose Kit enthält einen dieser vier Skins.
 
 | **Pantai** · [Stock MV](previews/compare/mv/indonesia-pantai.png) | **Pasar Malam** · [Stock MV](previews/compare/mv/indonesia-pasar_malam.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) |
 |:--|:--|
@@ -127,7 +127,7 @@ Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.md). Wähle **Stoc
 
 [Kostenloses Night Market-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Komplettpaket · $4.80 Winter auf itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
 
-Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.md). Wähle **Stock MV**, um jeden Originalrahmen ohne Plugin zu sehen. Das kostenlose Kit enthält einen dieser vier Skins.
+Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.de.md). Wähle **Stock MV**, um jeden Originalrahmen ohne Plugin zu sehen. Das kostenlose Kit enthält einen dieser vier Skins.
 
 | **Floating Market** · [Stock MV](previews/compare/mv/thai-floating_market.png) | **Jasmine Leaf** · [Stock MV](previews/compare/mv/thai-jasmine_leaf.png) |
 |:--|:--|
@@ -148,7 +148,7 @@ Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.md). Wähle **Stoc
 
 [Kostenloses Cempasúchil-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Komplettpaket · $3.00 Winter auf itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
 
-Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.md). Wähle **Stock MV**, um jeden Originalrahmen ohne Plugin zu sehen. Das kostenlose Kit enthält einen dieser vier Skins.
+Diese vier Aufnahmen verwenden [Window Fit für MV](mv/README.de.md). Wähle **Stock MV**, um jeden Originalrahmen ohne Plugin zu sehen. Das kostenlose Kit enthält einen dieser vier Skins.
 
 | **Cempasúchil** · [Stock MV](previews/compare/mv/muertos-cempasuchil.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | **Papel** · [Stock MV](previews/compare/mv/muertos-papel.png) |
 |:--|:--|

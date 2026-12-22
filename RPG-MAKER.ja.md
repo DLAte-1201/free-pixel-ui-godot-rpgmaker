@@ -10,7 +10,7 @@ itch.ioのウィンターセール価格は2027年1月5日 15:00 UTCまでです
 
 [**無料スキン7種をダウンロード**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [メッセージウィンドウとボタン](PARTS.md) · [無料アイコン100種](ICONSET.ja.md) · [価格を比較](README.md#compare-prices) · [Godotテーマ](GODOT.md) · [全サンプル](README.ja.md)
 
-**[標準MVとWindow Fitをスライド比較](https://reseorch-ai.com/window-fit/)** · [プラグインを導入](mv/README.md)。無料キットには7枚のシート、100個のアイコン、オプションのMVプラグインが含まれています。また、無料のChartスキンとSumiスキンに下記の紙設定が適用されています。
+**[標準MVとWindow Fitをスライド比較](https://reseorch-ai.com/window-fit/)** · [プラグインを導入](mv/README.ja.md)。無料キットには7枚のシート、100個のアイコン、オプションのMVプラグインが含まれています。また、無料のChartスキンとSumiスキンに下記の紙設定が適用されています。
 
 **バンドルには26種のスキンが含まれます。** そのうち6種は無料シートとピクセル単位で同一です。さらにDancheongやHanjiなど20種を追加収録しています。Retroスキン4種は別セットです。Green Terminalは無料です。
 
@@ -106,7 +106,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 **文字色はパレットに合わせて変化します。** 32色のスウォッチのうち、15色が変化し17色は同じままです。無料のPasar Malamの`Window.png`は完全版パックのものと同一です。[Sawahパレットを試す](https://reseorch-ai.com/window-fit/colors/#sawah)。
 
-これら4つのキャプチャは[MV用Window Fit](mv/README.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
+これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 
 | **Pantai** · [Stock MV](previews/compare/mv/indonesia-pantai.png) | **Pasar Malam** · [Stock MV](previews/compare/mv/indonesia-pasar_malam.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) |
 |:--|:--|
@@ -127,7 +127,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 [無料Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$4.80](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
 
-これら4つのキャプチャは[MV用Window Fit](mv/README.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
+これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 
 | **Floating Market** · [Stock MV](previews/compare/mv/thai-floating_market.png) | **Jasmine Leaf** · [Stock MV](previews/compare/mv/thai-jasmine_leaf.png) |
 |:--|:--|
@@ -148,7 +148,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 [無料Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
 
-これら4つのキャプチャは[MV用Window Fit](mv/README.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
+これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 
 | **Cempasúchil** · [Stock MV](previews/compare/mv/muertos-cempasuchil.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | **Papel** · [Stock MV](previews/compare/mv/muertos-papel.png) |
 |:--|:--|

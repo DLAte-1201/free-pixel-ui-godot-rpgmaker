@@ -8,7 +8,7 @@
 
 [![ดูเมนูช่องเก็บของจริงทั้งสี่แบบพร้อมไอคอน กรอบ และมาสคอตที่แตกต่างกัน](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**ดาวน์โหลดเจ็ดสกินฟรี**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [กล่องข้อความและปุ่ม](PARTS.md) · [100 ไอคอนฟรี](ICONSET.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [ธีม Godot](GODOT.th.md) · [ตัวอย่างทั้งหมด](README.md)
+[**ดาวน์โหลดเจ็ดสกินฟรี**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [กล่องข้อความและปุ่ม](PARTS.md) · [100 ไอคอนฟรี](ICONSET.th.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [ธีม Godot](GODOT.th.md) · [ตัวอย่างทั้งหมด](README.md)
 
 **[เลื่อนเปรียบเทียบระหว่าง MV มาตรฐานกับ Window Fit](https://reseorch-ai.com/window-fit/)** · [ติดตั้งปลั๊กอิน](mv/README.md) ชุดฟรีประกอบด้วยชีตทั้งเจ็ด ไอคอน 100 ชิ้น และปลั๊กอิน MV เสริม นอกจากนี้ยังมอบการตั้งค่ากระดาษดังที่แสดงด้านล่างให้แก่สกินฟรี Chart และ Sumi อีกด้วย
 

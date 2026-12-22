@@ -8,9 +8,9 @@ itch.io 冬季促销价有效期至 2027 年 1 月 5 日 15:00 UTC，之后单�
 
 [![观看四个使用不同图标、边框和吉祥物的实机物品栏菜单](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**下载七款免费皮肤**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [对话框与按钮](PARTS.md) · [100 个免费图标](ICONSET.md) · [价格对比](README.md#compare-prices) · [Godot 主题](GODOT.md) · [全部免费示例](README.zh-Hans.md)
+[**下载七款免费皮肤**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [对话框与按钮](PARTS.md) · [100 个免费图标](ICONSET.zh-Hans.md) · [价格对比](README.md#compare-prices) · [Godot 主题](GODOT.md) · [全部免费示例](README.zh-Hans.md)
 
-**[滑动对比默认 MV 与 Window Fit](https://reseorch-ai.com/window-fit/)** · [安装插件](mv/README.md)。免费工具包包含七张图集、100 个图标以及一个可选的 MV 插件。它还为免费的 Chart 和 Sumi 皮肤提供了下方展示的纸质背景设置。
+**[滑动对比默认 MV 与 Window Fit](https://reseorch-ai.com/window-fit/)** · [安装插件](mv/README.zh-Hans.md)。免费工具包包含七张图集、100 个图标以及一个可选的 MV 插件。它还为免费的 Chart 和 Sumi 皮肤提供了下方展示的纸质背景设置。
 
 **合集包共包含 26 款皮肤。** 其中六款与免费图集像素级一致。另外新增了 20 款，包括 Dancheong 和 Hanji。四款 Retro 皮肤为独立套装。Green Terminal 为免费提供。
 
@@ -106,7 +106,7 @@ itch.io 上的 $9 冬季价将于 2027 年 1 月 5 日 15:00 UTC 结束，届时
 
 **文字颜色随配色方案变化。** 在 32 个色块中，15 个会变化，17 个保持不变。免费的 Pasar Malam `Window.png` 与完整包中的完全一致。[试试 Sawah 配色](https://reseorch-ai.com/window-fit/colors/#sawah)。
 
-这四张截图使用了 [MV 版 Window Fit](mv/README.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
+这四张截图使用了 [MV 版 Window Fit](mv/README.zh-Hans.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
 
 | **Pantai** · [Stock MV](previews/compare/mv/indonesia-pantai.png) | **Pasar Malam** · [Stock MV](previews/compare/mv/indonesia-pasar_malam.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) |
 |:--|:--|
@@ -127,7 +127,7 @@ itch.io 上的 $9 冬季价将于 2027 年 1 月 5 日 15:00 UTC 结束，届时
 
 [免费 Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [完整包 · itch.io 冬季价 $4.80](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
 
-这四张截图使用了 [MV 版 Window Fit](mv/README.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
+这四张截图使用了 [MV 版 Window Fit](mv/README.zh-Hans.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
 
 | **Floating Market** · [Stock MV](previews/compare/mv/thai-floating_market.png) | **Jasmine Leaf** · [Stock MV](previews/compare/mv/thai-jasmine_leaf.png) |
 |:--|:--|
@@ -148,7 +148,7 @@ itch.io 上的 $9 冬季价将于 2027 年 1 月 5 日 15:00 UTC 结束，届时
 
 [免费 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完整包 · itch.io 冬季价 $3.00](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
 
-这四张截图使用了 [MV 版 Window Fit](mv/README.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
+这四张截图使用了 [MV 版 Window Fit](mv/README.zh-Hans.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
 
 | **Cempasúchil** · [Stock MV](previews/compare/mv/muertos-cempasuchil.png) · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | **Papel** · [Stock MV](previews/compare/mv/muertos-papel.png) |
 |:--|:--|

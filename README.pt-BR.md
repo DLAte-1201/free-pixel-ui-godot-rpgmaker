@@ -6,7 +6,7 @@
 
 [**Demo Godot ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**7 skins para RPG Maker ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 ícones gratuitos ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 PNGs gratuitos](PARTS.md)
 
-[**Veja o bundle de oito pacotes em ação · $9**](#world-pixel-ui-bundle) · [**Arraste para comparar quatro skins de RPG Maker MV**](https://reseorch-ai.com/window-fit/) · [Instalar Window Fit](mv/README.md) · [Baixe todas as sete skins, 100 ícones e o plugin opcional para MV](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
+[**Veja o bundle de oito pacotes em ação · $9**](#world-pixel-ui-bundle) · [**Arraste para comparar quatro skins de RPG Maker MV**](https://reseorch-ai.com/window-fit/) · [Instalar Window Fit](mv/README.pt-BR.md) · [Baixe todas as sete skins, 100 ícones e o plugin opcional para MV](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
 
@@ -52,11 +52,11 @@ Cada amostra gratuita na tabela inclui uma skin de janela, quatro frames de masc
 
 ## RPG Maker MZ e MV
 
-[![Duas cópias do mesmo menu mudam de largura. A borda superior estica e a borda inferior repete lanternas e bandeiras inteiras.](mv/Window-widths-MV.gif)](mv/README.md)
+[![Duas cópias do mesmo menu mudam de largura. A borda superior estica e a borda inferior repete lanternas e bandeiras inteiras.](mv/Window-widths-MV.gif)](mv/README.pt-BR.md)
 
-O Stock MV está no topo e o [Window Fit for MV](mv/README.md) está abaixo. Ambos utilizam a mesma skin em qualquer largura. [Teste quatro skins](https://reseorch-ai.com/window-fit/) ou [veja todas as sete em um único inventário](mv/README.md#seven-skins-in-one-scene).
+O Stock MV está no topo e o [Window Fit for MV](mv/README.pt-BR.md) está abaixo. Ambos utilizam a mesma skin em qualquer largura. [Teste quatro skins](https://reseorch-ai.com/window-fit/) ou [veja todas as sete em um único inventário](mv/README.md#seven-skins-in-one-scene).
 
-**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Inclui um `IconSet.png` pronto para uso e um índice CSV. Já tem itens no seu jogo? [Adicione os ícones sem alterar os IDs existentes](ICONSET.md). · [日本語版](ICONSET.ja.md)
+**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · Inclui um `IconSet.png` pronto para uso e um índice CSV. Já tem itens no seu jogo? [Adicione os ícones sem alterar os IDs existentes](ICONSET.pt-BR.md). · [日本語版](ICONSET.ja.md)
 
 Abra o **Window.png** ao lado de uma prévia e salve a imagem de 192 × 192, ou [baixe todos os sete skins](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip). Faça um backup de `img/system/Window.png`, substitua-o pela folha escolhida e reinicie o playtest. Use um tom de janela neutro (0, 0, 0) para as cores originais.
 

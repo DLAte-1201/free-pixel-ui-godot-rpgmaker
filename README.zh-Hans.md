@@ -6,7 +6,7 @@
 
 [**Godot 演示工程 ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**7 款 RPG Maker 皮肤 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 个免费图标 ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 个免费 PNG](PARTS.md)
 
-[**查看 8 件套捆绑包演示 · $9**](#world-pixel-ui-bundle) · [**拖动对比四款 RPG Maker MV 皮肤**](https://reseorch-ai.com/window-fit/) · [安装 Window Fit](mv/README.md) · [下载全部 7 款皮肤、100 个图标及可选的 MV 插件](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
+[**查看 8 件套捆绑包演示 · $9**](#world-pixel-ui-bundle) · [**拖动对比四款 RPG Maker MV 皮肤**](https://reseorch-ai.com/window-fit/) · [安装 Window Fit](mv/README.zh-Hans.md) · [下载全部 7 款皮肤、100 个图标及可选的 MV 插件](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI 捆绑包
 
@@ -52,11 +52,11 @@
 
 ## RPG Maker MZ 和 MV
 
-[![两个相同的菜单在宽度变化时表现不同。上边框被拉伸，而下边框则重复显示完整的灯笼和旗帜。](mv/Window-widths-MV.gif)](mv/README.md)
+[![两个相同的菜单在宽度变化时表现不同。上边框被拉伸，而下边框则重复显示完整的灯笼和旗帜。](mv/Window-widths-MV.gif)](mv/README.zh-Hans.md)
 
-上方为原版 MV，下方为 [Window Fit for MV](mv/README.md)。在任何宽度下，两者都使用相同的皮肤。[尝试四种皮肤](https://reseorch-ai.com/window-fit/) 或 [在同一个物品栏中查看全部七种皮肤](mv/README.md#seven-skins-in-one-scene)。
+上方为原版 MV，下方为 [Window Fit for MV](mv/README.zh-Hans.md)。在任何宽度下，两者都使用相同的皮肤。[尝试四种皮肤](https://reseorch-ai.com/window-fit/) 或 [在同一个物品栏中查看全部七种皮肤](mv/README.md#seven-skins-in-one-scene)。
 
-**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · 内含即插即用的 `IconSet.png` 和 CSV 索引文件。游戏中已有物品？[无需更改现有 ID 即可添加图标](ICONSET.md)。 · [日本語版](ICONSET.ja.md)
+**[100 free icons in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)** · 内含即插即用的 `IconSet.png` 和 CSV 索引文件。游戏中已有物品？[无需更改现有 ID 即可添加图标](ICONSET.zh-Hans.md)。 · [日本語版](ICONSET.ja.md)
 
 在预览图旁边打开 **Window.png** 并保存该 192 × 192 图像，或者[下载全部七款皮肤](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip)。备份 `img/system/Window.png`，将其替换为您选择的图集后重启测试运行。若要使用原始颜色，请使用中性窗口色调 (0, 0, 0)。
 
