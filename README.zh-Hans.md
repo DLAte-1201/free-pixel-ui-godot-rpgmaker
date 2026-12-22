@@ -48,7 +48,7 @@
 
 **[通过图片挑选对话框、姓名栏、按钮或光标](PARTS.md)** 并保存原始 PNG 文件。您可以编辑这些免费美术资源并将其用于商业游戏。无需署名。[浏览文件夹](samples)。
 
-**正在进行游戏直播？** [按尺寸挑选免费的 OBS 覆盖层或 Twitch/Discord 表情包](STREAM.md) · [一键下载包含全部 14 张 PNG 的 ZIP 包](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [查看 BOOTH 日元价格](BOOTH.md)
+**正在进行游戏直播？** [按尺寸挑选免费的 OBS 覆盖层或 Twitch/Discord 表情包](STREAM.zh-Hans.md) · [一键下载包含全部 14 张 PNG 的 ZIP 包](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [查看 BOOTH 日元价格](BOOTH.zh-Hans.md)
 
 ## RPG Maker MZ 和 MV
 

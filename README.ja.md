@@ -48,7 +48,7 @@
 
 **[画像からダイアログボックス、ネームプレート、ボタン、カーソルを選択](PARTS.md)** して、元のPNGファイルを保存してください。フリー素材として編集し、商用ゲームで使用することも可能です。クレジット表記は不要です。[フォルダを見る](samples)。
 
-**ゲーム配信を行いますか？** [無料のOBSオーバーレイ、またはサイズ別のTwitch/Discord用エモートはこちら](STREAM.md) · [全14枚のPNGをまとめたZIPファイル](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTHでの日本円価格を確認](BOOTH.md)
+**ゲーム配信を行いますか？** [無料のOBSオーバーレイ、またはサイズ別のTwitch/Discord用エモートはこちら](STREAM.ja.md) · [全14枚のPNGをまとめたZIPファイル](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTHでの日本円価格を確認](BOOTH.ja.md)
 
 ## RPG Maker MZ および MV
 

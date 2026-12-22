@@ -48,7 +48,7 @@ Cada muestra gratuita de la tabla incluye una skin de ventana, cuatro marcos de 
 
 **[Elige un cuadro de diálogo, placa de nombre, botón o cursor mediante imágenes](PARTS.md)** y guarda el PNG original. Puedes editar el arte gratuito y usarlo en juegos comerciales. No se requiere atribución. [Explorar carpetas](samples).
 
-**¿Vas a hacer streaming de tu juego?** [Elige un overlay gratuito para OBS o un emote para Twitch y Discord por tamaño](STREAM.md) · [Los 14 PNGs en un solo ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [Precios de BOOTH en yenes](BOOTH.md)
+**¿Vas a hacer streaming de tu juego?** [Elige un overlay gratuito para OBS o un emote para Twitch y Discord por tamaño](STREAM.es.md) · [Los 14 PNGs en un solo ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [Precios de BOOTH en yenes](BOOTH.es.md)
 
 ## RPG Maker MZ y MV
 

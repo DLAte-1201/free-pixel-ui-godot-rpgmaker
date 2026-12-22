@@ -44,7 +44,7 @@ Die folgenden Premium-Themes nutzen dasselbe 240 × 112 Menü in Godot 4.7.2. Je
 
 Kopiere bei einem Premium-Theme den gesamten Ordner aus `godot/` in dein Projektverzeichnis. Verwende ein Panel hinter den Steuerelementen, um die Lesbarkeit des Textes auf hellen Farbpaletten zu gewährleisten.
 
-[Buttons und Cursor](PARTS.md) · [Preise vergleichen](README.md#compare-prices) · [RPG Maker Skins](RPG-MAKER.md) · [Alle Samples](README.md)
+[Buttons und Cursor](PARTS.md) · [Preise vergleichen](README.md#compare-prices) · [RPG Maker Skins](RPG-MAKER.md) · [Alle Samples](README.de.md)
 
 [Retro Pixel UI](#retro-pixel-ui) · [Korean Dancheong](#korean-dancheong) · [Age of Sail](#age-of-sail) · [India Festival](#india-festival) · [China Festival](#china-festival) · [Wafu Teahouse](#wafu-teahouse) · [Thai Night Market](#thai-night-market) · [Indonesia Pasar Malam](#indonesia-pasar-malam) · [Día de Muertos](#día-de-muertos)
 

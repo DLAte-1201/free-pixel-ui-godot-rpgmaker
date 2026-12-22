@@ -2,7 +2,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**Wähle deine Engine.** [Probiere ein funktionierendes Godot-Menü aus](GODOT.md) oder [vergleiche RPG Maker Window Skins](RPG-MAKER.md). Die Samples sind kostenlos für kommerzielle Spiele. [Richte die Tastaturnavigation in Godot 4 ein](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
+**Wähle deine Engine.** [Probiere ein funktionierendes Godot-Menü aus](GODOT.de.md) oder [vergleiche RPG Maker Window Skins](RPG-MAKER.md). Die Samples sind kostenlos für kommerzielle Spiele. [Richte die Tastaturnavigation in Godot 4 ein](GODOT.md#skip-disabled-controls-with-tab-in-godot-4).
 
 [**Godot Demo ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [**Seven RPG Maker Skins ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [**100 kostenlose Icons ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [69 kostenlose PNGs](PARTS.md)
 
@@ -48,7 +48,7 @@ Jede kostenlose Demo in der Tabelle enthält einen Window-Skin, vier Mascot-Fram
 
 **[Wähle ein Dialogfeld, Namensschild, Button oder Cursor nach Bild aus](PARTS.md)** und speichere das originale PNG. Du kannst die kostenlose Kunst bearbeiten und in kommerziellen Spielen verwenden. Keine Namensnennung erforderlich. [Ordner durchsuchen](samples).
 
-**Streamst du dein Spiel?** [Wähle ein kostenloses OBS-Overlay oder Twitch- und Discord-Emotes nach Größe aus](STREAM.md) · [Alle 14 PNGs in einer ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH-Preise in Yen](BOOTH.md)
+**Streamst du dein Spiel?** [Wähle ein kostenloses OBS-Overlay oder Twitch- und Discord-Emotes nach Größe aus](STREAM.de.md) · [Alle 14 PNGs in einer ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH-Preise in Yen](BOOTH.de.md)
 
 ## RPG Maker MZ und MV
 
@@ -112,7 +112,7 @@ Um das Theme in einem bestehenden Projekt zu verwenden, kopiere `addons/retro_pi
 
 Jedes der acht Packs enthält vier Paletten. Der koreanische Bonus umfasst zwei weitere Paletten, Hanok-Gitterrahmen, 24 Icons und den Tiger. Die vollständigen Packs Retro Pixel UI und India Festival sind bereits im Bundle enthalten, daher müssen Besitzer diese nicht doppelt kaufen.
 
-[26 RPG Maker window skins](RPG-MAKER.md) sind im Bundle enthalten. Sechs davon sind bereits im kostenlosen Set enthalten, das Bundle bietet also **20 weitere**. [Alle 34 Godot themes](GODOT.md) beinhalten die zwei koreanischen Bonus-Paletten. Retro Pixel UI und India Festival liefern Godot-Themes und PNGs. Die vier Retro RPG Maker window skins sind ein separates Pack und nicht im Bundle enthalten.
+[26 RPG Maker window skins](RPG-MAKER.md) sind im Bundle enthalten. Sechs davon sind bereits im kostenlosen Set enthalten, das Bundle bietet also **20 weitere**. [Alle 34 Godot themes](GODOT.de.md) beinhalten die zwei koreanischen Bonus-Paletten. Retro Pixel UI und India Festival liefern Godot-Themes und PNGs. Die vier Retro RPG Maker window skins sind ein separates Pack und nicht im Bundle enthalten.
 
 [Palette index](compare.json) · [**Hol dir das Bundle · $9 winter**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 

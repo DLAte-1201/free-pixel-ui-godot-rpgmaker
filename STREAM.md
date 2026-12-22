@@ -1,5 +1,7 @@
 # Free pixel art for Twitch, Discord and OBS
 
+**Languages:** [Deutsch](STREAM.de.md) · [Español](STREAM.es.md) · [Bahasa Indonesia](STREAM.id.md) · [日本語](STREAM.ja.md) · [Português (Brasil)](STREAM.pt-BR.md) · [ไทย](STREAM.th.md) · [简体中文](STREAM.zh-Hans.md)
+
 [**Download all 14 PNGs**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [OBS graphics](#obs) · [Licences](#licences) · [File index](stream/files.json)
 
 | [Watch with sound · 12s](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | Yun the dragon |
