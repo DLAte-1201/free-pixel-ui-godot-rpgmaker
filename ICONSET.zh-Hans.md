@@ -4,7 +4,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**需要配套菜单？** [对比免费与付费配色](README.md#world-pixel-ui-bundle)或[查看各完整素材包](ICONS.md)。
+**需要配套菜单？** [对比免费与付费配色](README.md#world-pixel-ui-bundle)或[查看各完整素材包](ICONS.zh-Hans.md)。
 
 [![观看四个使用不同图标、边框和吉祥物的实机物品栏菜单](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
@@ -16,7 +16,7 @@ ZIP 内含 `IconSet.png`、CSV 索引以及八个免费示例的许可证。第�
 
 在浏览器中[按名称或图集 ID 搜索](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24)。试试输入 `23` 查找帆船。**Export Godot scene** 会一并打包所选 PNG 与许可证。[离线选择器](HOTBAR.zh-Hans.md#make-your-own-bar)
 
-[**按图片挑选 100 张 PNG 之一**](ICONS.md)并保存为原始尺寸。
+[**按图片挑选 100 张 PNG 之一**](ICONS.zh-Hans.md)并保存为原始尺寸。
 
 [**查看带编号的全部 100 个图标**](pixel-icon-guide.pdf) · [下载单页 PDF](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf)
 

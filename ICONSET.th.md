@@ -4,7 +4,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**ต้องการเมนูที่เข้าชุดกันไหม?** [เปรียบเทียบพาเลตฟรีและแบบชำระเงิน](README.md#world-pixel-ui-bundle) หรือ [ดูแพ็กเต็มแยกเดี่ยว](ICONS.md)
+**ต้องการเมนูที่เข้าชุดกันไหม?** [เปรียบเทียบพาเลตฟรีและแบบชำระเงิน](README.md#world-pixel-ui-bundle) หรือ [ดูแพ็กเต็มแยกเดี่ยว](ICONS.th.md)
 
 [![ดูเมนูช่องเก็บของจริงทั้งสี่แบบพร้อมไอคอน กรอบ และมาสคอตที่แตกต่างกัน](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
@@ -16,7 +16,7 @@
 
 [ค้นหาด้วยชื่อหรือ ID แผ่น](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) ในเบราว์เซอร์ของคุณ ลองพิมพ์ `23` สำหรับเรือใบสูง **Export Godot scene** จะรวมไฟล์ PNG ที่เลือกและใบอนุญาตไว้ให้ [ตัวเลือกออฟไลน์](HOTBAR.th.md#make-your-own-bar)
 
-[**เลือกหนึ่งใน 100 PNG จากรูปภาพ**](ICONS.md) แล้วบันทึกในขนาดต้นฉบับ
+[**เลือกหนึ่งใน 100 PNG จากรูปภาพ**](ICONS.th.md) แล้วบันทึกในขนาดต้นฉบับ
 
 [**ดูไอคอนทั้งหมด 100 ชิ้นพร้อมหมายเลข**](pixel-icon-guide.pdf) · [ดาวน์โหลด PDF หน้าเดียว](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf)
 

@@ -4,7 +4,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**Butuh menu yang serasi?** [Bandingkan palet gratis dan berbayar](README.md#world-pixel-ui-bundle) atau [lihat paket lengkap satuan](ICONS.md).
+**Butuh menu yang serasi?** [Bandingkan palet gratis dan berbayar](README.md#world-pixel-ui-bundle) atau [lihat paket lengkap satuan](ICONS.id.md).
 
 [![Tonton empat menu inventaris aktif dengan ikon, bingkai, dan maskot berbeda](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
@@ -16,7 +16,7 @@ ZIP ini berisi `IconSet.png`, indeks CSV, dan lisensi untuk delapan sampel grati
 
 [Cari berdasarkan nama atau ID lembar](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) di browser Anda. Coba `23` untuk kapal layar tinggi. **Export Godot scene** menyertakan PNG pilihan beserta lisensinya. [Pemilih offline](HOTBAR.id.md#make-your-own-bar)
 
-[**Pilih satu dari 100 PNG berdasarkan gambar**](ICONS.md) dan simpan dalam ukuran aslinya.
+[**Pilih satu dari 100 PNG berdasarkan gambar**](ICONS.id.md) dan simpan dalam ukuran aslinya.
 
 [**Lihat semua 100 ikon beserta nomornya**](pixel-icon-guide.pdf) · [Unduh PDF satu halaman](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf)
 

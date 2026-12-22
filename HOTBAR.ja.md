@@ -4,7 +4,7 @@
 
 [![Godot上の6つのインベントリスロット。船の物資、タイのナイトマーケット、日本の茶屋、レトロメニューの順に選択が移動します。](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[4つのGodotシーンをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [オンラインでバーを編集](https://agents.reseorch-ai.com/pixel-hotbar) · [オフラインピッカー](#make-your-own-bar) · [全100種類を一覧](ICONS.md)
+**[4つのGodotシーンをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [オンラインでバーを編集](https://agents.reseorch-ai.com/pixel-hotbar) · [オフラインピッカー](#make-your-own-bar) · [全100種類を一覧](ICONS.ja.md)
 
 プロジェクトを解凍し、`project.godot`をインポートして**F5**を押します。スロットをクリックするか矢印キーで移動し、SpaceまたはEnterを押します。金色の枠が選択位置を示します。選択したアイテムの処理はゲーム側で定義できます。
 

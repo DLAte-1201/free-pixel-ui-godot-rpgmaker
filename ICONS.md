@@ -1,5 +1,7 @@
 # 100 free pixel icons for RPG Maker MV and MZ
 
+**Languages:** [Deutsch](ICONS.de.md) · [Español](ICONS.es.md) · [Bahasa Indonesia](ICONS.id.md) · [日本語](ICONS.ja.md) · [Português (Brasil)](ICONS.pt-BR.md) · [ไทย](ICONS.th.md) · [简体中文](ICONS.zh-Hans.md)
+
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
 Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return to $6.

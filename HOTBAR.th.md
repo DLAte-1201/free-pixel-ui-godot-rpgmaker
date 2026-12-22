@@ -4,7 +4,7 @@
 
 [![ช่องเก็บของหกช่องใน Godot ตัวเลือกจะเลื่อนผ่านเสบียงเรือ ตลาดกลางคืนไทย โรงน้ำชาญี่ปุ่น และเมนูเรโทร](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[ดาวน์โหลดฉาก Godot ทั้งสี่ฉาก](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [แก้ไขแถบออนไลน์](https://agents.reseorch-ai.com/pixel-hotbar) · [ตัวเลือกออฟไลน์](#make-your-own-bar) · [ดูทั้งหมด 100 ไอคอน](ICONS.md)
+**[ดาวน์โหลดฉาก Godot ทั้งสี่ฉาก](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [แก้ไขแถบออนไลน์](https://agents.reseorch-ai.com/pixel-hotbar) · [ตัวเลือกออฟไลน์](#make-your-own-bar) · [ดูทั้งหมด 100 ไอคอน](ICONS.th.md)
 
 แตกไฟล์โปรเจกต์ นำเข้า `project.godot` แล้วกด **F5** คลิกที่ช่อง เลื่อนด้วยปุ่มลูกศร จากนั้นกด Space หรือ Enter ขอบสีทองจะแสดงตำแหน่งที่เลือก เกมของคุณเป็นผู้กำหนดว่าไอเท็มที่เลือกจะทำงานอย่างไร
 

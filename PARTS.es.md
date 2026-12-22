@@ -10,7 +10,7 @@ Los precios de invierno en itch.io finalizan el 5 de enero de 2027 a las 15:00 U
 
 Haz clic en cualquier imagen para abrir su PNG original y guárdalo. Cada ZIP gratuito incluye la licencia. Puedes editar este arte e incluirlo en juegos comerciales sin atribución. No lo redistribuyas como paquete de recursos.
 
-[Cuadros de diálogo](#dialogue-boxes) · [Marcos nine-slice](#nine-slice-frames) · [Controles y cursores](#controls-and-cursors) · [Skins de ventana](#window-skins) · [100 iconos más](ICONS.md)
+[Cuadros de diálogo](#dialogue-boxes) · [Marcos nine-slice](#nine-slice-frames) · [Controles y cursores](#controls-and-cursors) · [Skins de ventana](#window-skins) · [100 iconos más](ICONS.es.md)
 
 <a id="dialogue-boxes"></a>
 ## Cuadros de diálogo

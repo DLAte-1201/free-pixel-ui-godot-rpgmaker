@@ -10,7 +10,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 各画像をクリックすると元の PNG が開くので、そのまま保存してください。各無料 ZIP にライセンスが同梱されています。クレジット表記なしで編集や商用ゲームへの組み込みが可能です。アセットとしての再配布は禁止です。
 
-[ダイアログボックス](#dialogue-boxes) · [ナインスライスフレーム](#nine-slice-frames) · [コントロールとカーソル](#controls-and-cursors) · [ウィンドウスキン](#window-skins) · [さらに100個のアイコン](ICONS.md)
+[ダイアログボックス](#dialogue-boxes) · [ナインスライスフレーム](#nine-slice-frames) · [コントロールとカーソル](#controls-and-cursors) · [ウィンドウスキン](#window-skins) · [さらに100個のアイコン](ICONS.ja.md)
 
 <a id="dialogue-boxes"></a>
 ## ダイアログボックス

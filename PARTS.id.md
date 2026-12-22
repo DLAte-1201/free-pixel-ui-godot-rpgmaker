@@ -10,7 +10,7 @@ Harga musim dingin di itch.io berakhir 5 Januari 2027 pukul 15:00 UTC. Paket sat
 
 Klik gambar mana saja untuk membuka PNG aslinya, lalu simpan. Setiap ZIP gratis menyertakan lisensi. Anda dapat mengedit aset ini dan menggunakannya dalam game komersial tanpa kredit. Jangan mendistribusikannya kembali sebagai aset.
 
-[Kotak dialog](#dialogue-boxes) · [Bingkai nine-slice](#nine-slice-frames) · [Kontrol dan kursor](#controls-and-cursors) · [Skin jendela](#window-skins) · [100 ikon lainnya](ICONS.md)
+[Kotak dialog](#dialogue-boxes) · [Bingkai nine-slice](#nine-slice-frames) · [Kontrol dan kursor](#controls-and-cursors) · [Skin jendela](#window-skins) · [100 ikon lainnya](ICONS.id.md)
 
 <a id="dialogue-boxes"></a>
 ## Kotak dialog

@@ -4,7 +4,7 @@
 
 [![Enam slot inventaris di Godot. Pilihan berpindah melintasi perbekalan kapal, pasar malam Thailand, kedai teh Jepang, dan menu retro.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[Unduh empat adegan Godot](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edit bar secara online](https://agents.reseorch-ai.com/pixel-hotbar) · [Pemilih offline](#make-your-own-bar) · [Lihat semua 100](ICONS.md)
+**[Unduh empat adegan Godot](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edit bar secara online](https://agents.reseorch-ai.com/pixel-hotbar) · [Pemilih offline](#make-your-own-bar) · [Lihat semua 100](ICONS.id.md)
 
 Ekstrak proyek, impor `project.godot`, lalu tekan **F5**. Klik slot, berpindah dengan tombol panah, lalu tekan Space atau Enter. Bingkai emas menandai pilihan Anda. Game Anda yang menentukan fungsi item yang dipilih.
 

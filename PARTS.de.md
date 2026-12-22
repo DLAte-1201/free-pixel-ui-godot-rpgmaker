@@ -10,7 +10,7 @@ Die Winterpreise auf itch.io enden am 5. Januar 2027 um 15:00 UTC. Einzelpakete 
 
 Klicke auf ein beliebiges Bild, um das Original-PNG zu öffnen, und speichere es. Jedes kostenlose ZIP enthält die Lizenz. Du darfst diese Grafiken bearbeiten und ohne Namensnennung in kommerziellen Spielen verwenden. Eine Weitergabe als Asset-Paket ist nicht gestattet.
 
-[Dialogboxen](#dialogue-boxes) · [Nine-Slice-Rahmen](#nine-slice-frames) · [Steuerelemente und Cursor](#controls-and-cursors) · [Fenster-Skins](#window-skins) · [100 weitere Icons](ICONS.md)
+[Dialogboxen](#dialogue-boxes) · [Nine-Slice-Rahmen](#nine-slice-frames) · [Steuerelemente und Cursor](#controls-and-cursors) · [Fenster-Skins](#window-skins) · [100 weitere Icons](ICONS.de.md)
 
 <a id="dialogue-boxes"></a>
 ## Dialogboxen

@@ -4,7 +4,7 @@
 
 [![Seis slots de inventário no Godot. A seleção percorre suprimentos de navio, um mercado noturno tailandês, uma casa de chá japonesa e um menu retrô.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[Baixe as quatro cenas do Godot](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edite uma barra online](https://agents.reseorch-ai.com/pixel-hotbar) · [Seletor offline](#make-your-own-bar) · [Ver todos os 100](ICONS.md)
+**[Baixe as quatro cenas do Godot](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edite uma barra online](https://agents.reseorch-ai.com/pixel-hotbar) · [Seletor offline](#make-your-own-bar) · [Ver todos os 100](ICONS.pt-BR.md)
 
 Descompacte o projeto, importe `project.godot` e pressione **F5**. Clique em um slot, navegue com as setas e pressione Space ou Enter. A borda dourada marca sua seleção. O seu jogo decide o que o item selecionado faz.
 

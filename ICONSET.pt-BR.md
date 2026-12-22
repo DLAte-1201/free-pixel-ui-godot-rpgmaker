@@ -4,7 +4,7 @@
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
-**Precisa dos menus combinando?** [Compare as paletas gratuitas e pagas](README.md#world-pixel-ui-bundle) ou [veja pacotes completos individuais](ICONS.md).
+**Precisa dos menus combinando?** [Compare as paletas gratuitas e pagas](README.md#world-pixel-ui-bundle) ou [veja pacotes completos individuais](ICONS.pt-BR.md).
 
 [![Assista a quatro menus de inventário funcionando com ícones, bordas e mascotes diferentes](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
@@ -16,7 +16,7 @@ O ZIP contém `IconSet.png`, um índice CSV e as licenças de oito amostras grat
 
 [Pesquise por nome ou ID da folha](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) no navegador. Experimente `23` para o veleiro. **Export Godot scene** inclui os PNGs selecionados e licenças. [Seletor offline](HOTBAR.pt-BR.md#make-your-own-bar)
 
-[**Escolha um dos 100 PNGs pela imagem**](ICONS.md) e salve-o no tamanho original.
+[**Escolha um dos 100 PNGs pela imagem**](ICONS.pt-BR.md) e salve-o no tamanho original.
 
 [**Veja todos os 100 ícones com seus números**](pixel-icon-guide.pdf) · [Baixe o PDF de uma página](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/pixel-icon-guide.pdf)
 

@@ -10,7 +10,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 点击任意图片打开原始 PNG 后即可保存。每个免费 ZIP 压缩包均附带许可协议。你可以编辑这些素材并用于商业游戏，无需署名；请勿将其作为素材包二次分发。
 
-[对话框](#dialogue-boxes) · [九宫格边框](#nine-slice-frames) · [控件与光标](#controls-and-cursors) · [窗口皮肤](#window-skins) · [另外 100 个图标](ICONS.md)
+[对话框](#dialogue-boxes) · [九宫格边框](#nine-slice-frames) · [控件与光标](#controls-and-cursors) · [窗口皮肤](#window-skins) · [另外 100 个图标](ICONS.zh-Hans.md)
 
 <a id="dialogue-boxes"></a>
 ## 对话框

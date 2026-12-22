@@ -42,9 +42,9 @@
 
 [四个现成的快捷栏](HOTBAR.zh-Hans.md) · [离线选择器](HOTBAR.zh-Hans.md#make-your-own-bar) · [智能体技能](HOTBAR.md#use-with-an-assistant)
 
-[<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.md)
+[<img src="samples/wafu-teahouse-ui/sprites/icons/maneki_neko.png" width="24" alt="maneki neko">](ICONS.zh-Hans.md) [<img src="samples/age-of-sail-pixel-ui/sprites/icons/tall_ship.png" width="24" alt="tall ship">](ICONS.zh-Hans.md) [<img src="samples/china-festival-pixel-ui/sprites/icons/panda.png" width="24" alt="panda">](ICONS.zh-Hans.md) [<img src="samples/thai-night-market-ui/sprites/icons/tuk_tuk.png" width="24" alt="tuk tuk">](ICONS.zh-Hans.md) [<img src="samples/indonesia-pasar-malam-ui/sprites/icons/sea_turtle.png" width="24" alt="sea turtle">](ICONS.zh-Hans.md) [<img src="samples/dia-de-muertos-pixel-ui/sprites/icons/sugar_skull_gold.png" width="24" alt="sugar skull gold">](ICONS.zh-Hans.md) [<img src="samples/india-festival-pixel-ui/sprites/diwali/icons/elephant.png" width="24" alt="elephant">](ICONS.zh-Hans.md) [<img src="samples/retro-pixel-ui/sprites/amber/icons/coin.png" width="24" alt="coin">](ICONS.zh-Hans.md)
 
-[**从全部 100 个图标中挑选一个**](ICONS.md) · [可打印 ID 指南](pixel-icon-guide.pdf) · [观看 Island Haul 展示](ICONS.md#island-haul)
+[**从全部 100 个图标中挑选一个**](ICONS.zh-Hans.md) · [可打印 ID 指南](pixel-icon-guide.pdf) · [观看 Island Haul 展示](ICONS.zh-Hans.md#island-haul)
 
 **[通过图片挑选对话框、姓名栏、按钮或光标](PARTS.zh-Hans.md)** 并保存原始 PNG 文件。您可以编辑这些免费美术资源并将其用于商业游戏。无需署名。[浏览文件夹](samples)。
 

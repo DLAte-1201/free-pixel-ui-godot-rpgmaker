@@ -4,7 +4,7 @@
 
 [![Godot 中的六个物品栏格子。选中框依次经过航海补给、泰国夜市、日式茶屋和复古菜单。](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
-**[下载四个 Godot 场景](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [在线编辑快捷栏](https://agents.reseorch-ai.com/pixel-hotbar) · [离线选择器](#make-your-own-bar) · [浏览全部 100 个图标](ICONS.md)
+**[下载四个 Godot 场景](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [在线编辑快捷栏](https://agents.reseorch-ai.com/pixel-hotbar) · [离线选择器](#make-your-own-bar) · [浏览全部 100 个图标](ICONS.zh-Hans.md)
 
 解压项目，导入 `project.godot` 并按 **F5**。点击格子或使用方向键移动，然后按 Space 或 Enter。金色边框标记当前选中项。选中物品后的逻辑由你的游戏自行决定。
 
