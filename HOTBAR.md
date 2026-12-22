@@ -1,5 +1,7 @@
 # Free pixel hotbars for Godot 4
 
+**Languages:** [Deutsch](HOTBAR.de.md) · [Español](HOTBAR.es.md) · [Bahasa Indonesia](HOTBAR.id.md) · [日本語](HOTBAR.ja.md) · [Português (Brasil)](HOTBAR.pt-BR.md) · [ไทย](HOTBAR.th.md) · [简体中文](HOTBAR.zh-Hans.md)
+
 [![Six inventory slots in Godot. The selection moves across a ship's supplies, a Thai night market, a Japanese teahouse and a retro menu.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
 
 **[Download the four Godot scenes](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edit a bar online](https://agents.reseorch-ai.com/pixel-hotbar) · [Offline picker](#make-your-own-bar) · [Browse all 100](ICONS.md)
