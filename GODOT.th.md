@@ -1,5 +1,7 @@
 # Godot · Amber CRT
 
+▶ [**World Pixel UI Kit: ลองเดโมผ่านเบราว์เซอร์**](https://reseorch-ai.com/pixel-ui-kit/?utm_source=github&utm_medium=godot&utm_campaign=ui_kit) (Godot 4) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-kit?utm_source=github&utm_medium=godot&utm_campaign=ui_kit)
+
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
 
 ราคา Winter Sale บน itch.io จะสิ้นสุดในวันที่ January 5, 2027 เวลา 15:00 UTC โดย Single packs จะกลับไปที่ราคา $6
