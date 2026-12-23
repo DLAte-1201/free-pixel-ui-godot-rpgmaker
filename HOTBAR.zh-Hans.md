@@ -15,7 +15,7 @@
 | 文件夹 | 六个免费图标 | 可选完整版素材包 |
 |---|---|---|
 | sail · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) | 帆船、罗盘、海图、鹦鹉、望远镜、宝箱 | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | 嘟嘟车、芒果糯米饭、大象、编织篮、船面、冰茶 | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | 嘟嘟车、芒果糯米饭、大象、编织篮、船面、冰茶 | [Thai Night Market](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | wafu · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#8,2,5,6,12,3) | 纸灯笼、便当、锦鲤、招财猫、茶壶、团子 | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | retro · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) | 背包、书本、对话、时钟、金币、旗帜 | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 

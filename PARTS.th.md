@@ -71,7 +71,7 @@
 
 [ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
-เพิ่ม Floating Market, Jasmine Leaf และ Songkran ด้วย [Thai Night Market · $4.80 ช่วงฤดูหนาว](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
+เพิ่ม Floating Market, Jasmine Leaf และ Songkran ด้วย [Thai Night Market · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 ### Pasar Malam
 

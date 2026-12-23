@@ -97,7 +97,7 @@
       "play": "https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6",
       "mascot": "Elephant",
       "palette": "Night Market",
-      "store": "https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant",
+      "store": "https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=world_pixel_ui&utm_content=elephant",
       "price_usd": 6,
       "bundle_exclusive": false,
       "icons": [
@@ -110,7 +110,7 @@
       "free_sample": {
         "id": "thai-night-market-ui",
         "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip",
-        "sha256": "8948c99a9f293a67eddf58ef4124363152be6fda8727576ef6043f17bbe8151b",
+        "sha256": "bf70a3042083f37001ba9188ea025d402a9cea5447fa50e88dacf20dfe7cf5f4",
         "licence": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt",
         "icon_count": 12,
         "mascot_frames": 4,

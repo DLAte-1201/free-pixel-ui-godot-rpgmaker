@@ -132,7 +132,7 @@
 
 ## ตลาดกลางคืนไทย
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [ชุดเต็ม · $4.80 ช่วง winter บน itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [ชุดเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 ติดตั้งไว้ที่ `res://thai_ui/`
 

@@ -15,7 +15,7 @@ Salin folder dari `ui/panels/` ke dalam proyek Godot Anda. Buka `Hotbar.tscn` at
 | Folder | Enam ikon gratis | Paket lengkap opsional |
 |---|---|---|
 | sail · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) | Kapal layar tinggi, kompas, peta laut, burung beo, teropong, peti harta karun | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | Tuk-tuk, ketan mangga, gajah, keranjang, mi perahu, es teh | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | Tuk-tuk, ketan mangga, gajah, keranjang, mi perahu, es teh | [Thai Night Market](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | wafu · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#8,2,5,6,12,3) | Lentera kertas, bento, koi, kucing keberuntungan, teko, dango | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | retro · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) | Tas, buku, obrolan, jam, koin, bendera | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 

@@ -125,7 +125,7 @@
 
 ## Thai Night Market
 
-[ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [แพ็กเต็ม · $4.80 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
+[ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [แพ็กเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 ภาพจับหน้าจอทั้งสี่นี้ใช้ [Window Fit สำหรับ MV](mv/README.md) เลือก **Stock MV** เพื่อดูกรอบต้นฉบับแต่ละแบบโดยไม่ใช้ปลั๊กอิน ชุดฟรีรวมสกินหนึ่งในสี่แบบนี้ไว้
 

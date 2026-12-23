@@ -15,7 +15,7 @@ Kopiere einen Ordner aus `ui/panels/` in dein Godot-Projekt. Öffne die `Hotbar.
 | Ordner | Sechs kostenlose Icons | Optionales Komplettpaket |
 |---|---|---|
 | sail · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) | Großsegler, Kompass, Seekarte, Papagei, Fernrohr, Schatztruhe | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | Tuk-Tuk, Mango Sticky Rice, Elefant, Korb, Boot-Nudeln, Eistee | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | Tuk-Tuk, Mango Sticky Rice, Elefant, Korb, Boot-Nudeln, Eistee | [Thai Night Market](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | wafu · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#8,2,5,6,12,3) | Papierlaterne, Bento, Koi, Winkekatze, Teekanne, Dango | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | retro · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) | Tasche, Buch, Chat, Uhr, Münze, Flagge | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 

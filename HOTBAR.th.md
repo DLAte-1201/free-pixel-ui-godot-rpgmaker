@@ -15,7 +15,7 @@
 | โฟลเดอร์ | ไอคอนฟรีหกชิ้น | แพ็กเต็มเสริม |
 |---|---|---|
 | sail · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#23,14,17,15,22,24) | เรือใบสูง, เข็มทิศ, แผนที่เดินเรือ, นกแก้ว, กล้องส่องทางไกล, หีบสมบัติ | [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
-| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | รถตุ๊กตุ๊ก, ข้าวเหนียวมะม่วง, ช้าง, ตะกร้า, ก๋วยเตี๋ยวเรือ, ชาเย็น | [Thai Night Market](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
+| thai · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#48,42,40,43,37,47) | รถตุ๊กตุ๊ก, ข้าวเหนียวมะม่วง, ช้าง, ตะกร้า, ก๋วยเตี๋ยวเรือ, ชาเย็น | [Thai Night Market](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | wafu · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#8,2,5,6,12,3) | โคมกระดาษ, เบนโตะ, ปลาคาร์ป, แมวกวัก, กาน้ำชา, ดังโงะ | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 | retro · [Edit](https://agents.reseorch-ai.com/pixel-hotbar#89,91,93,96,97,100) | กระเป๋า, หนังสือ, แชต, นาฬิกา, เหรียญ, ธง | [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=demo&utm_campaign=pixel_hotbars) |
 

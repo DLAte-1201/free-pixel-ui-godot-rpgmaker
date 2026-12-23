@@ -132,7 +132,7 @@ Instal di `res://wafu_ui/`.
 
 ## Thai Night Market
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paket lengkap · $4.80 promo winter di itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 Instal di `res://thai_ui/`.
 

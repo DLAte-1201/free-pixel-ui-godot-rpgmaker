@@ -8,7 +8,7 @@
 
 ## What changed
 
-Window Fit 1.1.0 adds support for nine designs from three Hardcoal Games packs. Here is **Jasmine Leaf** from [Thai Night Market · US$6](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=press_kit&utm_campaign=window_fit&utm_content=jasmine_leaf). Look at the flowers around the two choices.
+Window Fit 1.1.0 adds support for nine designs from three Hardcoal Games packs. Here is **Jasmine Leaf** from [Thai Night Market · US$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=press_kit&utm_campaign=window_fit&utm_content=jasmine_leaf). Look at the flowers around the two choices.
 
 | Stock MV | Window Fit |
 |:--|:--|

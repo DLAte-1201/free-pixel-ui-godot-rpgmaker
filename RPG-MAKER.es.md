@@ -125,7 +125,7 @@ Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **S
 
 ## Thai Night Market
 
-[ZIP gratuito de Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paquete completo · $4.80 invierno en itch.io](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
+[ZIP gratuito de Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paquete completo · $6 en Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **Stock MV** para ver cada borde original sin el plugin. El kit gratuito incluye una de estas cuatro skins.
 

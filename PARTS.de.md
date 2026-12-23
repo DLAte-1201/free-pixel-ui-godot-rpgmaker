@@ -71,7 +71,7 @@ Ergänze Ai, Sakura und Shu mit [Wafu Teahouse · $3.00 Winter](https://dlate-12
 
 [Kostenloses Night Market-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Lizenz](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
-Ergänze Floating Market, Jasmine Leaf und Songkran mit [Thai Night Market · $4.80 Winter](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui).
+Ergänze Floating Market, Jasmine Leaf und Songkran mit [Thai Night Market · $6 auf Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=thai_night_market&utm_content=thai-night-market-ui).
 
 ### Pasar Malam
 

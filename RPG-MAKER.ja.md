@@ -125,7 +125,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 ## Thai Night Market
 
-[無料Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$4.80](https://dlate-1201.itch.io/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=thai-night-market-ui)
+[無料Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [完全版パック · Gumroadで$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 
