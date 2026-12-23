@@ -493,7 +493,7 @@
       "name": "Offline pixel icon picker and Agent Skill",
       "price_usd": 0,
       "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip",
-      "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/829f29a7be1add1325b6548720f8db465ae80ab0/downloads/pixel-ui-icons.zip",
+      "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/7fc5b7b6527202aa1b29a3fb4d989e08be8fc653/downloads/pixel-ui-icons.zip",
       "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/HOTBAR.md",
       "sha256": "0e94148ad74e397d962f5a3a79b384fd40ed750e8f8504a6cf54cb7e9d9c3b75",
       "bytes": 69861,
@@ -510,7 +510,7 @@
       "paid_art_included": false,
       "runtime": "Python 3.10+ standard library",
       "skill": "pixel-ui-icons",
-      "instructions": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/829f29a7be1add1325b6548720f8db465ae80ab0/skills/pixel-ui-icons/SKILL.md",
+      "instructions": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/7fc5b7b6527202aa1b29a3fb4d989e08be8fc653/skills/pixel-ui-icons/SKILL.md",
       "free_icons": 100,
       "optional_godot_slots": [
         1,
