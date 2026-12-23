@@ -4,7 +4,7 @@
 
 | [Tonton dengan suara · 12 dtk](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | Yun si naga |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="Capit menjatuhkan Yun pada percobaan pertama. Lima maskot bereaksi di chat." width="216"> | Chat menggunakan PNG statis dari lima set maskot. Coba dua reaksi gratis Yun di bawah ini.<br><br>[**Kelima maskot · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emote dan 15 lencana pelanggan<br><br>[Yun saja · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [Beli dalam yen](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="Capit menjatuhkan Yun pada percobaan pertama. Lima maskot bereaksi di chat." width="216"> | Chat menggunakan PNG statis dari lima set maskot. Coba dua reaksi gratis Yun di bawah ini.<br><br>[**Kelima maskot · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emote dan 15 lencana pelanggan<br><br>[Beli dalam yen](https://booth.pm/ja/items/9379443) |
 
 ## Emote gratis Yun
 

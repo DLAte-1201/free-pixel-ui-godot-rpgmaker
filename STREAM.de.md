@@ -4,7 +4,7 @@
 
 | [Mit Ton ansehen · 12 s](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | Yun der Drache |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="Ein Greifarm lässt Yun beim ersten Versuch fallen. Fünf Maskottchen reagieren im Chat." width="216"> | Der Chat verwendet statische PNGs aus den fünf Maskottchen-Sets. Probiere unten Yuns zwei kostenlose Reaktionen aus.<br><br>[**Alle fünf Maskottchen · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 Emotes und 15 Abonnenten-Abzeichen<br><br>[Nur Yun · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [In Yen kaufen](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="Ein Greifarm lässt Yun beim ersten Versuch fallen. Fünf Maskottchen reagieren im Chat." width="216"> | Der Chat verwendet statische PNGs aus den fünf Maskottchen-Sets. Probiere unten Yuns zwei kostenlose Reaktionen aus.<br><br>[**Alle fünf Maskottchen · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 Emotes und 15 Abonnenten-Abzeichen<br><br>[In Yen kaufen](https://booth.pm/ja/items/9379443) |
 
 ## Yuns kostenlose Emotes
 

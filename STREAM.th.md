@@ -4,7 +4,7 @@
 
 | [รับชมพร้อมเสียง · 12 วินาที](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | มังกร Yun |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="ที่คีบทำ Yun หล่นตั้งแต่ครั้งแรก มาสคอตทั้งห้าแสดงรีแอ็กชันในแชต" width="216"> | แชตใช้ไฟล์ PNG ภาพนิ่งจากชุดมาสคอตทั้งห้า ลองใช้รีแอ็กชันฟรี 2 แบบของ Yun ด้านล่างนี้<br><br>[**มาสคอตครบทั้งห้า · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>อีโมต 40 แบบ และแบดจ์ผู้ติดตาม 15 แบบ<br><br>[เฉพาะ Yun · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [ซื้อเป็นเงินเยน](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="ที่คีบทำ Yun หล่นตั้งแต่ครั้งแรก มาสคอตทั้งห้าแสดงรีแอ็กชันในแชต" width="216"> | แชตใช้ไฟล์ PNG ภาพนิ่งจากชุดมาสคอตทั้งห้า ลองใช้รีแอ็กชันฟรี 2 แบบของ Yun ด้านล่างนี้<br><br>[**มาสคอตครบทั้งห้า · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>อีโมต 40 แบบ และแบดจ์ผู้ติดตาม 15 แบบ<br><br>[ซื้อเป็นเงินเยน](https://booth.pm/ja/items/9379443) |
 
 ## อีโมตฟรีของ Yun
 

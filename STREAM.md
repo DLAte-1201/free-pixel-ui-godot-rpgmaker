@@ -6,7 +6,7 @@
 
 | [Watch with sound · 12s](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | Yun the dragon |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="A claw drops Yun on the first try. Five mascots react in chat." width="216"> | The chat uses static PNGs from the five mascot sets. Try Yun’s two free reactions below.<br><br>[**All five mascots · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emotes and 15 subscriber badges<br><br>[Yun alone · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [Buy in yen](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="A claw drops Yun on the first try. Five mascots react in chat." width="216"> | The chat uses static PNGs from the five mascot sets. Try Yun’s two free reactions below.<br><br>[**All five mascots · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emotes and 15 subscriber badges<br><br>[Buy in yen](https://booth.pm/ja/items/9379443) |
 
 ## Yun’s free emotes
 

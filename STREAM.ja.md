@@ -4,7 +4,7 @@
 
 | [音声付きで再生 · 12秒](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | ドラゴンのYun |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="クレーンが一発目でYunを落とします。5匹のマスコットがチャットで反応します。" width="216"> | チャットでは5種類のマスコットセットに含まれる静止画PNGを使用しています。下のYunの無料リアクション2種をお試しください。<br><br>[**全5種類のマスコット · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>エモート40種・サブスクバッジ15種<br><br>[Yun単品 · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [日本円で購入](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="クレーンが一発目でYunを落とします。5匹のマスコットがチャットで反応します。" width="216"> | チャットでは5種類のマスコットセットに含まれる静止画PNGを使用しています。下のYunの無料リアクション2種をお試しください。<br><br>[**全5種類のマスコット · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>エモート40種・サブスクバッジ15種<br><br>[日本円で購入](https://booth.pm/ja/items/9379443) |
 
 ## Yunの無料エモート
 

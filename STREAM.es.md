@@ -4,7 +4,7 @@
 
 | [Ver con sonido · 12 s](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | Yun el dragón |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="Una garra suelta a Yun en el primer intento. Cinco mascotas reaccionan en el chat." width="216"> | El chat usa PNG estáticos de los cinco sets de mascotas. Prueba abajo las dos reacciones gratuitas de Yun.<br><br>[**Las cinco mascotas · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emotes y 15 insignias de suscriptor<br><br>[Solo Yun · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [Comprar en yenes](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="Una garra suelta a Yun en el primer intento. Cinco mascotas reaccionan en el chat." width="216"> | El chat usa PNG estáticos de los cinco sets de mascotas. Prueba abajo las dos reacciones gratuitas de Yun.<br><br>[**Las cinco mascotas · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 emotes y 15 insignias de suscriptor<br><br>[Comprar en yenes](https://booth.pm/ja/items/9379443) |
 
 ## Emotes gratuitos de Yun
 

@@ -4,7 +4,7 @@
 
 | [带声音观看 · 12 秒](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/Yun-Claw-12s.mp4) | 小龙 Yun |
 | :--: | :-- |
-| <img src="stream/yun-claw.gif" alt="抓钩在第一次尝试时就松开了 Yun。五位吉祥物在聊天室做出反应。" width="216"> | 聊天室使用的是五款吉祥物套装中的静态 PNG。快来试试下方 Yun 的两款免费表情反应。<br><br>[**全部五款吉祥物 · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 个表情和 15 款订阅徽章<br><br>[仅限 Yun · $3](https://dlate-1201.itch.io/yun-pixel-emotes?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes) · [以日元购买](https://booth.pm/ja/items/9379443) |
+| <img src="stream/yun-claw.gif" alt="抓钩在第一次尝试时就松开了 Yun。五位吉祥物在聊天室做出反应。" width="216"> | 聊天室使用的是五款吉祥物套装中的静态 PNG。快来试试下方 Yun 的两款免费表情反应。<br><br>[**全部五款吉祥物 · $9**](https://reseorchai.gumroad.com/l/pixel-mascot-emotes-all?utm_source=github&utm_medium=guide&utm_campaign=pixel_emotes)<br>40 个表情和 15 款订阅徽章<br><br>[以日元购买](https://booth.pm/ja/items/9379443) |
 
 ## Yun 的免费表情
 
