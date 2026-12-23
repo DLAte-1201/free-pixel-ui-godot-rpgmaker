@@ -43,7 +43,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 [免费 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
-通过 [Día de Muertos · $3.00 冬季价](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui) 获取 Papel、Plata 和 Vela。
+通过 [Día de Muertos · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui) 获取 Papel、Plata 和 Vela。
 
 ### Sumi
 

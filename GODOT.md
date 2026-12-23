@@ -168,7 +168,7 @@ Install under `res://indo_ui/`.
 
 ## Día de Muertos
 
-[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · $3.00 winter on itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
+[Free PNG sample](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Full pack · $6 on Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 Install under `res://muertos_ui/`.
 

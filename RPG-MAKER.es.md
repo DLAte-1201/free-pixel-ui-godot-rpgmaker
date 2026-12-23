@@ -146,7 +146,7 @@ Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **S
 
 ## Día de Muertos
 
-[ZIP gratuito de Cempasúchil](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
+[ZIP gratuito de Cempasúchil](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paquete completo · $6 en Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **Stock MV** para ver cada borde original sin el plugin. El kit gratuito incluye una de estas cuatro skins.
 

@@ -43,7 +43,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [無料 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ライセンス](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
-[Día de Muertos · $3.00 ウィンター価格](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui) で Papel、Plata、Vela を追加できます。
+[Día de Muertos · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui) で Papel、Plata、Vela を追加できます。
 
 ### Sumi
 

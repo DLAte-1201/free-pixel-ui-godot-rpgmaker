@@ -43,7 +43,7 @@ Añade Brass, Storm y Tropic con [Age of Sail · $4.80 invierno](https://dlate-1
 
 [ZIP gratuito de Cempasúchil](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Licencia](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
-Añade Papel, Plata y Vela con [Día de Muertos · $3.00 invierno](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui).
+Añade Papel, Plata y Vela con [Día de Muertos · $6 en Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui).
 
 ### Sumi
 

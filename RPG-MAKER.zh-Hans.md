@@ -146,7 +146,7 @@ itch.io 上的 $9 冬季价将于 2027 年 1 月 5 日 15:00 UTC 结束，届时
 
 ## Día de Muertos
 
-[免费 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完整包 · itch.io 冬季价 $3.00](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
+[免费 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完整包 · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 这四张截图使用了 [MV 版 Window Fit](mv/README.zh-Hans.md)。选择 **Stock MV** 可查看未启用插件时的原始边框。免费工具包包含这四款皮肤中的一款。
 

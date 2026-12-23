@@ -166,7 +166,7 @@
 
 ## Día de Muertos
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ชุดเต็ม · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ชุดเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 ติดตั้งไว้ที่ `res://muertos_ui/`
 

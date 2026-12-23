@@ -146,7 +146,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 ## Día de Muertos
 
-[無料Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
+[無料Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完全版パック · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 

@@ -146,7 +146,7 @@ Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pil
 
 ## Día de Muertos
 
-[ZIP Cempasúchil Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=dia-de-muertos-pixel-ui)
+[ZIP Cempasúchil Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pilih **Stock MV** untuk melihat setiap bingkai asli tanpa plugin. Paket gratis menyertakan salah satu dari keempat skin ini.
 
