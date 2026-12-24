@@ -36,7 +36,7 @@
 
 ## 34 ธีม Godot
 
-[Retro Pixel UI · $4.80 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) เพิ่ม Fantasy, Green Terminal และ Ice LCD เข้าไปใน Amber [เปรียบเทียบทั้ง 4 แบบ](#retro-pixel-ui).
+[Retro Pixel UI · $3.00 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) เพิ่ม Fantasy, Green Terminal และ Ice LCD เข้าไปใน Amber [เปรียบเทียบทั้ง 4 แบบ](#retro-pixel-ui).
 
 [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) จนถึงวันที่ January 5, 2027 เวลา 15:00 UTC หลังจากนั้นราคา $24 รวมแพ็กทั้งหมด 8 แบบ พร้อมกับ Hanji และ Dancheong
 
@@ -52,7 +52,7 @@
 
 ## Retro Pixel UI
 
-[Amber demo ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · $4.80 ราคาช่วง winter บน itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
+[Amber demo ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · $3.00 ราคาช่วง winter บน itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 ติดตั้งไว้ที่ `res://retro_ui/`
 
@@ -76,7 +76,7 @@
 
 ## Age of Sail
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $4.80 ช่วง winter บน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 ติดตั้งไว้ที่ `res://sail_ui/`
 
@@ -152,7 +152,7 @@
 
 สร้างขึ้นใน Godot โดยใช้ Art และ Theme จากแพ็กแบบเสียเงิน (ผู้ใช้ต้องเขียนระบบร้านค้าเอง)
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $4.80 ช่วง Winter บน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ช่วง Winter บน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 ติดตั้งไว้ที่ `res://indo_ui/`
 

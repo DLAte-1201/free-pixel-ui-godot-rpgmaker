@@ -29,7 +29,7 @@ Cada conjunto incluye un cuadro de diálogo de **816 × 180**, una placa de nomb
 
 [ZIP gratuito de Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Licencia](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
-Añade Brass, Storm y Tropic con [Age of Sail · $4.80 invierno](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([también en Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
+Añade Brass, Storm y Tropic con [Age of Sail · $3.00 invierno](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([también en Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
 
 ### Cempasúchil
 
@@ -85,7 +85,7 @@ Añade Floating Market, Jasmine Leaf y Songkran con [Thai Night Market · $6 en 
 
 [ZIP gratuito de Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Licencia](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
-Añade Pantai, Rempah y Sawah con [Indonesia Pasar Malam · $4.80 invierno](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui).
+Añade Pantai, Rempah y Sawah con [Indonesia Pasar Malam · $3.00 invierno](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui).
 
 <a id="nine-slice-frames"></a>
 ## Marcos nine-slice
@@ -130,7 +130,7 @@ Usa el gráfico de enfoque para navegación con teclado o mando. Los botones, ca
 
 [ZIP gratuito de Amber CRT](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [Licencia](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
-Añade Fantasy, Green Terminal e Ice LCD con [Retro Pixel UI · $4.80 invierno](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui).
+Añade Fantasy, Green Terminal e Ice LCD con [Retro Pixel UI · $3.00 invierno](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui).
 
 ### Diwali
 

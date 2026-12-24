@@ -32,7 +32,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 ## Age of Sail
 
-[無料Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$4.80](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[無料Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · 紙設定 |
 |:--|:--|
@@ -102,7 +102,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 ## Indonesia Pasar Malam
 
-[無料Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$4.80](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[無料Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **文字色はパレットに合わせて変化します。** 32色のスウォッチのうち、15色が変化し17色は同じままです。無料のPasar Malamの`Window.png`は完全版パックのものと同一です。[Sawahパレットを試す](https://reseorch-ai.com/window-fit/colors/#sawah)。
 

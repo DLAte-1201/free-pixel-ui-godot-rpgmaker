@@ -13,7 +13,7 @@ itch.io 上的冬季促销价格将持续至 2027 年 1 月 5 日 15:00 UTC。�
 | 视频片段内容 | 免费试用版图标预览 | 完整资源包 |
 |:--|:--|:--|
 | 左侧 · Tiger | Bundle 专属 | [Dancheong 赠品](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) |
-| 右上 · Sea turtle | [5 个图标中的 2 个 ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) | [Indonesia · 冬季特惠 $4.80](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) |
+| 右上 · Sea turtle | [5 个图标中的 2 个 ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) | [Indonesia · 冬季特惠 $3.00](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) |
 | 右中 · Luz | [5 个图标中的 4 个 ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) | [Día de Muertos · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui) |
 | 右下 · Elephant | [5 个图标中的 4 个 ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) | [Thailand · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=thai_night_market&utm_content=thai-night-market-ui) |
 

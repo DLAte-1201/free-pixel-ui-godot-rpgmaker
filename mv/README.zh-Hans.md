@@ -26,7 +26,7 @@ Stock MV 在上方。Window Fit 在下方。两行均使用相同的 PNG、窗�
 
 | 免费版 Window.png | itch.io 上的可选扩展包 |
 |---|---|
-| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · 冬季特惠 $4.80](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
+| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · 冬季特惠 $3.00](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
 | [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=dia_de_muertos&utm_content=widths) |
 | [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=mv&utm_campaign=thai_night_market&utm_content=widths) |
 
@@ -84,9 +84,9 @@ Version 1.1 支持这新增的九种 MV 边框。美术资源已包含在资源�
 
 ## 为同一库存界面提供更多配色方案
 
-Pasar Malam 是免费的。[查看 [Indonesia pack ($4.80 winter)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) 中的 Pantai、Rempah 和 Sawah 窗口](../RPG-MAKER.md#indonesia-pasar-malam)。World Pixel UI 也包含了此资源包。Window Fit 1.1 同样适配这三种配色方案的所有边框。
+Pasar Malam 是免费的。[查看 [Indonesia pack ($3.00 winter)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) 中的 Pantai、Rempah 和 Sawah 窗口](../RPG-MAKER.md#indonesia-pasar-malam)。World Pixel UI 也包含了此资源包。Window Fit 1.1 同样适配这三种配色方案的所有边框。
 
-Chart 是免费的。Brass、Storm 和 Tropic 使用标准的 MV 渲染器。[在同一个背包界面中对比 Brass、Storm 和 Tropic](../RPG-MAKER.md#age-of-sail)。[itch.io 上的 Age of Sail 资源包](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)在冬季促销期间包含全部四款配色，价格为 $4.80（原价 $6）。如果您拥有 World Pixel UI，请在 Part 2 中查找文件 07。您已经拥有该资源。
+Chart 是免费的。Brass、Storm 和 Tropic 使用标准的 MV 渲染器。[在同一个背包界面中对比 Brass、Storm 和 Tropic](../RPG-MAKER.md#age-of-sail)。[itch.io 上的 Age of Sail 资源包](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)在冬季促销期间包含全部四款配色，价格为 $3.00（原价 $6）。如果您拥有 World Pixel UI，请在 Part 2 中查找文件 07。您已经拥有该资源。
 
 您可以编辑包含的素材并在商业游戏中使用，无需署名。请仅将其用于您的游戏内部。每个文件夹中都包含其授权许可。有关代码条款，请参阅 [plugin header](HardcoalWindowFit.js)。
 

@@ -36,7 +36,7 @@ Capturamos os cliques programados no Godot 4.7.2. O download não requer scripts
 
 ## 34 temas para Godot
 
-[Retro Pixel UI · $4.80 na promoção de inverno](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) adiciona Fantasy, Green Terminal e Ice LCD ao Amber. [Compare os quatro](#retro-pixel-ui).
+[Retro Pixel UI · $3.00 na promoção de inverno](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) adiciona Fantasy, Green Terminal e Ice LCD ao Amber. [Compare os quatro](#retro-pixel-ui).
 
 [World Pixel UI Bundle · USD 9 na promoção de inverno](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) até 5 de janeiro de 2027 às 15:00 UTC, depois $24. Inclui todos os oito pacotes mais Hanji e Dancheong.
 
@@ -52,7 +52,7 @@ Para um tema pago, copie a pasta inteira de `godot/` para a raiz do seu projeto.
 
 ## Retro Pixel UI
 
-[Demo gratuita do Amber](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Pacote completo · $4.80 na promoção de inverno no itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
+[Demo gratuita do Amber](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Pacote completo · $3.00 na promoção de inverno no itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 Instale em `res://retro_ui/`.
 
@@ -76,7 +76,7 @@ Instale em `res://korea_bonus/`.
 
 ## Era da Navegação
 
-[Amostra gratuita em PNG](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Pacote completo · $4.80 na promoção de inverno no itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[Amostra gratuita em PNG](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Pacote completo · $3.00 na promoção de inverno no itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 Instale em res://sail_ui/.
 
@@ -152,7 +152,7 @@ Instale em `res://thai_ui/`.
 
 Montado no Godot com a arte e os temas do pack pago. Implemente sua própria lógica de loja.
 
-[Amostra gratuita em PNG](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Pack completo · $4.80 na promoção de inverno no itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[Amostra gratuita em PNG](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Pack completo · $3.00 na promoção de inverno no itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 Instale em `res://indo_ui/`.
 

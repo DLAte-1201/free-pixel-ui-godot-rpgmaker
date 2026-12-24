@@ -29,7 +29,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [無料 Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [ライセンス](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
-[Age of Sail · $4.80 ウィンター価格](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) で Brass、Storm、Tropic を追加できます（[Gumroad でも購入可能](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)）。
+[Age of Sail · $3.00 ウィンター価格](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) で Brass、Storm、Tropic を追加できます（[Gumroad でも購入可能](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)）。
 
 ### Cempasúchil
 
@@ -85,7 +85,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [無料 Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [ライセンス](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
-[Indonesia Pasar Malam · $4.80 ウィンター価格](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) で Pantai、Rempah、Sawah を追加できます。
+[Indonesia Pasar Malam · $3.00 ウィンター価格](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) で Pantai、Rempah、Sawah を追加できます。
 
 <a id="nine-slice-frames"></a>
 ## ナインスライスフレーム
@@ -130,7 +130,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [無料 Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [ライセンス](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
-[Retro Pixel UI · $4.80 ウィンター価格](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) で Fantasy、Green Terminal、Ice LCD を追加できます。
+[Retro Pixel UI · $3.00 ウィンター価格](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) で Fantasy、Green Terminal、Ice LCD を追加できます。
 
 ### Diwali
 

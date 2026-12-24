@@ -32,7 +32,7 @@ Seis paletas claras usam **configurações de papel** personalizadas. [Compare c
 
 ## Age of Sail
 
-[ZIP grátis Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Pacote completo · $4.80 inverno no itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP grátis Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Pacote completo · $3.00 inverno no itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · configurações de papel |
 |:--|:--|
@@ -102,7 +102,7 @@ Exclusivo do bundle · [World Pixel UI Bundle · USD 9 inverno](https://dlate-12
 
 ## Indonesia Pasar Malam
 
-[ZIP grátis Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Pacote completo · $4.80 inverno no itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP grátis Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Pacote completo · $3.00 inverno no itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **As cores do texto mudam com a paleta.** Das 32 amostras, 15 variam e 17 permanecem iguais. O `Window.png` gratuito de Pasar Malam é idêntico ao do pacote completo. [Experimente a paleta Sawah](https://reseorch-ai.com/window-fit/colors/#sawah).
 

@@ -13,7 +13,7 @@ itch.ioのウィンターセール価格は2027年1月5日 15:00 UTCに終了し
 | 動画内の表示 | 無料サンプル版のアイコン | フルパック |
 |:--|:--|:--|
 | 左 · Tiger | Bundle限定 | [Dancheong bonus](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=showcase&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) |
-| 右上 · Sea turtle | [5個中2個のアイコンをダウンロード ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) | [Indonesia · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) |
+| 右上 · Sea turtle | [5個中2個のアイコンをダウンロード ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) | [Indonesia · $3.00 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=showcase&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) |
 | 右中段 · Luz | [5個中4個のアイコンをダウンロード ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) | [Día de Muertos · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=showcase&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui) |
 | 右下段 · Elephant | [5個中4個のアイコンをダウンロード ↓](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) | [Thailand · Gumroadで$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=showcase&utm_campaign=thai_night_market&utm_content=thai-night-market-ui) |
 

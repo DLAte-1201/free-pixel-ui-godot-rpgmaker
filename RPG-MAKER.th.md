@@ -32,7 +32,7 @@
 
 ## Age of Sail
 
-[ZIP Chart ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $4.80 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP Chart ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · การตั้งค่ากระดาษ |
 |---|---|
@@ -102,7 +102,7 @@
 
 ## Indonesia Pasar Malam
 
-[ZIP Pasar Malam ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $4.80 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP Pasar Malam ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **สีข้อความเปลี่ยนตามพาเลต** จากตัวอย่างสี 32 ช่อง มี 15 สีที่เปลี่ยนไปและ 17 สีที่คงเดิม `Window.png` ฟรีของ Pasar Malam เหมือนกับไฟล์ในแพ็กเต็มทุกประการ [ลองใช้พาเลต Sawah](https://reseorch-ai.com/window-fit/colors/#sawah)
 

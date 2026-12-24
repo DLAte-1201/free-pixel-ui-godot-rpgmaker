@@ -32,7 +32,7 @@ Enam palet terang menggunakan **pengaturan kertas** khusus. [Bandingkan dengan o
 
 ## Age of Sail
 
-[ZIP Chart Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $4.80 musim dingin di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP Chart Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · pengaturan kertas |
 |:--|:--|
@@ -102,7 +102,7 @@ Eksklusif bundel · [World Pixel UI Bundle · USD 9 musim dingin](https://dlate-
 
 ## Indonesia Pasar Malam
 
-[ZIP Pasar Malam Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $4.80 musim dingin di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP Pasar Malam Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **Warna teks berubah mengikuti palet.** Dari 32 contoh warna, 15 bervariasi dan 17 tetap sama. `Window.png` Pasar Malam gratis identik dengan yang ada di paket lengkap. [Coba palet Sawah](https://reseorch-ai.com/window-fit/colors/#sawah).
 

@@ -29,7 +29,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 [免费 Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
-通过 [Age of Sail · $4.80 冬季价](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) 获取 Brass、Storm 和 Tropic（[也可在 Gumroad 购买](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)）。
+通过 [Age of Sail · $3.00 冬季价](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) 获取 Brass、Storm 和 Tropic（[也可在 Gumroad 购买](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)）。
 
 ### Cempasúchil
 
@@ -85,7 +85,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 [免费 Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
-通过 [Indonesia Pasar Malam · $4.80 冬季价](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) 获取 Pantai、Rempah 和 Sawah。
+通过 [Indonesia Pasar Malam · $3.00 冬季价](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) 获取 Pantai、Rempah 和 Sawah。
 
 <a id="nine-slice-frames"></a>
 ## 九宫格边框
@@ -130,7 +130,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 [免费 Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
-通过 [Retro Pixel UI · $4.80 冬季价](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) 获取 Fantasy、Green Terminal 和 Ice LCD。
+通过 [Retro Pixel UI · $3.00 冬季价](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) 获取 Fantasy、Green Terminal 和 Ice LCD。
 
 ### Diwali
 

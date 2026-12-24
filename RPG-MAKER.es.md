@@ -32,7 +32,7 @@ Seis paletas claras usan **ajustes de papel** personalizados. [Compara con la op
 
 ## Age of Sail
 
-[ZIP gratuito de Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paquete completo · $4.80 invierno en itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP gratuito de Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · ajustes de papel |
 |:--|:--|
@@ -102,7 +102,7 @@ Exclusivo del lote · [World Pixel UI Bundle · USD 9 invierno](https://dlate-12
 
 ## Indonesia Pasar Malam
 
-[ZIP gratuito de Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paquete completo · $4.80 invierno en itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP gratuito de Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **Los colores del texto cambian con la paleta.** De las 32 muestras, 15 varían y 17 se mantienen iguales. El `Window.png` gratuito de Pasar Malam es idéntico al del paquete completo. [Prueba la paleta Sawah](https://reseorch-ai.com/window-fit/colors/#sawah).
 

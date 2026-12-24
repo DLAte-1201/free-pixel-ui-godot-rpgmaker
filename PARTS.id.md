@@ -29,7 +29,7 @@ Setiap set berisi kotak dialog **816 × 180**, papan nama **216 × 56**, dan emp
 
 [ZIP Chart Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Lisensi](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
-Tambahkan Brass, Storm, dan Tropic dengan [Age of Sail · $4.80 musim dingin](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([juga di Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
+Tambahkan Brass, Storm, dan Tropic dengan [Age of Sail · $3.00 musim dingin](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([juga di Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
 
 ### Cempasúchil
 
@@ -85,7 +85,7 @@ Tambahkan Floating Market, Jasmine Leaf, dan Songkran dengan [Thai Night Market 
 
 [ZIP Pasar Malam Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Lisensi](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
-Tambahkan Pantai, Rempah, dan Sawah dengan [Indonesia Pasar Malam · $4.80 musim dingin](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui).
+Tambahkan Pantai, Rempah, dan Sawah dengan [Indonesia Pasar Malam · $3.00 musim dingin](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui).
 
 <a id="nine-slice-frames"></a>
 ## Bingkai nine-slice
@@ -130,7 +130,7 @@ Gunakan grafik fokus untuk navigasi keyboard atau kontroler. Tombol, kotak centa
 
 [ZIP Amber CRT Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [Lisensi](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
-Tambahkan Fantasy, Green Terminal, dan Ice LCD dengan [Retro Pixel UI · $4.80 musim dingin](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui).
+Tambahkan Fantasy, Green Terminal, dan Ice LCD dengan [Retro Pixel UI · $3.00 musim dingin](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui).
 
 ### Diwali
 

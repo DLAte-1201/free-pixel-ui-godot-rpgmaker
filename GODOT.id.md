@@ -36,7 +36,7 @@ Kami merekam klik berbasis skrip di Godot 4.7.2. Unduhan ini tidak memerlukan sk
 
 ## 34 tema Godot
 
-[Retro Pixel UI · $4.80 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) menambahkan Fantasy, Green Terminal, dan Ice LCD ke Amber. [Bandingkan keempatnya](#retro-pixel-ui).
+[Retro Pixel UI · $3.00 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) menambahkan Fantasy, Green Terminal, dan Ice LCD ke Amber. [Bandingkan keempatnya](#retro-pixel-ui).
 
 [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) hingga 5 Januari 2027 pukul 15:00 UTC, kemudian $24. Termasuk seluruh delapan paket plus Hanji dan Dancheong.
 
@@ -52,7 +52,7 @@ Untuk tema berbayar, salin seluruh foldernya dari `godot/` ke root proyek Anda. 
 
 ## Retro Pixel UI
 
-[Demo Amber gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Paket lengkap · $4.80 promo winter di itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
+[Demo Amber gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 Instal di `res://retro_ui/`.
 
@@ -76,7 +76,7 @@ Instal di `res://korea_bonus/`.
 
 ## Era Layar
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $4.80 promo winter di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 Instal di `res://sail_ui/`.
 
@@ -152,7 +152,7 @@ Instal di `res://thai_ui/`.
 
 Disusun di Godot menggunakan aset dan tema dari paket berbayar. Implementasikan logika toko Anda sendiri.
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $4.80 promo winter di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 Instal di `res://indo_ui/`.
 

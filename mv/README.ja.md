@@ -26,7 +26,7 @@ MV 1.6.1 community runtimeにおいて、各行を個別にキャプチャしま
 
 | 無料版 Window.png | itch.io のオプションパック |
 |---|---|
-| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · $4.80 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
+| [Pasar Malam](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) | [Indonesia Pasar Malam · $3.00 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=widths) |
 | [Cempasúchil](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png) | [Día de Muertos · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=dia_de_muertos&utm_content=widths) |
 | [Night Market](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png) | [Thai Night Market · Gumroadで$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=mv&utm_campaign=thai_night_market&utm_content=widths) |
 
@@ -84,9 +84,9 @@ Version 1.1 では、新たに9種類の MV用ボーダーに対応しました�
 
 ## 同じインベントリ用の追加パレット
 
-Pasar Malamは無料です。[Indonesia pack ($4.80 winter)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) に含まれる [Pantai、Rempah、Sawah のウィンドウデザイン](../RPG-MAKER.md#indonesia-pasar-malam) をご確認ください。World Pixel UI にもこのパックが含まれています。また、Window Fit 1.1 を使用すれば、これら3つのパレットすべての枠線にフィットします。
+Pasar Malamは無料です。[Indonesia pack ($3.00 winter)](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) に含まれる [Pantai、Rempah、Sawah のウィンドウデザイン](../RPG-MAKER.md#indonesia-pasar-malam) をご確認ください。World Pixel UI にもこのパックが含まれています。また、Window Fit 1.1 を使用すれば、これら3つのパレットすべての枠線にフィットします。
 
-Chartは無料です。Brass、Storm、Tropicは標準のMVレンダラーを使用しています。[同じインベントリ上でBrass、Storm、Tropicを比較する](../RPG-MAKER.md#age-of-sail)。[itch.ioのAge of Sailパック](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)には、ウィンターセール期間中に4種類すべてが$4.80で含まれています（通常は$6）。World Pixel UIをお持ちの場合は、Part 2のfile 07を探してください。すでに含まれています。
+Chartは無料です。Brass、Storm、Tropicは標準のMVレンダラーを使用しています。[同じインベントリ上でBrass、Storm、Tropicを比較する](../RPG-MAKER.md#age-of-sail)。[itch.ioのAge of Sailパック](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)には、ウィンターセール期間中に4種類すべてが$3.00で含まれています（通常は$6）。World Pixel UIをお持ちの場合は、Part 2のfile 07を探してください。すでに含まれています。
 
 同梱のアセットは、クレジット表記なしで商用ゲームに使用・改変することが可能です。ただし、アセット単体での配布は禁止しており、必ずゲームの一部として組み込んでください。各フォルダにライセンスが含まれています。コードに関する利用規約については、[plugin header](HardcoalWindowFit.js)をご確認ください。
 

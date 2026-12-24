@@ -16,19 +16,18 @@
 
 [**8 个资源包 + 韩式丹青赠品 · itch.io 售价 $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [带声音预览](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**itch.io 售价 $9，有效期至 2027 年 1 月 5 日 15:00 UTC，之后恢复 $24。** 冬季促销在 $18 的首发价基础上提供了 50% 的折扣。八个资源包在冬季促销期间总价为 $35.40，原价为 $48。该捆绑包还额外附赠两套韩式配色方案。
+**itch.io 售价 $9，有效期至 2027 年 1 月 5 日 15:00 UTC，之后恢复 $24。** 冬季促销在 $18 的首发价基础上提供了 50% 的折扣。八个资源包在冬季促销期间总价为 $30，原价为 $48。该捆绑包还额外附赠两套韩式配色方案。
 
 | 场景演示 | 免费试用 | 完整资源包 |
 |:--|:--|:--|
 | [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | 仅限捆绑包 | [捆绑包 · 冬季价 $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
-| [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [四款 Godot 配色方案](GODOT.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 预览图标 | [印尼风 · 冬季价 $4.80](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
+| [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [四款 Godot 配色方案](GODOT.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 预览图标 | [印尼风 · 冬季价 $3.00](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
 | [Luz](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · 4/5 预览图标 | [亡灵节 · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=dia_de_muertos&utm_content=luz) |
 | [Elephant](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · 4/5 预览图标 | [泰国风 · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=thai_night_market&utm_content=elephant) |
 
-**itch.io 冬季促销，时间为 2026-12-17 18:00 UTC 至 2027-01-05 15:00 UTC。** 以下六款资源包在促销开始前和结束后的单价均为 $6。Thai Night Market 和 Día de Muertos 在 Gumroad 售价均为 $6。表情包（emotes）不参与本次促销。
+**[itch.io 冬季促销](https://itch.io/s/247624/winter-sale-2026-world-pixel-ui)，时间为 2026-12-17 18:00 UTC 至 2027-01-05 18:00 UTC。** 以下六款资源包在促销开始前和结束后的单价均为 $6。Thai Night Market 和 Día de Muertos 在 Gumroad 售价均为 $6。表情包（emotes）不参与本次促销。
 
-- **20% off, $4.80**  [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) · [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) · [Indonesia Pasar Malam](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
-- **50% off, $3.00**  [India Festival](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui) · [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [China Festival](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+- **50% off, $3.00**  [Retro Pixel UI](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) · [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) · [Indonesia Pasar Malam](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) · [India Festival](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui) · [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [China Festival](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 表格中的每个免费试用包均包含一个窗口皮肤、四个吉祥物边框和 12 个图标。每个完整包均包含其场景中的全部 5 个图标。场景、音乐和选择序列仅用于本次预览。
 
@@ -67,7 +66,7 @@
 | **Indonesia · Pasar Malam** | **Age of Sail · Chart** |
 |:--|:--|
 | [![Pasar Malam window skin running in RPG Maker MV](previews/runtime/pasar-malam.png)](previews/runtime/pasar-malam.png) | [![Chart window skin running in RPG Maker MV](previews/compare/light/sail-chart.png)](previews/compare/light/sail-chart.png) |
-| [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) · [Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [完整包 · $4.80 冬季优惠](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) | [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · [Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [完整包 · $4.80 冬季优惠](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) |
+| [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png) · [Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [完整包 · $3.00 冬季优惠](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) | [Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · [Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [完整包 · $3.00 冬季优惠](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) |
 | [与 3 款付费配色进行对比](https://reseorch-ai.com/window-fit/colors/#pasar-malam) | [与 3 款付费配色进行对比](https://reseorch-ai.com/window-fit/colors/#chart) |
 
 [对比我的 Window.png](https://reseorch-ai.com/window-fit/colors/#fit) 可将所有 32 种 MV/MZ 文本颜色与您选择的免费皮肤进行对比。您的文件将保留在浏览器中。
@@ -95,7 +94,7 @@
 
 ## Godot 4.3+ · Amber CRT
 
-[**下载可运行的项目**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [仅插件版](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip) · [源文件](samples/retro-pixel-ui-godot) · [完整包 · $4.80 冬季特惠](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
+[**下载可运行的项目**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [仅插件版](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip) · [源文件](samples/retro-pixel-ui-godot) · [完整包 · $3.00 冬季特惠](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 [<img src="previews/runtime/amber.png" alt="由 Godot 渲染的 Amber CRT 控制界面，包含英文、韩文和日文文本" width="480">](previews/runtime/amber.png)
 
@@ -107,7 +106,7 @@
 
 | 示例 | 免费文件 | 下载 | 更多配色方案 |
 |:--|:--|:--|:--|
-| [Retro Pixel UI](samples/retro-pixel-ui) | 16 个图标, 11 个控件, 两个光标以及 Galmuri11 | [Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) | [完整包 · $4.80 冬季优惠](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) · [对比捆绑包](#whats-in-the-bundle) |
+| [Retro Pixel UI](samples/retro-pixel-ui) | 16 个图标, 11 个控件, 两个光标以及 Galmuri11 | [Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) | [完整包 · $3.00 冬季优惠](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) · [对比捆绑包](#whats-in-the-bundle) |
 | [India Festival](samples/india-festival-pixel-ui) | 12 个图标, 11 个控件, 两个光标以及 Gaju 的四个待机帧 | [Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) | [完整包 · $3.00 冬季优惠](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui) · [对比捆绑包](#whats-in-the-bundle) |
 
 ## 捆绑包包含内容
@@ -124,14 +123,14 @@ Sumi 和 Chart 均提供免费的 RPG Maker 窗口皮肤版本。它们的完整
 
 **也需要对话艺术资源吗？** 单独的 [Sumi](PARTS.zh-Hans.md#sumi) 和 [Chart](PARTS.zh-Hans.md#chart) 示例包均包含一个窗口皮肤、六张对话与按钮 PNG 以及 12 个图标。所有 19 个文件都与完整资源包完全一致。您可以免费将它们用于[商业游戏](LICENSE.md#free-samples)。
 
-在 [Sumi](previews/compare/godot/wafu-sumi.png) 和 [Chart](previews/compare/godot/sail-chart.png) 的 Godot 预览图中所示的菜单中，每个完整资源包都额外增加了四个现成的皮肤主题、三个窗口皮肤以及存档槽插画。在冬季促销期间，购买 [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) 仅比单独购买这两个包多花费 $1.20，即可额外获得另外六个资源包以及韩语奖励内容。
+在 [Sumi](previews/compare/godot/wafu-sumi.png) 和 [Chart](previews/compare/godot/sail-chart.png) 的 Godot 预览图中所示的菜单中，每个完整资源包都额外增加了四个现成的皮肤主题、三个窗口皮肤以及存档槽插画。在冬季促销期间，购买 [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) 仅比单独购买这两个包多花费 $3，即可额外获得另外六个资源包以及韩语奖励内容。
 
 这些示例采用的是 itch.io 冬季促销价格，有效期至 2027 年 1 月 5 日 15:00 UTC。请查看相关商店链接以获取当前价格。
 
 | 引擎 | 配色方案 | 所需文件或资源包 | 冬季促销价 (税前 USD) | 预览 |
 |:--|:--|:--|--:|:--|
 | RPG Maker | Sumi + Chart | [免费皮肤 ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) | $0 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Sumi,Chart) |
-| Godot | Sumi + Chart | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) + [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) | $7.80 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=godot&palettes=Sumi,Chart) |
+| Godot | Sumi + Chart | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) + [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) | $6 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=godot&palettes=Sumi,Chart) |
 | RPG Maker | Shu + Sakura | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) (包含两者) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Shu,Sakura) |
 | RPG Maker | Ice | [复古皮肤](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Ice) |
 | RPG Maker | Hanji + Ice | [世界合集包](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [复古皮肤](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | itch.io $9 + Gumroad $3 · [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |

@@ -32,7 +32,7 @@ Sechs helle Paletten verwenden benutzerdefinierte **Papiereinstellungen**. [Mit 
 
 ## Age of Sail
 
-[Kostenloses Chart-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Komplettpaket · $4.80 Winter auf itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[Kostenloses Chart-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Komplettpaket · $3.00 Winter auf itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · Papiereinstellungen |
 |:--|:--|
@@ -102,7 +102,7 @@ Bundle-exklusiv · [World Pixel UI Bundle · USD 9 Winter](https://dlate-1201.it
 
 ## Indonesia Pasar Malam
 
-[Kostenloses Pasar Malam-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Komplettpaket · $4.80 Winter auf itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[Kostenloses Pasar Malam-ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Komplettpaket · $3.00 Winter auf itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **Textfarben ändern sich mit der Palette.** Von den 32 Farbfeldern variieren 15 und 17 bleiben gleich. Die kostenlose Pasar Malam `Window.png` ist identisch mit der im Komplettpaket. [Probiere die Sawah-Palette](https://reseorch-ai.com/window-fit/colors/#sawah).
 
