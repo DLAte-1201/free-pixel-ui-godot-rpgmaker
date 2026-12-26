@@ -431,7 +431,7 @@
       "paid_art_included": false,
       "tested": "Godot 4.7.2",
       "scripts_in_project": false,
-      "install": "Import project.godot and press F5. Select with a click or the arrow keys and Enter. Connect each button to your own item actions.",
+      "install": "Import project.godot. After F5, press Tab to focus Slot1, then Right and Enter to select Slot2. In a host game, call `hotbar.get_node(\"Tray/Slots/Slot1\").grab_focus.call_deferred()` when opening the bar.",
       "bars": [
         {
           "sample_id": "age-of-sail-pixel-ui",
@@ -516,8 +516,8 @@
         1,
         8
       ],
-      "install": "Unzip and open the pixel-ui-icons folder. Run python scripts/pick.py --list to browse names and sheet IDs. Add --godot and --out with a new folder for a selectable bar.",
-      "owned_files": "Optional. Only original matching pack ZIPs supplied locally can unlock additional art. No network needed."
+      "install": "Unzip and open the pixel-ui-icons folder. Run python scripts/pick.py --list to browse names and sheet IDs. Add --godot and --out with a new folder for a selectable bar. Before buying, run python scripts/check.py --theme sail compass whale parrot from the picker folder. Read each slot, release and export command. Use theme/name for ambiguous choices. The command assumes the named ZIPs are in this folder and wharf is new. assets/bar-releases.json contains the same lookup data.",
+      "owned_files": "Original hashes remain valid. For a rebuilt ZIP the picker checks the licence, sheet and every catalogued icon against its sheet pixels. This verifies compatibility, not ownership. Use only studio downloads."
     }
   ]
 }
