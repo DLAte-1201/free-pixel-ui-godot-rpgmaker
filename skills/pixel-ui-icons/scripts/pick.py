@@ -18,28 +18,8 @@ def digest(data):
 
 
 def owned_archives(paths):
-    """Identify original editions by bytes, never by the names of user files."""
-    singles = {pack["archive_sha256"]: key for key, pack in THEMES.items()}
-    bundles = {row["sha256"]: row for row in CATALOG["bundle_files"]}
-    allowed = {row["archive_bytes"] for row in THEMES.values()} | {v["bytes"] for v in bundles.values()}
-    sources = {}
-    for path in paths:
-        if not path.is_file() or path.stat().st_size not in allowed:
-            raise ValueError("Unrecognized archive. Use an original pack, bundle or bundle part.")
-        data = path.read_bytes()
-        sha = digest(data)
-        if sha in singles:
-            sources[singles[sha]] = data
-        elif sha in bundles:
-            with zipfile.ZipFile(io.BytesIO(data)) as archive:
-                for theme, member in bundles[sha]["nested"].items():
-                    part = archive.read(member)
-                    if digest(part) != THEMES[theme]["archive_sha256"]:
-                        raise ValueError("Unexpected nested pack.")
-                    sources[theme] = part
-        else:
-            raise ValueError("Archive mismatch. Check the original download and edition.")
-    return sources
+    from packs import read_packs
+    return read_packs(paths, CATALOG)
 
 
 def normalize(label):
@@ -167,7 +147,7 @@ def main():
         for key, pack in THEMES.items():
             if args.theme and args.theme != key:
                 continue
-            entry = {"free": sorted(pack["free"])}
+            entry = {"free": sorted(pack["free"]), "sheet_ids": {s:v["sheet_id"] for s,v in pack["free"].items()}}
             if key in owned or args.show_packs:
                 entry["owned" if key in owned else "separate"] = sorted(pack["pack"].keys()-pack["free"].keys())
             groups[key] = entry

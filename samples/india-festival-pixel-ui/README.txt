@@ -9,7 +9,7 @@ Inside:
 - One Diwali scene preview (640x360)
 - Galmuri11 Latin pixel font (OFL)
 
-The full pack ($6) adds:
+The full pack adds:
 - 4 festival palettes: Diwali, Holi, Temple, Ganesh Chaturthi
 - 536 sprites and 48 icons per palette set
 - 5 deity portraits (Ganesha, Lakshmi, Saraswati, Krishna, Hanuman) in arch frames

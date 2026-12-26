@@ -8,7 +8,7 @@ Inside:
 - One mock menu screen preview
 - Galmuri11 pixel font with Korean and Japanese glyphs (OFL)
 
-The full pack ($6) adds:
+The full pack adds:
 - 4 palettes: Amber CRT, Green Terminal, Fantasy 16, Ice LCD
 - About 500 sprites
 - Godot 4.3+ themes and a demo project, ready to drop in

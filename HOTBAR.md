@@ -6,7 +6,7 @@
 
 **[Download the four Godot scenes](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edit a bar online](https://agents.reseorch-ai.com/pixel-hotbar) · [Offline picker](#make-your-own-bar) · [Browse all 100](ICONS.md)
 
-Unzip the project, import `project.godot` and press **F5**. Click a slot, move with the arrow keys, then press Space or Enter. The gold border marks your selection. Your game decides what a selected item does.
+Unzip the project, import `project.godot` and press **F5**. After F5, press Tab to focus Slot1, then Right and Enter to select Slot2. In a host game, call `hotbar.get_node("Tray/Slots/Slot1").grab_focus.call_deferred()` when opening the bar. The gold border marks your selection. Your game decides what a selected item does.
 
 ## Use one in your game
 
@@ -38,6 +38,8 @@ For **RPG Maker MV and MZ**, read `sheet_id` in `selection.json`. The harbor bar
 
 ## Does the pack have a whale?
 
+Before buying, run `python scripts/check.py --theme sail compass whale parrot` from the picker folder. It names the source of each slot, the pack you would need and the export command. Use `theme/name` when a name exists in more than one pack. The export command assumes that the named ZIPs are in this folder and that the folder `wharf` does not exist yet. `assets/bar-releases.json` holds the same data.
+
 ```sh
 python scripts/pick.py --theme sail --show-packs whale
 ```
@@ -50,7 +52,7 @@ Already own the pack? Supply your original ZIP locally. Substitute its path in t
 python scripts/pick.py --theme sail compass whale parrot --owned "age-of-sail-pixel-ui-4-palettes.zip" --godot --out wharf
 ```
 
-The picker recognizes the original individual packs, the full bundle and its two ZIP parts by checksum. Repeat `--owned` for multiple files. Newer or repacked archives may be unrecognized. Free files take priority. For the extra choices, the picker uses one palette per pack. The public download contains no paid icons.
+Original hashes remain valid. For a rebuilt ZIP the picker checks the licence, sheet and every catalogued icon against its sheet pixels. This verifies compatibility, not ownership. Use only studio downloads. Repeat --owned for multiple files. Free files take priority. For the extra choices, the picker uses one palette per pack. The public download contains no paid icons.
 
 ## Use with an assistant
 

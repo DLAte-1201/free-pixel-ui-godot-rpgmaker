@@ -7,7 +7,7 @@ projects. No credit is required.
 You may not sell, give away or re-upload these files as assets, templates or
 asset packs, changed or unchanged, and you may not claim you made the originals.
 
-The preview uses Galmuri11 (SIL Open Font License 1.1, see OFL.txt).
+The preview uses Galmuri11 (SIL Open Font License 1.1).
 No font file is included.
 
 The files are provided "as is", without warranty of any kind.

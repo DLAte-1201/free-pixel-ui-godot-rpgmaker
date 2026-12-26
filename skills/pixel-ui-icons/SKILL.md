@@ -33,8 +33,12 @@ python scripts/pick.py --theme sail compass "tall ship" parrot --godot --out my-
 
 ## Editions
 
-Prefer the free edition. Use `--owned path/to/pack.zip` only for a local archive the user has supplied for this purpose. Repeat for both parts of a split bundle. The picker recognizes the original studio ZIPs by digest. Edited archives and other versions can fail identification. The free sample remains the default for shared names.
+Prefer the free edition. Use `--owned path/to/pack.zip` only for a local archive the user has supplied for this purpose. Repeat for both parts of a split bundle. Original hashes remain valid. For a rebuilt ZIP the picker checks the licence, sheet and every catalogued icon against its sheet pixels. This verifies compatibility, not ownership. Use only studio downloads. The free sample remains the default for shared names.
 
 If the user wants to check additional packs, `--show-packs` includes matching paid filenames and store links with campaign tags. A `separate` result has no exportable file in the current selection. Report only relevant options and check current prices before quoting them. The tool never opens a store, transmits a query or buys anything.
 
 The free icons allow commercial use inside finished games, apps and videos without credit. Reselling or redistributing the assets as asset packs or templates is excluded. Keep the original notices. Use the included pack license for files from owned editions.
+
+Before buying, run python scripts/check.py --theme sail compass whale parrot from the picker folder. Read each slot, release and export command. Use theme/name for ambiguous choices. The command assumes the named ZIPs are in this folder and wharf is new. assets/bar-releases.json contains the same lookup data.
+
+After F5, press Tab to focus Slot1, then Right and Enter to select Slot2. In a host game, call `hotbar.get_node("Tray/Slots/Slot1").grab_focus.call_deferred()` when opening the bar.

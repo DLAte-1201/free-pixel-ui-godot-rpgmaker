@@ -17,8 +17,8 @@ Nine-slice margins (left, top, right, bottom) in pixels:
 - button: 4, 4, 4, 5
 Previews show full-pack layouts. The Godot theme needs textures outside this sample, so the .tres file is omitted.
 
-The full pack ($6) adds Vermilion Lacquer, Ink Wash and Blue-and-White Porcelain, 544 sprites across four palettes, 48 icons per palette, Guan Yu, a Jade Dragon banner, all 26 Yun frames and a Godot demo, plus four Godot 4.3+ themes.
+The full pack adds Vermilion Lacquer, Ink Wash and Blue-and-White Porcelain, 544 sprites across four palettes, 48 icons per palette, Guan Yu, a Jade Dragon banner, all 26 Yun frames and a Godot demo, plus four Godot 4.3+ themes.
 Full pack: https://dlate-1201.itch.io/china-festival-pixel-ui
-All eight packs are in the World Pixel UI Bundle: launch price $18 until January 5, 2027, 23:59 KST (UTC+9), then $24; $48 bought separately. https://dlate-1201.itch.io/world-pixel-ui-bundle
+All eight packs are in the World Pixel UI Bundle. Today's price is on its page: https://dlate-1201.itch.io/world-pixel-ui-bundle
 
 How it was made: Python (Pillow) scripts drew every pixel. The scripts and the documentation were written by AI (Claude); OpenAI Codex prepared this sample. No image generation model was used.
