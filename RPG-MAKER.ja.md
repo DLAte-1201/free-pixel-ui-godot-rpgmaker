@@ -14,9 +14,9 @@ itch.ioのウィンターセール価格は2027年1月5日 15:00 UTCまでです
 
 **バンドルには26種のスキンが含まれます。** そのうち6種は無料シートとピクセル単位で同一です。さらにDancheongやHanjiなど20種を追加収録しています。Retroスキン4種は別セットです。Green Terminalは無料です。
 
-[World Pixel UI Bundle · USD 9 ウィンター価格](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [マスコットとインベントリの動作を見る](README.ja.md#world-pixel-ui-bundle)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [マスコットとインベントリの動作を見る](README.ja.md#world-pixel-ui-bundle)
 
-itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了します。その後バンドルは$24になります。
+itch.ioにて$9。
 
 任意の画像をクリックすると816 × 624のキャプチャが開きます。シートはMZとMVに対応しています。RPG Maker MV 1.6.1で動作確認済みです。[インベントリアイコン](https://booth.pm/ja/items/9376250)、Galmuri11フォント、テストシーンはウィンドウスキンとは別売・別同梱です。
 
@@ -51,7 +51,7 @@ itch.ioでのウィンター価格$9は2027年1月5日 15:00 UTCに終了しま�
 
 ## Korean Dancheong
 
-バンドル限定 · [World Pixel UI Bundle · USD 9 ウィンター価格](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [マスコットとインベントリの動作を見る](README.ja.md#world-pixel-ui-bundle)
+バンドル限定 · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [マスコットとインベントリの動作を見る](README.ja.md#world-pixel-ui-bundle)
 
 | **Dancheong** | **Hanji** · 紙設定 |
 |:--|:--|
@@ -214,6 +214,6 @@ MVの濃い縁取りは、暗い文字の隙間を埋めてしまうことがあ
 |:--|:--|
 | ![Porcelain デフォルト](previews/compare/mv/china-porcelain.png) | ![Porcelain 紙設定](previews/compare/light/china-porcelain.png) |
 
-[World Pixel UI Bundle · USD 9 ウィンター価格](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [マスコットとインベントリの動作を見る](README.ja.md#world-pixel-ui-bundle) · [無料サンプルとライセンス](README.md#files-and-licence) · [ファイル一覧](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [マスコットとインベントリの動作を見る](README.ja.md#world-pixel-ui-bundle) · [無料サンプルとライセンス](README.md#files-and-licence) · [ファイル一覧](compare.json)
 
 スクリーンショットは有料版を表示しています。各パックには個別のライセンスが付属します。インド、中国、Día de Muertosには追加の敬意を払った利用条件が含まれています。ガイドにはプレビューのみが含まれています。

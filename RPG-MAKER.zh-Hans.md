@@ -14,9 +14,9 @@ itch.io 冬季促销价有效期至 2027 年 1 月 5 日 15:00 UTC，之后单�
 
 **合集包共包含 26 款皮肤。** 其中六款与免费图集像素级一致。另外新增了 20 款，包括 Dancheong 和 Hanji。四款 Retro 皮肤为独立套装。Green Terminal 为免费提供。
 
-[World Pixel UI Bundle · USD 9 冬季价](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [观看吉祥物与物品栏动画](README.md#world-pixel-ui-bundle)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [观看吉祥物与物品栏动画](README.md#world-pixel-ui-bundle)
 
-itch.io 上的 $9 冬季价将于 2027 年 1 月 5 日 15:00 UTC 结束，届时合集包将恢复为 $24。
+itch.io 售价 $9。
 
 点击任意图片可查看 816 × 624 实机截图。图集同时适用于 MZ 和 MV。我们已在 RPG Maker MV 1.6.1 中完成测试。[物品栏图标](https://booth.pm/ja/items/9376250)、Galmuri11 字体与测试场景独立于窗口皮肤之外。
 
@@ -51,7 +51,7 @@ itch.io 上的 $9 冬季价将于 2027 年 1 月 5 日 15:00 UTC 结束，届时
 
 ## Korean Dancheong
 
-合集限定 · [World Pixel UI Bundle · USD 9 冬季价](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [观看吉祥物与物品栏动画](README.md#world-pixel-ui-bundle)
+合集限定 · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [观看吉祥物与物品栏动画](README.md#world-pixel-ui-bundle)
 
 | **Dancheong** | **Hanji** · 纸质设置 |
 |:--|:--|
@@ -214,6 +214,6 @@ MV 的深色描边可能会填满深色文字之间的空隙。左侧使用默�
 |:--|:--|
 | ![Porcelain 默认](previews/compare/mv/china-porcelain.png) | ![Porcelain 纸质](previews/compare/light/china-porcelain.png) |
 
-[World Pixel UI Bundle · USD 9 冬季价](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [观看吉祥物与物品栏动画](README.md#world-pixel-ui-bundle) · [免费示例与许可证](README.md#files-and-licence) · [文件索引](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [观看吉祥物与物品栏动画](README.md#world-pixel-ui-bundle) · [免费示例与许可证](README.md#files-and-licence) · [文件索引](compare.json)
 
 截图展示的是付费版本。每个素材包都有各自的许可证。印度、中国和 Día de Muertos 包含额外的尊重文化使用条款。本指南仅包含预览图。

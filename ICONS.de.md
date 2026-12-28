@@ -91,7 +91,7 @@ Wähle ein Thema, bearbeite sechs kostenlose Icons im Browser und lade die Hotba
 
 ## Passende Spiel-UI
 
-[**Alle acht UI-Pakete und der koreanische Bonus · $9 auf itch.io bis 5. Januar 2027 um 15:00 UTC, danach $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**Alle acht UI-Pakete und der koreanische Bonus · $9 auf itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [69 weitere kostenlose PNGs testen](PARTS.de.md) · [Fenster-Skins vergleichen](RPG-MAKER.de.md) · [Godot-Themes vergleichen](GODOT.de.md)
 

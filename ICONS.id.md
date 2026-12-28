@@ -91,7 +91,7 @@ PNG 16 × 16 · [ZIP Amber CRT Gratis](https://github.com/DLAte-1201/free-pixel-
 
 ## UI game yang cocok
 
-[**Semua delapan paket UI dan bonus Korea · $9 di itch.io hingga 5 Januari 2027 pukul 15:00 UTC, lalu $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**Semua delapan paket UI dan bonus Korea · $9 di itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [Coba 69 PNG gratis lainnya](PARTS.id.md) · [Bandingkan skin jendela](RPG-MAKER.id.md) · [Bandingkan tema Godot](GODOT.id.md)
 

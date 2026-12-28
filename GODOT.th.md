@@ -38,7 +38,7 @@
 
 [Retro Pixel UI · $3.00 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) เพิ่ม Fantasy, Green Terminal และ Ice LCD เข้าไปใน Amber [เปรียบเทียบทั้ง 4 แบบ](#retro-pixel-ui).
 
-[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) จนถึงวันที่ January 5, 2027 เวลา 15:00 UTC หลังจากนั้นราคา $24 รวมแพ็กทั้งหมด 8 แบบ พร้อมกับ Hanji และ Dancheong
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) รวมแพ็กทั้งหมด 8 แบบ พร้อมกับ Hanji และ Dancheong
 
 [Bundle บน Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [ดูตัวอย่างการเคลื่อนไหวของ mascots และ inventory](README.md#world-pixel-ui-bundle)
 
@@ -66,7 +66,7 @@
 
 ## Korean Dancheong
 
-เฉพาะใน Bundle เท่านั้น · [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ชมการเคลื่อนไหวของ mascots และ inventory](README.md#world-pixel-ui-bundle)
+เฉพาะใน Bundle เท่านั้น · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ชมการเคลื่อนไหวของ mascots และ inventory](README.md#world-pixel-ui-bundle)
 
 ติดตั้งไว้ที่ `res://korea_bonus/`
 
@@ -178,6 +178,6 @@
 |:--|:--|
 | [![Plata ใน Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela ใน Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูตัวอย่างมาสคอตและ Inventory แบบเคลื่อนไหว](README.md#world-pixel-ui-bundle) · [ตัวอย่างฟรีและ License](README.md#files-and-licence) · [รายการไฟล์](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูตัวอย่างมาสคอตและ Inventory แบบเคลื่อนไหว](README.md#world-pixel-ui-bundle) · [ตัวอย่างฟรีและ License](README.md#files-and-licence) · [รายการไฟล์](compare.json)
 
 ตารางเปรียบเทียบแสดงข้อมูลของเวอร์ชันเสียเงิน แต่ละแพ็คจะมี License แยกกัน สำหรับแพ็ค India, China และ Día de Muertos จะมีข้อกำหนดเพิ่มเติมเกี่ยวกับการใช้งานอย่างเหมาะสม ส่วนใน Guide จะมีเพียงภาพตัวอย่างเท่านั้น

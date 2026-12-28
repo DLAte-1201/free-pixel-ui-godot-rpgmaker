@@ -181,6 +181,6 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [Godot テーマを比較する](GODOT.md) · [RPG Maker スキンを比較する](RPG-MAKER.ja.md)
 
-[World Pixel UI Bundle · $9 ウィンター価格](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) には、8つの地域・レトロUIパックと韓国テーマのボーナスが含まれています。RPG Maker 用の Retro Window Skins パックは別売りです。[プロジェクトに合うパックを確認する](README.md#compare-prices)。
+[World Pixel UI Bundle · $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) には、8つの地域・レトロUIパックと韓国テーマのボーナスが含まれています。RPG Maker 用の Retro Window Skins パックは別売りです。[プロジェクトに合うパックを確認する](README.md#compare-prices)。
 
 [サンプルフォルダを見る](samples) · [すべての無料ダウンロード](README.ja.md)

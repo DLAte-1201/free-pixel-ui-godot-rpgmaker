@@ -91,7 +91,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 ## 対応するゲームUI
 
-[**全8種類のUIパックと韓国テーマのボーナス · itch.io で 2027年1月5日 15:00 UTC まで $9、その後 $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**全8種類のUIパックと韓国テーマのボーナス · itch.io で $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [他の無料PNG 69点を試す](PARTS.ja.md) · [ウィンドウスキンを比較する](RPG-MAKER.ja.md) · [Godot テーマを比較する](GODOT.md)
 

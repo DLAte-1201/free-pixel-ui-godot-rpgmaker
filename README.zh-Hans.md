@@ -16,7 +16,7 @@
 
 [**8 个资源包 + 韩式丹青赠品 · itch.io 售价 $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [带声音预览](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**itch.io 售价 $9，有效期至 2027 年 1 月 5 日 15:00 UTC，之后恢复 $24。** 冬季促销在 $18 的首发价基础上提供了 50% 的折扣。八个资源包在冬季促销期间总价为 $30，原价为 $48。该捆绑包还额外附赠两套韩式配色方案。
+**itch.io 售价 $9。** 八个资源包在冬季促销期间总价为 $30，原价为 $48。该捆绑包还额外附赠两套韩式配色方案。
 
 | 场景演示 | 免费试用 | 完整资源包 |
 |:--|:--|:--|
@@ -115,7 +115,7 @@
 
 该捆绑包包含 [26 款 RPG Maker 窗口皮肤](RPG-MAKER.zh-Hans.md)。其中 6 款已包含在免费套装中，因此捆绑包额外增加了 **20 款**。[全部 34 款 Godot 主题](GODOT.md)均包含两套韩国版赠送配色方案。Retro Pixel UI 和 India Festival 提供 Godot 主题及 PNG 图片。另外，那 4 款 Retro RPG Maker 窗口皮肤属于独立资源包，不包含在此捆绑包内。
 
-[配色索引](compare.json) · [**立即获取捆绑包 · $9 冬季优惠**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[配色索引](compare.json) · [**立即获取捆绑包 · $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 ## 价格对比
 
@@ -133,9 +133,9 @@ Sumi 和 Chart 均提供免费的 RPG Maker 窗口皮肤版本。它们的完整
 | Godot | Sumi + Chart | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) + [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) | $6 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=godot&palettes=Sumi,Chart) |
 | RPG Maker | Shu + Sakura | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) (包含两者) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Shu,Sakura) |
 | RPG Maker | Ice | [复古皮肤](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Ice) |
-| RPG Maker | Hanji + Ice | [世界合集包](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [复古皮肤](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | itch.io $9 + Gumroad $3 · [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
+| RPG Maker | Hanji + Ice | [世界合集包](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [复古皮肤](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | itch.io $9](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
 
-如需获取自定义报价，请打开 JSON 链接，并将 `palettes=` 后的名称替换为来自 [palette index](compare.json) 的逗号分隔名称。每个所需资源包仅计算一次。报价已包含免费匹配项。若包含 Hanji 或 Dancheong，请使用 [itch.io bundle price](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)。基于 $18 首发价计算的报价将无法享受 $9 的冬季优惠。复古 RPG Maker 皮肤需单独购买。
+如需获取自定义报价，请打开 JSON 链接，并将 `palettes=` 后的名称替换为来自 [palette index](compare.json) 的逗号分隔名称。每个所需资源包仅计算一次。报价已包含免费匹配项。若包含 Hanji 或 Dancheong，请使用 [itch.io bundle price](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)。复古 RPG Maker 皮肤需单独购买。
 
 MCP 客户端可以连接至 `https://agents.reseorch-ai.com/mcp`，使用 `pixel_ui_samples` 进行免费下载，或使用 `compare_pixel_ui` 获取报价。两者均无需登录或下单即可使用。[Server card](https://agents.reseorch-ai.com/mcp/server-card) · [OpenAPI](https://agents.reseorch-ai.com/openapi.json)
 

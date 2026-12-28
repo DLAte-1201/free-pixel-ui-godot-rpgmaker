@@ -177,6 +177,6 @@ Add Amber CRT, Fantasy and Ice LCD with [Retro Window Skins · $3](https://reseo
 
 [Compare the Godot themes](GODOT.md) · [Compare the RPG Maker skins](RPG-MAKER.md)
 
-[World Pixel UI Bundle · $9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) includes the eight regional and retro UI packs plus the Korean bonus. The Retro Window Skins pack for RPG Maker is sold separately. [Check which packs fit your project](README.md#compare-prices).
+[World Pixel UI Bundle · $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) includes the eight regional and retro UI packs plus the Korean bonus. The Retro Window Skins pack for RPG Maker is sold separately. [Check which packs fit your project](README.md#compare-prices).
 
 [Browse the sample folders](samples) · [All free downloads](README.md)

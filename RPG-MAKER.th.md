@@ -14,9 +14,9 @@
 
 **บันเดิลนี้ประกอบด้วย 26 สกิน** หกสกินตรงกับชีตฟรีทุกพิกเซล เพิ่มเติมอีก 20 สกิน รวมถึง Dancheong และ Hanji สกิน Retro ทั้งสี่เป็นชุดแยกต่างหาก Green Terminal ฟรี
 
-[World Pixel UI Bundle · USD 9 ราคาฤดูหนาว](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูมาสคอตและช่องเก็บของเคลื่อนไหว](README.md#world-pixel-ui-bundle)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูมาสคอตและช่องเก็บของเคลื่อนไหว](README.md#world-pixel-ui-bundle)
 
-ราคาฤดูหนาว $9 บน itch.io สิ้นสุดวันที่ 5 มกราคม 2027 เวลา 15:00 UTC หลังจากนั้นราคาบันเดิลจะอยู่ที่ $24
+$9 บน itch.io
 
 คลิกภาพใดก็ได้เพื่อดูภาพจับหน้าจอขนาด 816 × 624 ชีตใช้งานได้กับทั้ง MZ และ MV เราทดสอบใน RPG Maker MV 1.6.1 [ไอคอนช่องเก็บของ](https://booth.pm/ja/items/9376250) ฟอนต์ Galmuri11 และฉากทดสอบแยกต่างหากจากสกินหน้าต่าง
 
@@ -51,7 +51,7 @@
 
 ## Korean Dancheong
 
-เฉพาะในบันเดิล · [World Pixel UI Bundle · USD 9 ราคาฤดูหนาว](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูมาสคอตและช่องเก็บของเคลื่อนไหว](README.md#world-pixel-ui-bundle)
+เฉพาะในบันเดิล · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูมาสคอตและช่องเก็บของเคลื่อนไหว](README.md#world-pixel-ui-bundle)
 
 | **Dancheong** | **Hanji** · การตั้งค่ากระดาษ |
 |:--|:--|
@@ -214,6 +214,6 @@
 |:--|:--|
 | ![Porcelain ค่าเริ่มต้น](previews/compare/mv/china-porcelain.png) | ![Porcelain กระดาษ](previews/compare/light/china-porcelain.png) |
 
-[World Pixel UI Bundle · USD 9 ราคาฤดูหนาว](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูมาสคอตและช่องเก็บของเคลื่อนไหว](README.md#world-pixel-ui-bundle) · [ตัวอย่างฟรีและใบอนุญาต](README.md#files-and-licence) · [ดัชนีไฟล์](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [ดูมาสคอตและช่องเก็บของเคลื่อนไหว](README.md#world-pixel-ui-bundle) · [ตัวอย่างฟรีและใบอนุญาต](README.md#files-and-licence) · [ดัชนีไฟล์](compare.json)
 
 ภาพหน้าจอแสดงเวอร์ชันที่ชำระเงิน แต่ละแพ็กมีใบอนุญาตของตัวเอง แพ็กอินเดีย จีน และ Día de Muertos มีข้อกำหนดการใช้งานด้วยความเคารพเพิ่มเติม คู่มือนี้มีเพียงภาพตัวอย่างเท่านั้น

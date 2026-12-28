@@ -38,7 +38,7 @@ Capturamos os cliques programados no Godot 4.7.2. O download não requer scripts
 
 [Retro Pixel UI · $3.00 na promoção de inverno](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) adiciona Fantasy, Green Terminal e Ice LCD ao Amber. [Compare os quatro](#retro-pixel-ui).
 
-[World Pixel UI Bundle · USD 9 na promoção de inverno](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) até 5 de janeiro de 2027 às 15:00 UTC, depois $24. Inclui todos os oito pacotes mais Hanji e Dancheong.
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle). Inclui todos os oito pacotes mais Hanji e Dancheong.
 
 [Bundle no Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Veja os mascotes e o inventário em movimento](README.pt-BR.md#world-pixel-ui-bundle)
 
@@ -66,7 +66,7 @@ Instale em `res://retro_ui/`.
 
 ## Korean Dancheong
 
-Exclusivo do bundle · [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Veja as mascotes e o inventário em movimento](README.pt-BR.md#world-pixel-ui-bundle)
+Exclusivo do bundle · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Veja as mascotes e o inventário em movimento](README.pt-BR.md#world-pixel-ui-bundle)
 
 Instale em `res://korea_bonus/`.
 
@@ -178,6 +178,6 @@ Instale em `res://muertos_ui/`.
 |:--|:--|
 | [![Plata no Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela no Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Veja os mascotes e o inventário em movimento](README.pt-BR.md#world-pixel-ui-bundle) · [Amostras gratuitas e licenças](README.md#files-and-licence) · [Índice de arquivos](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Veja os mascotes e o inventário em movimento](README.pt-BR.md#world-pixel-ui-bundle) · [Amostras gratuitas e licenças](README.md#files-and-licence) · [Índice de arquivos](compare.json)
 
 As tabelas de comparação mostram as edições pagas. Cada pacote possui sua própria licença. India, China e Día de Muertos incluem termos adicionais de uso respeitoso. Os guias contêm apenas prévias.

@@ -16,11 +16,11 @@
 
 [**8パック + 韓国丹青（Dancheong）ボーナス · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [サウンド付きで試聴](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**2027年1月5日 15:00 UTCまでitch.ioにて$9、その後$24になります。** ウィンターセールでは、ローンチ価格の$18から50%オフとなります。8つのパックをウィンターセール価格で購入すると合計$30、通常価格では$48です。このバンドルには、2種類の韓国丹青（Dancheong）パレットが追加されます。
+**itch.ioにて$9。** 8つのパックをウィンターセール価格で購入すると合計$30、通常価格では$48です。このバンドルには、2種類の韓国丹青（Dancheong）パレットが追加されます。
 
 | シーン再生 | 無料サンプル | フルパック |
 |:--|:--|:--|
-| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | バンドルのみ | [Bundle · $9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
+| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | バンドルのみ | [Bundle · $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
 | [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [Four Godot palettes](GODOT.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 preview icons | [Indonesia · $3.00 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
 | [Luz](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · 4/5 preview icons | [Día de Muertos · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=dia_de_muertos&utm_content=luz) |
 | [Elephant](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · 4/5 preview icons | [Thailand · Gumroadで$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=thai_night_market&utm_content=elephant) |
@@ -115,7 +115,7 @@
 
 このバンドルには [26 RPG Maker window skins](RPG-MAKER.ja.md) が含まれています。そのうち6つは無料セットにも含まれているため、バンドルによって**さらに20個**が追加されます。[All 34 Godot themes](GODOT.md) には、2つの韓国語ボーナスパレットが含まれています。Retro Pixel UI と India Festival は、GodotテーマとPNGを提供します。4つの Retro RPG Maker window skins は別パックであり、バンドルには含まれていません。
 
-[パレット・インデックス](compare.json) · [**バンドルを購入する · $9 winter**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[パレット・インデックス](compare.json) · [**バンドルを購入する · $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 ## 価格比較
 
@@ -133,9 +133,9 @@ SumiとChartは、RPG Maker用のウィンドウスキンとして無料で提�
 | Godot | Sumi + Chart | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) + [Age of Sail](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) | $6 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=godot&palettes=Sumi,Chart) |
 | RPG Maker | Shu + Sakura | [Wafu Teahouse](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) (両方を含む) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Shu,Sakura) |
 | RPG Maker | Ice | [Retro skins](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Ice) |
-| RPG Maker | Hanji + Ice | [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [Retro skins](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | itch.ioで$9 + Gumroadで$3 · [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
+| RPG Maker | Hanji + Ice | [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [Retro skins](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | itch.ioで$9](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
 
-カスタム見積もりを作成するには、JSONリンクを開き、`palettes=` の後の名前を [palette index](compare.json) にあるカンマ区切りの名前に置き換えてください。必要なパックは重複してカウントされません。見積もりには無料の組み合わせも含まれます。Hanji または Dancheong を含む場合は、[itch.io のバンドル価格](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) を適用してください。発売時の価格 $18 に基づいた見積もりでは、ウィンターセール価格の $9 が適用されない場合があります。Retro RPG Maker skins は別売りです。
+カスタム見積もりを作成するには、JSONリンクを開き、`palettes=` の後の名前を [palette index](compare.json) にあるカンマ区切りの名前に置き換えてください。必要なパックは重複してカウントされません。見積もりには無料の組み合わせも含まれます。Hanji または Dancheong を含む場合は、[itch.io のバンドル価格](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) を適用してください。Retro RPG Maker skins は別売りです。
 
 MCPクライアントは `https://agents.reseorch-ai.com/mcp` に接続して、無料ダウンロードには `pixel_ui_samples` を、見積もりには `compare_pixel_ui` を使用できます。どちらもサインインや注文なしで利用可能です。[Server card](https://agents.reseorch-ai.com/mcp/server-card) · [OpenAPI](https://agents.reseorch-ai.com/openapi.json)
 

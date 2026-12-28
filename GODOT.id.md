@@ -38,7 +38,7 @@ Kami merekam klik berbasis skrip di Godot 4.7.2. Unduhan ini tidak memerlukan sk
 
 [Retro Pixel UI · $3.00 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) menambahkan Fantasy, Green Terminal, dan Ice LCD ke Amber. [Bandingkan keempatnya](#retro-pixel-ui).
 
-[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle) hingga 5 Januari 2027 pukul 15:00 UTC, kemudian $24. Termasuk seluruh delapan paket plus Hanji dan Dancheong.
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=bundle). Termasuk seluruh delapan paket plus Hanji dan Dancheong.
 
 [Bundle di Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=demo&utm_campaign=amber_crt&utm_content=bundle) · [Lihat animasi maskot dan inventaris](README.md#world-pixel-ui-bundle)
 
@@ -66,7 +66,7 @@ Instal di `res://retro_ui/`.
 
 ## Korean Dancheong
 
-Eksklusif bundle · [World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Lihat animasi maskot dan inventaris](README.md#world-pixel-ui-bundle)
+Eksklusif bundle · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Lihat animasi maskot dan inventaris](README.md#world-pixel-ui-bundle)
 
 Instal di `res://korea_bonus/`.
 
@@ -178,6 +178,6 @@ Instal di `res://muertos_ui/`.
 |:--|:--|
 | [![Plata di Godot](previews/compare/godot/muertos-plata.png)](previews/compare/godot/muertos-plata.png) | [![Vela di Godot](previews/compare/godot/muertos-vela.png)](previews/compare/godot/muertos-vela.png) |
 
-[World Pixel UI Bundle · USD 9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Lihat animasi maskot dan inventaris](README.md#world-pixel-ui-bundle) · [Sampel gratis dan lisensi](README.md#files-and-licence) · [Indeks file](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Lihat animasi maskot dan inventaris](README.md#world-pixel-ui-bundle) · [Sampel gratis dan lisensi](README.md#files-and-licence) · [Indeks file](compare.json)
 
 Tabel perbandingan menampilkan edisi berbayar. Setiap paket memiliki lisensi tersendiri. India, China, dan Día de Muertos menyertakan ketentuan penggunaan tambahan untuk menjaga rasa hormat. Panduan hanya berisi pratinjau.

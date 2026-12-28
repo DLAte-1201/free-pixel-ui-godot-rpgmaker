@@ -16,11 +16,11 @@
 
 [**8 packs + bônus Korean Dancheong · $9 no itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Reproduzir com som](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
-**$9 no itch.io até 5 de janeiro de 2027 às 15:00 UTC, depois $24.** A promoção de inverno oferece 50% de desconto sobre o preço de lançamento de $18. Os oito packs custam $30 juntos nos preços de inverno, ou $48 nos preços regulares. O bundle adiciona duas paletas coreanas.
+**$9 no itch.io.** Os oito packs custam $30 juntos nos preços de inverno, ou $48 nos preços regulares. O bundle adiciona duas paletas coreanas.
 
 | Testar cena | Amostra grátis | Pack completo |
 |:--|:--|:--|
-| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | Apenas no Bundle | [Bundle · $9 winter](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
+| [Tiger](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=0,2.4) | Apenas no Bundle | [Bundle · $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=tiger) |
 | [Sea turtle](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=2.4,4.8) · [Quatro paletas Godot](GODOT.pt-BR.md#indonesia-pasar-malam) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · 2/5 ícones de preview | [Indonesia · $3.00 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=turtle) |
 | [Luz](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=4.8,7.2) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · 4/5 ícones de preview | [Día de Muertos · $6 no Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=readme&utm_campaign=dia_de_muertos&utm_content=luz) |
 | [Elephant](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4#t=7.2,9.6) | [ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · 4/5 ícones de preview | [Thailand · $6 no Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=readme&utm_campaign=thai_night_market&utm_content=elephant) |
@@ -115,7 +115,7 @@ Cada um dos oito pacotes possui quatro paletas. O bônus coreano inclui mais dua
 
 [26 RPG Maker window skins](RPG-MAKER.pt-BR.md) estão incluídos no bundle. Seis também aparecem no conjunto gratuito, então o bundle adiciona **mais 20**. [Todos os 34 Godot themes](GODOT.pt-BR.md) incluem as duas paletas bônus coreanas. Retro Pixel UI e India Festival fornecem temas para Godot e PNGs. As quatro Retro RPG Maker window skins são um pacote separado e não estão no bundle.
 
-[Índice de paletas](compare.json) · [**Garanta o bundle · $9 winter**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
+[Índice de paletas](compare.json) · [**Garanta o bundle · $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui)
 
 ## Comparar preços
 
@@ -135,7 +135,7 @@ Estes exemplos utilizam os preços de inverno do itch.io até 5 de janeiro de 20
 | RPG Maker | Ice | [Skins Retro](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $3 | [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Ice) |
 | RPG Maker | Hanji + Ice | [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) + [Skins Retro](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) | $12 | $9 no itch.io + $3 no Gumroad · [JSON](https://agents.reseorch-ai.com/api/tools/compare-pixel-ui?engine=rpg-maker&palettes=Hanji,Ice) |
 
-Para um orçamento personalizado, abra um link JSON e substitua os nomes após `palettes=` pelos nomes separados por vírgula do [índice de paletas](compare.json). Cada pack necessário conta apenas uma vez. O orçamento inclui combinações gratuitas. Para Hanji ou Dancheong, use o [preço do bundle no itch.io](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle). Um orçamento baseado no preço de lançamento de $18 não considera a oferta de inverno de $9. As skins Retro para RPG Maker são vendidas separadamente.
+Para um orçamento personalizado, abra um link JSON e substitua os nomes após `palettes=` pelos nomes separados por vírgula do [índice de paletas](compare.json). Cada pack necessário conta apenas uma vez. O orçamento inclui combinações gratuitas. Para Hanji ou Dancheong, use o [preço do bundle no itch.io](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle). As skins Retro para RPG Maker são vendidas separadamente.
 
 Clientes MCP podem se conectar a `https://agents.reseorch-ai.com/mcp` e usar `pixel_ui_samples` para downloads gratuitos ou `compare_pixel_ui` para orçamentos. Ambos funcionam sem necessidade de login ou de realizar um pedido. [Server card](https://agents.reseorch-ai.com/mcp/server-card) · [OpenAPI](https://agents.reseorch-ai.com/openapi.json)
 

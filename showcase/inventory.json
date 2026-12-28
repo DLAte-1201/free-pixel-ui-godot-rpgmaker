@@ -5,10 +5,7 @@
   "store": "https://dlate-1201.itch.io/world-pixel-ui-bundle",
   "gumroad": "https://reseorchai.gumroad.com/l/world-pixel-ui-bundle",
   "offer": {
-    "launch_price_usd": 18,
-    "launch_price_ends": "2027-01-05T23:59:00+09:00",
-    "regular_price_usd": 24,
-    "regular_price_from": "2027-01-06T00:00:00+09:00"
+    "price_usd": 9
   },
   "store_checked_utc": "2026-12-14T22:38:19.729817+00:00",
   "offer_at_check": "available",

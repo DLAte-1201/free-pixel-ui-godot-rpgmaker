@@ -181,6 +181,6 @@
 
 [เปรียบเทียบธีม Godot](GODOT.th.md) · [เปรียบเทียบสกิน RPG Maker](RPG-MAKER.th.md)
 
-[World Pixel UI Bundle · $9 ช่วงฤดูหนาว](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) รวมแพ็ก UI ภูมิภาคและเรโทรทั้ง 8 ชุดพร้อมโบนัสเกาหลี แพ็ก Retro Window Skins สำหรับ RPG Maker จำหน่ายแยกต่างหาก [ตรวจสอบว่าแพ็กไหนเหมาะกับโปรเจกต์ของคุณ](README.md#compare-prices)
+[World Pixel UI Bundle · $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) รวมแพ็ก UI ภูมิภาคและเรโทรทั้ง 8 ชุดพร้อมโบนัสเกาหลี แพ็ก Retro Window Skins สำหรับ RPG Maker จำหน่ายแยกต่างหาก [ตรวจสอบว่าแพ็กไหนเหมาะกับโปรเจกต์ของคุณ](README.md#compare-prices)
 
 [เรียกดูโฟลเดอร์ตัวอย่าง](samples) · [ดาวน์โหลดฟรีทั้งหมด](README.md)

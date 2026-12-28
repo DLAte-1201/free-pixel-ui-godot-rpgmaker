@@ -91,7 +91,7 @@ itch.io 冬季优惠将于 2027 年 1 月 5 日 15:00 UTC 结束。单个素材�
 
 ## 配套游戏 UI
 
-[**全部八个 UI 包及韩国主题赠品 · itch.io 2027 年 1 月 5 日 15:00 UTC 前特惠 $9，之后恢复 $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**全部八个 UI 包及韩国主题赠品 · itch.io 售价 $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [再试 69 个免费 PNG](PARTS.zh-Hans.md) · [对比窗口皮肤](RPG-MAKER.zh-Hans.md) · [对比 Godot 主题](GODOT.md)
 

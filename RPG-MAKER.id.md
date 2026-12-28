@@ -14,9 +14,9 @@ Harga Winter di itch.io berakhir pada 5 Januari 2027 pukul 15:00 UTC. Paket tung
 
 **Bundel ini berisi 26 skin.** Enam di antaranya identik piksel demi piksel dengan lembar gratis. Bundel menambahkan 20 skin lainnya, termasuk Dancheong dan Hanji. Empat skin Retro adalah set terpisah. Green Terminal gratis.
 
-[World Pixel UI Bundle · USD 9 musim dingin](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Tonton maskot dan inventaris bergerak](README.md#world-pixel-ui-bundle)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Tonton maskot dan inventaris bergerak](README.md#world-pixel-ui-bundle)
 
-Harga musim dingin $9 di itch.io berakhir pada 5 Januari 2027 pukul 15:00 UTC. Setelah itu harga bundel kembali menjadi $24.
+$9 di itch.io.
 
 Klik gambar mana saja untuk melihat tangkapan layar 816 × 624. Lembar ini cocok untuk MZ dan MV. Kami mengujinya di RPG Maker MV 1.6.1. [Ikon inventaris](https://booth.pm/ja/items/9376250), font Galmuri11, dan adegan uji terpisah dari skin jendela.
 
@@ -51,7 +51,7 @@ Enam palet terang menggunakan **pengaturan kertas** khusus. [Bandingkan dengan o
 
 ## Korean Dancheong
 
-Eksklusif bundel · [World Pixel UI Bundle · USD 9 musim dingin](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Tonton maskot dan inventaris bergerak](README.md#world-pixel-ui-bundle)
+Eksklusif bundel · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Tonton maskot dan inventaris bergerak](README.md#world-pixel-ui-bundle)
 
 | **Dancheong** | **Hanji** · pengaturan kertas |
 |:--|:--|
@@ -214,6 +214,6 @@ Garis tepi gelap MV dapat mengisi celah di antara huruf berwarna gelap. Sisi kir
 |:--|:--|
 | ![Porcelain bawaan](previews/compare/mv/china-porcelain.png) | ![Porcelain kertas](previews/compare/light/china-porcelain.png) |
 
-[World Pixel UI Bundle · USD 9 musim dingin](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Tonton maskot dan inventaris bergerak](README.md#world-pixel-ui-bundle) · [Sampel gratis dan lisensi](README.md#files-and-licence) · [Indeks file](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Tonton maskot dan inventaris bergerak](README.md#world-pixel-ui-bundle) · [Sampel gratis dan lisensi](README.md#files-and-licence) · [Indeks file](compare.json)
 
 Tangkapan layar menampilkan edisi berbayar. Setiap paket memiliki lisensinya sendiri. India, Tiongkok, dan Día de Muertos menyertakan ketentuan penggunaan yang saling menghormati tambahan. Panduan ini hanya berisi pratinjau.

@@ -14,9 +14,9 @@ Los precios de invierno en itch.io terminan el 5 de enero de 2027 a las 15:00 UT
 
 **El lote contiene 26 skins.** Seis coinciden píxel por píxel con las hojas gratuitas. Añade 20 más, incluidas Dancheong y Hanji. Las cuatro skins Retro son un conjunto aparte. Green Terminal es gratuita.
 
-[World Pixel UI Bundle · USD 9 invierno](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Mira las mascotas y el inventario en movimiento](README.es.md#world-pixel-ui-bundle)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Mira las mascotas y el inventario en movimiento](README.es.md#world-pixel-ui-bundle)
 
-El precio de invierno de $9 en itch.io finaliza el 5 de enero de 2027 a las 15:00 UTC. Después el lote costará $24.
+$9 en itch.io.
 
 Haz clic en cualquier imagen para ver la captura de 816 × 624. Las hojas sirven para MZ y MV. Las probamos en RPG Maker MV 1.6.1. Los [iconos de inventario](https://booth.pm/ja/items/9376250), la fuente Galmuri11 y la escena de prueba van aparte de las skins de ventana.
 
@@ -51,7 +51,7 @@ Seis paletas claras usan **ajustes de papel** personalizados. [Compara con la op
 
 ## Korean Dancheong
 
-Exclusivo del lote · [World Pixel UI Bundle · USD 9 invierno](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Mira las mascotas y el inventario en movimiento](README.es.md#world-pixel-ui-bundle)
+Exclusivo del lote · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Mira las mascotas y el inventario en movimiento](README.es.md#world-pixel-ui-bundle)
 
 | **Dancheong** | **Hanji** · ajustes de papel |
 |:--|:--|
@@ -214,6 +214,6 @@ El contorno oscuro de MV puede rellenar los huecos entre letras oscuras. El lado
 |:--|:--|
 | ![Porcelain predeterminado](previews/compare/mv/china-porcelain.png) | ![Porcelain papel](previews/compare/light/china-porcelain.png) |
 
-[World Pixel UI Bundle · USD 9 invierno](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Mira las mascotas y el inventario en movimiento](README.es.md#world-pixel-ui-bundle) · [Muestras gratuitas y licencias](README.md#files-and-licence) · [Índice de archivos](compare.json)
+[World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Mira las mascotas y el inventario en movimiento](README.es.md#world-pixel-ui-bundle) · [Muestras gratuitas y licencias](README.md#files-and-licence) · [Índice de archivos](compare.json)
 
 Las capturas muestran las ediciones de pago. Cada paquete tiene su propia licencia. India, China y Día de Muertos incluyen términos adicionales de uso respetuoso. Las guías contienen solo vistas previas.

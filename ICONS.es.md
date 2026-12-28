@@ -91,7 +91,7 @@ PNGs de 16 × 16 · [ZIP gratuito de Amber CRT](https://github.com/DLAte-1201/fr
 
 ## UI a juego
 
-[**Los ocho paquetes de UI y el extra coreano · $9 en itch.io hasta el 5 de enero de 2027 a las 15:00 UTC, luego $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**Los ocho paquetes de UI y el extra coreano · $9 en itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [Prueba otros 69 PNG gratis](PARTS.es.md) · [Compara skins de ventana](RPG-MAKER.es.md) · [Compara temas de Godot](GODOT.md)
 

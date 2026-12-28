@@ -91,7 +91,7 @@ PNG 16 × 16 · [ZIP Amber CRT ฟรี](https://github.com/DLAte-1201/free-pix
 
 ## UI เกมที่เข้าชุดกัน
 
-[**แพ็ก UI ทั้ง 8 ชุดและโบนัสเกาหลี · $9 บน itch.io จนถึง 5 มกราคม 2027 เวลา 15:00 UTC จากนั้นราคา $24**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
+[**แพ็ก UI ทั้ง 8 ชุดและโบนัสเกาหลี · $9 บน itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=icons&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle)
 
 [ลอง PNG ฟรีเพิ่มอีก 69 ชิ้น](PARTS.th.md) · [เปรียบเทียบสกินหน้าต่าง](RPG-MAKER.th.md) · [เปรียบเทียบธีม Godot](GODOT.th.md)
 

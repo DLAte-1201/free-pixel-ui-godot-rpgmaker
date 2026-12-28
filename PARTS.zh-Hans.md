@@ -181,6 +181,6 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 [对比 Godot 主题](GODOT.md) · [对比 RPG Maker 皮肤](RPG-MAKER.zh-Hans.md)
 
-[World Pixel UI Bundle · $9 冬季价](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) 包含八套地区与复古 UI 合集以及韩国主题赠品。适用于 RPG Maker 的 Retro Window Skins 合集单独出售。[查看哪些合集适合你的项目](README.md#compare-prices)。
+[World Pixel UI Bundle · $9](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) 包含八套地区与复古 UI 合集以及韩国主题赠品。适用于 RPG Maker 的 Retro Window Skins 合集单独出售。[查看哪些合集适合你的项目](README.md#compare-prices)。
 
 [浏览示例文件夹](samples) · [全部免费下载](README.zh-Hans.md)
