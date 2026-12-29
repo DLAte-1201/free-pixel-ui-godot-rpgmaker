@@ -1,5 +1,9 @@
 # Godot 4 および RPG Maker MZ/MV 用無料ピクセルUI素材
 
+[![対応するピクセルインベントリを持つトラ、ウミガメ、Luz、ゾウ](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
+[**8パック + 韓国丹青（Dancheong）ボーナス · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [サウンド付きで試聴](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
 ▶ [**World Pixel UI Kit：ブラウザでデモを試す**](https://reseorch-ai.com/pixel-ui-kit/?utm_source=github&utm_medium=readme&utm_campaign=ui_kit) (Godot 4) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=ui_kit)
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
@@ -11,10 +15,6 @@
 [**8種セットの動作デモを見る · $9**](#world-pixel-ui-bundle) · [**RPG Maker MV用スキン4種をスライド比較**](https://reseorch-ai.com/window-fit/) · [Window Fitの導入方法](mv/README.ja.md) · [全7種のスキン、100種のアイコン、およびオプションのMVプラグインをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
-
-[![対応するピクセルインベントリを持つトラ、ウミガメ、Luz、ゾウ](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
-
-[**8パック + 韓国丹青（Dancheong）ボーナス · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [サウンド付きで試聴](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
 **itch.ioにて$9。** 8つのパックをウィンターセール価格で購入すると合計$30、通常価格では$48です。このバンドルには、2種類の韓国丹青（Dancheong）パレットが追加されます。
 

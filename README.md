@@ -1,5 +1,9 @@
 # Free pixel UI for Godot 4 and RPG Maker MZ/MV
 
+[![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
+[**8 packs + Korean Dancheong bonus · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Play with sound](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
 **Languages:** [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md) · [Português (Brasil)](README.pt-BR.md) · [简体中文](README.zh-Hans.md)
 
 ▶ [**Play the World Pixel UI Kit demo in your browser**](https://reseorch-ai.com/pixel-ui-kit/?utm_source=github&utm_medium=readme&utm_campaign=ui_kit) (Godot 4) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=ui_kit)
@@ -13,10 +17,6 @@
 [**See the eight-pack bundle in action · $9**](#world-pixel-ui-bundle) · [**Drag to compare four RPG Maker MV skins**](https://reseorch-ai.com/window-fit/) · [Install Window Fit](mv/README.md) · [Download all seven skins, 100 icons and the optional MV plugin](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
-
-[![Tiger, sea turtle, Luz and elephant with matching pixel inventories](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
-
-[**8 packs + Korean Dancheong bonus · $9 on itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Play with sound](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
 **$9 on itch.io.** The eight packs cost $30 together at winter prices, or $48 at regular prices. The bundle adds two Korean palettes. [See the winter sale on itch.io](https://itch.io/s/247624/winter-sale-2026-world-pixel-ui).
 

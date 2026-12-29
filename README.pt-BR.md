@@ -1,5 +1,9 @@
 # UI pixel gratuita para Godot 4 e RPG Maker MZ/MV
 
+[![Tigre, tartaruga marinha, Luz e elefante com inventários pixelados combinando](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
+[**8 packs + bônus Korean Dancheong · $9 no itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Reproduzir com som](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
 ▶ [**World Pixel UI Kit: Experimente a demo no seu navegador**](https://reseorch-ai.com/pixel-ui-kit/?utm_source=github&utm_medium=readme&utm_campaign=ui_kit) (Godot 4) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=ui_kit)
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
@@ -11,10 +15,6 @@
 [**Veja o bundle de oito pacotes em ação · $9**](#world-pixel-ui-bundle) · [**Arraste para comparar quatro skins de RPG Maker MV**](https://reseorch-ai.com/window-fit/) · [Instalar Window Fit](mv/README.pt-BR.md) · [Baixe todas as sete skins, 100 ícones e o plugin opcional para MV](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI Bundle
-
-[![Tigre, tartaruga marinha, Luz e elefante com inventários pixelados combinando](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
-
-[**8 packs + bônus Korean Dancheong · $9 no itch.io**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [Reproduzir com som](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
 **$9 no itch.io.** Os oito packs custam $30 juntos nos preços de inverno, ou $48 nos preços regulares. O bundle adiciona duas paletas coreanas.
 

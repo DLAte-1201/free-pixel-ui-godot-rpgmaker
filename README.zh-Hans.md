@@ -1,5 +1,9 @@
 # 适用于 Godot 4 和 RPG Maker MZ/MV 的免费像素风 UI 资源包
 
+[![老虎、海龟、Luz 和大象及其配套像素背包](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
+[**8 个资源包 + 韩式丹青赠品 · itch.io 售价 $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [带声音预览](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
+
 ▶ [**World Pixel UI Kit：在浏览器中试用演示**](https://reseorch-ai.com/pixel-ui-kit/?utm_source=github&utm_medium=readme&utm_campaign=ui_kit) (Godot 4) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=ui_kit)
 
 [<img src="showcase/seo-gyeongmin.png" width="64" height="64" alt="Seo Gyeongmin">](https://www.youtube.com/watch?v=vmly34p7kMA&t=42s) **Seo Gyeongmin (서경민)** · [ReSeorch.AI](https://reseorch-ai.com/en/) · Hardcoal Games
@@ -11,10 +15,6 @@
 [**查看 8 件套捆绑包演示 · $9**](#world-pixel-ui-bundle) · [**拖动对比四款 RPG Maker MV 皮肤**](https://reseorch-ai.com/window-fit/) · [安装 Window Fit](mv/README.zh-Hans.md) · [下载全部 7 款皮肤、100 个图标及可选的 MV 插件](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip)
 
 ## World Pixel UI 捆绑包
-
-[![老虎、海龟、Luz 和大象及其配套像素背包](showcase/World-Pixel-UI.gif)](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
-
-[**8 个资源包 + 韩式丹青赠品 · itch.io 售价 $9**](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=world-pixel-ui-bundle) · [Gumroad](https://reseorchai.gumroad.com/l/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [带声音预览](https://agents.reseorch-ai.com/previews/world-pixel-ui.mp4)
 
 **itch.io 售价 $9。** 八个资源包在冬季促销期间总价为 $30，原价为 $48。该捆绑包还额外附赠两套韩式配色方案。
 
