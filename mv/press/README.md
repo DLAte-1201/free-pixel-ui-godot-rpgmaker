@@ -4,7 +4,7 @@
 
 **Stock MV above, Window Fit below.** The six-second clip shows three free skins at 15 widths each. Both rows use the same artwork.
 
-[**Download the press kit**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Window-Fit-Press.zip) · [MP4 only](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4) · [Try the comparison](https://reseorch-ai.com/window-fit/) · [Get the free plugin and artwork](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.4.0)
+[**Download the press kit**](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/press/Window-Fit-Press.zip) · [MP4 only](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4) · [Try the comparison](https://reseorch-ai.com/window-fit/) · [Get the free plugin and artwork](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.6.0)
 
 ## What changed
 
