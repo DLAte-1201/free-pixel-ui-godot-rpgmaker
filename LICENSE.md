@@ -27,10 +27,12 @@ CC BY 4.0 applies only to:
 Some sample pictures are enlarged or cut from files of a paid pack. Only the
 version that lies in the sample is under CC BY 4.0.
 
-The seven older releases, v1.0.0 to v1.5.1, stay as they are. The notices inside
-their ZIPs state the earlier terms. The same sample files, window skins, scenes and
-project file in them are now also under CC BY 4.0, with the exceptions below. The
-newest files are in [release v1.6.0](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.6.0).
+The same free files are also under CC BY 4.0 in the older commits, tags and releases
+of this repository and in copies you have already downloaded, whatever the notice
+beside them says. The previews, the fonts, the paid packs and the other parts named
+below stay excepted there too. The seven older releases, v1.0.0 to v1.5.1, stay as
+they are. The newest files are in
+[release v1.6.0](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.6.0).
 
 ## Not under CC BY 4.0
 
