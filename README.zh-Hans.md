@@ -121,7 +121,7 @@
 
 Sumi 和 Chart 均提供免费的 RPG Maker 窗口皮肤版本。它们的完整 Godot 主题则分为两个独立的资源包进行销售。
 
-**也需要对话艺术资源吗？** 单独的 [Sumi](PARTS.zh-Hans.md#sumi) 和 [Chart](PARTS.zh-Hans.md#chart) 示例包均包含一个窗口皮肤、六张对话与按钮 PNG 以及 12 个图标。所有 19 个文件都与完整资源包完全一致。您可以免费将它们用于[商业游戏](LICENSE.md#free-samples)。
+**也需要对话艺术资源吗？** 单独的 [Sumi](PARTS.zh-Hans.md#sumi) 和 [Chart](PARTS.zh-Hans.md#chart) 示例包均包含一个窗口皮肤、六张对话与按钮 PNG 以及 12 个图标。所有 19 个文件都与完整资源包完全一致。您可以免费将它们用于[商业游戏](LICENSE.md#free-samples-cc-by-40)。
 
 在 [Sumi](previews/compare/godot/wafu-sumi.png) 和 [Chart](previews/compare/godot/sail-chart.png) 的 Godot 预览图中所示的菜单中，每个完整资源包都额外增加了四个现成的皮肤主题、三个窗口皮肤以及存档槽插画。在冬季促销期间，购买 [World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) 仅比单独购买这两个包多花费 $3，即可额外获得另外六个资源包以及韩语奖励内容。
 

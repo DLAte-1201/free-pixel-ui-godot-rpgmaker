@@ -121,7 +121,7 @@
 
 SumiとChartは、RPG Maker用のウィンドウスキンとして無料で提供されています。Godot用の完全なテーマセットは、2つの別々のパックとして販売されています。
 
-**会話用アートも必要ですか？** [Sumi](PARTS.ja.md#sumi) と [Chart](PARTS.ja.md#chart) の各サンプルには、ウィンドウスキン、会話用およびボタン用のPNG 6種、アイコン12種が含まれています。全19ファイルは、フルパックの内容と完全に一致しています。これらは[商用ゲーム](LICENSE.md#free-samples)に無料で同梱して使用できます。
+**会話用アートも必要ですか？** [Sumi](PARTS.ja.md#sumi) と [Chart](PARTS.ja.md#chart) の各サンプルには、ウィンドウスキン、会話用およびボタン用のPNG 6種、アイコン12種が含まれています。全19ファイルは、フルパックの内容と完全に一致しています。これらは[商用ゲーム](LICENSE.md#free-samples-cc-by-40)に無料で同梱して使用できます。
 
 [Sumi](previews/compare/godot/wafu-sumi.png) および [Chart](previews/compare/godot/sail-chart.png) の Godot プレビューに表示されているメニューについて、フルパックを購入するごとに、4種類の完成済みテーマ、3種類の追加ウィンドウスキン、およびセーブスロット用アートワークが追加されます。ウィンターセール期間中、[World bundle](https://dlate-1201.itch.io/world-pixel-ui-bundle?utm_source=github&utm_medium=readme&utm_campaign=pixel_winter_1219&utm_content=sumi-chart-upgrade) は、2つのパックを個別に購入するより $3 高いだけで、さらに他の6つのパックと韓国語ボーナスが含まれます。
 
