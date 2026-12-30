@@ -20,6 +20,9 @@ CC BY 4.0 applies only to:
 - the files in the folders under `samples/`, except the parts named below
 - the same sample files in the ZIPs under `downloads/`, in `mv/Window-Fit-MV.zip`,
   under `skills/pixel-ui-icons/assets/free/` and in the release ZIPs of this repository
+- all window skins in `seven-window-skins.zip` and `Window-Fit-MV.zip`, where six
+  skins are an earlier version than the one in `samples/`
+- the four `Hotbar.tscn` scenes and `project.godot` in `pixel-hotbars-godot.zip`
 
 Some sample pictures are enlarged or cut from files of a paid pack. Only the
 version that lies in the sample is under CC BY 4.0.
