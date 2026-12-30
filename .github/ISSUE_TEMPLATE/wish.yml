@@ -1,0 +1,29 @@
+name: Something is missing
+description: An icon, a size, an engine or a translation you need
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is missing?
+      options:
+        - Icon
+        - Size
+        - Engine
+        - Translation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Describe it
+      description: What is it for in your game? Which size and engine do you use?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to make it?
+      options:
+        - label: Yes, I can open a pull request
