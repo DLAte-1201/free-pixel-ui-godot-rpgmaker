@@ -47,7 +47,7 @@
 
 [**从全部 100 个图标中挑选一个**](ICONS.zh-Hans.md) · [可打印 ID 指南](pixel-icon-guide.pdf) · [观看 Island Haul 展示](ICONS.zh-Hans.md#island-haul)
 
-**[通过图片挑选对话框、姓名栏、按钮或光标](PARTS.zh-Hans.md)** 并保存原始 PNG 文件。您可以编辑这些免费美术资源并将其用于商业游戏。无需署名。[浏览文件夹](samples)。
+**[通过图片挑选对话框、姓名栏、按钮或光标](PARTS.zh-Hans.md)** 并保存原始 PNG 文件。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". [浏览文件夹](samples)。
 
 **正在进行游戏直播？** [按尺寸挑选免费的 OBS 覆盖层或 Twitch/Discord 表情包](STREAM.zh-Hans.md) · [一键下载包含全部 14 张 PNG 的 ZIP 包](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [查看 BOOTH 日元价格](BOOTH.zh-Hans.md)
 
@@ -145,7 +145,7 @@ MCP 客户端可以连接至 `https://agents.reseorch-ai.com/mcp`，使用 `pixe
 
 [全部十个原始 ZIP 压缩包](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0) · [机器可读目录](catalog.json) · [产品 API](https://agents.reseorch-ai.com/api/products)
 
-每个示例均拥有独立的许可协议。您可以修改文件并将其包含在已完成的游戏、应用程序或视频中发布。即使经过编辑，您也不得将原始资源作为资源包进行二次分发或销售。内置的 Galmuri 字体遵循其自身的 SIL Open Font License 1.1 许可声明。
+每个示例均拥有独立的许可协议。您可以修改文件并将其包含在已完成的游戏、应用程序或视频中发布。The free art, except the `previews/` folders, is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". 内置的 Galmuri 字体遵循其自身的 SIL Open Font License 1.1 许可声明。
 
 目录列出了引擎兼容性、直接下载链接、SHA-256 校验码、许可文本、安装路径以及商店链接。
 

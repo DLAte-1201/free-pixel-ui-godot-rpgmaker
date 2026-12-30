@@ -70,4 +70,4 @@ Para instalar pelo GitHub, use `npx skills add DLAte-1201/free-pixel-ui-godot-rp
 
 O seletor não envia seus nomes de arquivo ou buscas para lugar nenhum. A instalação via CLI usa a rede. Links opcionais da loja incluem uma tag de campanha.
 
-A ReSeorch.AI vende os pacotes completos. Criamos as cenas, ferramentas e artes com assistência de IA. Você pode modificar a arte gratuita e distribuí-la em jogos comerciais sem créditos. Os avisos originais em cada pasta cobrem a arte. Não revenda nem redistribua como pacote de assets ou template.
+A ReSeorch.AI vende os pacotes completos. Criamos as cenas, ferramentas e artes com assistência de IA. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Os avisos originais em cada pasta cobrem a arte.

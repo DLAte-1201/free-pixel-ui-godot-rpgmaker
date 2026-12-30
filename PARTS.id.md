@@ -8,7 +8,7 @@ Harga musim dingin di itch.io berakhir 5 Januari 2027 pukul 15:00 UTC. Paket sat
 
 [![Tonton empat menu inventaris yang berfungsi dengan ikon, bingkai, dan maskot berbeda](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-Klik gambar mana saja untuk membuka PNG aslinya, lalu simpan. Setiap ZIP gratis menyertakan lisensi. Anda dapat mengedit aset ini dan menggunakannya dalam game komersial tanpa kredit. Jangan mendistribusikannya kembali sebagai aset.
+Klik gambar mana saja untuk membuka PNG aslinya, lalu simpan. Setiap ZIP gratis menyertakan lisensi. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 [Kotak dialog](#dialogue-boxes) · [Bingkai nine-slice](#nine-slice-frames) · [Kontrol dan kursor](#controls-and-cursors) · [Skin jendela](#window-skins) · [100 ikon lainnya](ICONS.id.md)
 

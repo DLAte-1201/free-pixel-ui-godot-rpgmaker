@@ -12,7 +12,7 @@
 
 導入前に、いまお使いのIconSet.pngを必ずバックアップし、上書きで失わないようご注意ください。動作確認はMVで行っています。
 
-ライセンス同梱。商用ゲームに使え、クレジット表記は不要です。素材そのものの再配布はできません。制作にはAIによる支援を利用しています。
+ライセンス同梱。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". 制作にはAIによる支援を利用しています。
 
 この無料版だけでそのまま使えます。さらに欲しい方には、任意の有料バンドルもあります。
 

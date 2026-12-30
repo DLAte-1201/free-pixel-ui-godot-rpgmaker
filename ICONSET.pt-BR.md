@@ -10,7 +10,7 @@
 
 [**Baixe todos os 100 ícones em um ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [Sete skins de janela grátis](RPG-MAKER.pt-BR.md) · [Ver todas as amostras](README.pt-BR.md)
 
-O ZIP contém `IconSet.png`, um índice CSV e as licenças de oito amostras gratuitas. O primeiro slot está vazio. Os IDs 1–100 contêm cada um um ícone diferente. Use em jogos comerciais sem créditos.
+O ZIP contém `IconSet.png`, um índice CSV e as licenças de oito amostras gratuitas. O primeiro slot está vazio. Os IDs 1–100 contêm cada um um ícone diferente. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 ## Encontre uma imagem
 

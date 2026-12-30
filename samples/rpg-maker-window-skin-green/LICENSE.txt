@@ -1,35 +1,31 @@
-RETRO PIXEL UI FOR MAKER - ASSET LICENCE 1.0
+RETRO PIXEL UI FOR MAKER, GREEN WINDOW SKIN FREE SAMPLE - LICENCE
 
-This licence covers the artwork, sheets and documentation in this pack,
-including the free sample. One licence covers one individual or one studio
-or company of any size.
+Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the files
+of this free sample, except the files named below.
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-YOU MAY
-- Use the assets in any number of free or commercial games, apps, videos
-  and other projects. Adult (R18) games are allowed.
-- Modify, recolour, redraw, resize and combine them with other assets.
-- Ship original or edited files inside finished games and other finished
-  projects, including HTML/web games where the files are extractable.
-- Share the files privately with team members and contractors working on
-  your project.
+You may use, change and share these files, also commercially. Give this credit
+with both links, and say so if you changed the files:
 
-No credit, usage report or additional payment is required.
+Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0
+https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker
+https://creativecommons.org/licenses/by/4.0/
 
-YOU MAY NOT
-- Redistribute, give away, sublicense or resell the assets themselves,
-  even after editing, alone or bundled in packs, templates, themes or
-  starter kits.
-- Offer the files as reusable downloads. A public game source repository
-  may include them only if its licence explicitly excludes these assets
-  from the open licence.
-- Claim authorship of the original artwork.
+Only the files as they lie in this sample are under CC BY 4.0. The full packs
+stay under their own terms.
 
-OWNERSHIP AND WARRANTY
-The seller retains copyright in the assets. Your project belongs to you.
-The pack is provided as is without warranty. The seller accepts no liability
-for damages arising from use to the extent permitted by law.
+NOT UNDER CC BY 4.0: the folder previews/
+The pictures in previews/ show full-pack layouts and keep these terms:
 
-FONTS
-This licence does not cover fonts. The window preview packs include the
-separate Galmuri notice in OFL.txt. No font files are bundled.
+You may use the pictures in previews/ in any number of free or commercial
+games, apps and videos, modify them, and ship them inside your finished
+projects. No credit is required.
 
+You may not sell, give away or re-upload these pictures as assets, templates or
+asset packs, changed or unchanged, and you may not claim you made the originals.
+
+No font file is included. OFL.txt is the notice of the Galmuri font family
+(SIL Open Font License 1.1) and is not under CC BY 4.0.
+
+The files are provided "as is", without warranty of any kind.
+ReSeorch.AI (Hardcoal Games), reseorchai@gmail.com

@@ -10,7 +10,7 @@ Harga musim dingin di itch.io berakhir 5 Januari 2027 pukul 15:00 UTC. Paket sat
 
 [**Unduh semua 100 ikon · ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [Tambahkan ke game yang ada](ICONSET.id.md) · [Tonton pratinjau 10 detik](#island-haul)
 
-Ketuk ikon untuk membuka PNG aslinya, lalu simpan. Angka-angka tersebut adalah ID pada lembar gratis. Anda dapat mengedit dan menggunakannya dalam game komersial tanpa kredit. Jangan mendistribusikan ulang ikon sebagai aset.
+Ketuk ikon untuk membuka PNG aslinya, lalu simpan. Angka-angka tersebut adalah ID pada lembar gratis. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 Pilih tema, edit enam ikon gratis di browser Anda, lalu unduh hotbar sebagai scene Godot 4.3+.
 

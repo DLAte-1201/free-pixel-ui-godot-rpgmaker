@@ -8,7 +8,7 @@ Die Winterpreise auf itch.io enden am 5. Januar 2027 um 15:00 UTC. Einzelpakete 
 
 [![Vier funktionierende Inventarmenüs mit verschiedenen Icons, Rahmen und Maskottchen ansehen](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-Klicke auf ein beliebiges Bild, um das Original-PNG zu öffnen, und speichere es. Jedes kostenlose ZIP enthält die Lizenz. Du darfst diese Grafiken bearbeiten und ohne Namensnennung in kommerziellen Spielen verwenden. Eine Weitergabe als Asset-Paket ist nicht gestattet.
+Klicke auf ein beliebiges Bild, um das Original-PNG zu öffnen, und speichere es. Jedes kostenlose ZIP enthält die Lizenz. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 [Dialogboxen](#dialogue-boxes) · [Nine-Slice-Rahmen](#nine-slice-frames) · [Steuerelemente und Cursor](#controls-and-cursors) · [Fenster-Skins](#window-skins) · [100 weitere Icons](ICONS.de.md)
 

@@ -8,7 +8,7 @@ Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return t
 
 [![Watch four working inventory menus with different icons, frames and mascots](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-Click any picture to open its original PNG, then save it. Each free ZIP includes the licence. You can edit this art and ship it in commercial games without credit. Do not redistribute it as assets.
+Click any picture to open its original PNG, then save it. Each free ZIP includes the licence. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 [Dialogue boxes](#dialogue-boxes) · [Nine-slice frames](#nine-slice-frames) · [Controls and cursors](#controls-and-cursors) · [Window skins](#window-skins) · [100 more icons](ICONS.md)
 

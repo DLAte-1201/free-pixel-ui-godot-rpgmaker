@@ -70,4 +70,4 @@ For a GitHub install, use `npx skills add DLAte-1201/free-pixel-ui-godot-rpgmake
 
 The picker does not send your file names or searches anywhere. Installation through the CLI uses the network. Optional store links include a campaign tag.
 
-ReSeorch.AI sells the full packs. We made the scenes, tools and artwork with AI assistance. You can modify the free art and ship it inside commercial games without credit. The original notices in each folder cover the artwork. Do not resell or redistribute it as an asset pack or template.
+ReSeorch.AI sells the full packs. We made the scenes, tools and artwork with AI assistance. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". The original notices in each folder cover the artwork.

@@ -10,7 +10,7 @@ Die Winterpreise auf itch.io enden am 5. Januar 2027 um 15:00 UTC. Einzelpakete 
 
 [**Alle 100 Icons herunterladen · ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [Zu einem bestehenden Spiel hinzufügen](ICONSET.de.md) · [10-Sekunden-Vorschau ansehen](#island-haul)
 
-Tippe auf ein Icon, um das Original-PNG zu öffnen, und speichere es. Die Nummern sind die IDs auf dem kostenlosen Sheet. Du darfst sie bearbeiten und ohne Namensnennung in kommerziellen Spielen verwenden. Eine Weitergabe der Icons als Assets ist nicht gestattet.
+Tippe auf ein Icon, um das Original-PNG zu öffnen, und speichere es. Die Nummern sind die IDs auf dem kostenlosen Sheet. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 Wähle ein Thema, bearbeite sechs kostenlose Icons im Browser und lade die Hotbar als Godot-4.3+-Szene herunter.
 

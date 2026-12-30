@@ -32,7 +32,7 @@ For three more color palettes, see [Retro Pixel UI](https://dlate-1201.itch.io/r
 
 Copy `addons/retro_pixel_ui_free` into your project's `addons` folder. Set a parent Control's **Theme** to `amber.tres` and **Texture Filter** to **Nearest**. Button, CheckBox and Label inherit the theme. Use a dark background.
 
-The free project includes Galmuri11, 16 icons and two cursors. [Commercial game use is allowed](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt). Keep the [font licence](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) with the font. Do not redistribute the art as an asset pack.
+The free project includes Galmuri11, 16 icons and two cursors. [Commercial game use is allowed](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt). Keep the [font licence](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) with the font. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 We captured scripted clicks in Godot 4.7.2. The download needs no scripts or plugins. [How we used AI to make the pack](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/README.txt)
 

@@ -49,7 +49,7 @@ Each free sample in the table includes a window skin, four mascot frames and 12 
 
 [**Pick a single icon from all 100**](ICONS.md) · [Printable ID guide](pixel-icon-guide.pdf) · [Watch Island Haul](ICONS.md#island-haul)
 
-**[Pick a dialogue box, nameplate, button or cursor by picture](PARTS.md)** and save the original PNG. You can edit the free art and use it in commercial games. No credit required. [Browse folders](samples).
+**[Pick a dialogue box, nameplate, button or cursor by picture](PARTS.md)** and save the original PNG. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". [Browse folders](samples).
 
 **Streaming your game?** [Pick a free OBS overlay or a Twitch and Discord emote by size](STREAM.md) · [All 14 PNGs in one ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH prices in yen](BOOTH.md)
 
@@ -147,7 +147,7 @@ If the release download fails, use the identical [Godot demo](https://raw.github
 
 [All ten original ZIPs](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0) · [Machine-readable catalog](catalog.json) · [Product API](https://agents.reseorch-ai.com/api/products)
 
-Each sample has its own licence. You can modify the files and ship them inside finished games, apps and videos. You cannot redistribute or sell the source assets as a pack, even after editing. Bundled Galmuri fonts have their own SIL Open Font License 1.1 notices.
+The free samples are under [CC BY 4.0](LICENSE.md), except the folders `previews/` and the bundled Galmuri fonts, which have their own SIL Open Font License 1.1 notices. You can use, change and share the files, also commercially and as part of your own asset pack, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". The paid packs, their previews and the files under `stream/` keep their own terms.
 
 The catalog lists engine compatibility, direct downloads, SHA-256 checksums, licence text, install paths and store links.
 

@@ -10,7 +10,7 @@ itch.io 冬季优惠将于 2027 年 1 月 5 日 15:00 UTC 结束。单个素材�
 
 [**下载全部 100 个图标 · ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [添加到现有游戏](ICONSET.zh-Hans.md) · [观看 10 秒预览](#island-haul)
 
-点击图标即可打开原始 PNG 并保存。数字是免费图标表上的 ID。你可以修改并免费用于商业游戏，无需署名。请勿将图标作为素材重新分发。
+点击图标即可打开原始 PNG 并保存。数字是免费图标表上的 ID。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 选择一个主题，在浏览器中编辑六个免费图标，然后将快捷栏下载为 Godot 4.3+ 场景。
 

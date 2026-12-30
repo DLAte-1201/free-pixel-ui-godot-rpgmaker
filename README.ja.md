@@ -47,7 +47,7 @@
 
 [**全100種類からアイコンを1つ選択**](ICONS.ja.md) · [印刷可能なIDガイド](pixel-icon-guide.pdf) · [Island Haul動画を見る](ICONS.ja.md#island-haul)
 
-**[画像からダイアログボックス、ネームプレート、ボタン、カーソルを選択](PARTS.ja.md)** して、元のPNGファイルを保存してください。フリー素材として編集し、商用ゲームで使用することも可能です。クレジット表記は不要です。[フォルダを見る](samples)。
+**[画像からダイアログボックス、ネームプレート、ボタン、カーソルを選択](PARTS.ja.md)** して、元のPNGファイルを保存してください。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". [フォルダを見る](samples)。
 
 **ゲーム配信を行いますか？** [無料のOBSオーバーレイ、またはサイズ別のTwitch/Discord用エモートはこちら](STREAM.ja.md) · [全14枚のPNGをまとめたZIPファイル](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTHでの日本円価格を確認](BOOTH.ja.md)
 
@@ -145,7 +145,7 @@ MCPクライアントは `https://agents.reseorch-ai.com/mcp` に接続して、
 
 [全10種類のオリジナルZIPファイル](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0) · [マシンリーダブル形式のカタログ](catalog.json) · [製品API](https://agents.reseorch-ai.com/api/products)
 
-各サンプルには個別のライセンスが適用されます。ファイルを改変した上で、完成したゲーム、アプリ、動画に含めて配布することは可能です。ただし、編集後であっても、ソースアセットをパックとして再配布または販売することは禁止されています。同梱されている Galmuri フォントには、個別の SIL Open Font License 1.1 が適用されます。
+各サンプルには個別のライセンスが適用されます。ファイルを改変した上で、完成したゲーム、アプリ、動画に含めて配布することは可能です。The free art, except the `previews/` folders, is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". 同梱されている Galmuri フォントには、個別の SIL Open Font License 1.1 が適用されます。
 
 このカタログには、エンジン互換性、直接ダウンロード、SHA-256 チェックサム、ライセンス条項、インストールパス、およびストアへのリンクが記載されています。
 

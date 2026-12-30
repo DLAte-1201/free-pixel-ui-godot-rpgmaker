@@ -8,7 +8,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 
 [![查看四个使用不同图标、边框和吉祥物的可交互背包菜单](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-点击任意图片打开原始 PNG 后即可保存。每个免费 ZIP 压缩包均附带许可协议。你可以编辑这些素材并用于商业游戏，无需署名；请勿将其作为素材包二次分发。
+点击任意图片打开原始 PNG 后即可保存。每个免费 ZIP 压缩包均附带许可协议。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 [对话框](#dialogue-boxes) · [九宫格边框](#nine-slice-frames) · [控件与光标](#controls-and-cursors) · [窗口皮肤](#window-skins) · [另外 100 个图标](ICONS.zh-Hans.md)
 

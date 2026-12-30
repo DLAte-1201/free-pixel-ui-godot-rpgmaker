@@ -41,11 +41,11 @@
     "china-jade",
     "retro-green"
   ],
-  "sha256": "445384728a17062e055e89548811f44dd11557fff3a46b5de62ec49b400c5fb1",
-  "bytes": 70391,
+  "sha256": "b19b8644fcd7d821fc8e8aadd66dccf72cf4f12e9f95f42e413d9311f9db7f8f",
+  "bytes": 71316,
   "original_zip_sha256": {
-    "seven-window-skins.zip": "2cc4ee9b411dc24baf4e27ed0f7c4de90a26327eae9b29681629e59a5e60012a",
-    "100-free-rpg-maker-icons.zip": "10ac79a10c9839d3c10c36c15771e6c42992cd2fa39ff948afa2f0e00173a558"
+    "seven-window-skins.zip": "b9bd905953e66645f610f14d98a40fb2c6b6a6de54b293473ea5ff1ada79454a",
+    "100-free-rpg-maker-icons.zip": "288594dd8fd18f88f52d99963248133dfa0c9747299123853abe90096d0f7db8"
   },
   "preview": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Seven-Windows-MV.mp4",
   "images": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/media.json",

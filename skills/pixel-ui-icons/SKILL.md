@@ -37,7 +37,7 @@ Prefer the free edition. Use `--owned path/to/pack.zip` only for a local archive
 
 If the user wants to check additional packs, `--show-packs` includes matching paid filenames and store links with campaign tags. A `separate` result has no exportable file in the current selection. Report only relevant options and check current prices before quoting them. The tool never opens a store, transmits a query or buys anything.
 
-The free icons allow commercial use inside finished games, apps and videos without credit. Reselling or redistributing the assets as asset packs or templates is excluded. Keep the original notices. Use the included pack license for files from owned editions.
+The free icons are under CC BY 4.0. They can be used, changed and shared, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0", https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker. Keep the original notices. Use the included pack license for files from owned editions.
 
 Before buying, run python scripts/check.py --theme sail compass whale parrot from the picker folder. Read each slot, release and export command. Use theme/name for ambiguous choices. The command assumes the named ZIPs are in this folder and wharf is new. assets/bar-releases.json contains the same lookup data.
 

@@ -10,7 +10,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [**全100アイコンをダウンロード · ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [既存のゲームに追加する](ICONSET.ja.md) · [10秒プレビューを見る](#island-haul)
 
-アイコンをタップすると元の PNG が開くので、そのまま保存してください。番号は無料シート上の ID です。クレジット表記なしで編集や商用ゲームへの組み込みが可能です。アセットとしての再配布は禁止です。
+アイコンをタップすると元の PNG が開くので、そのまま保存してください。番号は無料シート上の ID です。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 テーマを選び、ブラウザで無料アイコン6個を編集してから、ホットバーを Godot 4.3+ シーンとしてダウンロードできます。
 

@@ -8,7 +8,7 @@
 
 [![ชมเมนูคลังสินค้าที่ใช้งานได้จริง 4 แบบ พร้อมไอคอน กรอบ และมาสคอตที่แตกต่างกัน](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-คลิกที่รูปภาพใดก็ได้เพื่อเปิดไฟล์ PNG ต้นฉบับแล้วบันทึก ไฟล์ ZIP ฟรีแต่ละชุดมีใบอนุญาตแนบมาด้วย คุณสามารถแก้ไขงานศิลปะนี้และนำไปใช้ในเกมเชิงพาณิชย์ได้โดยไม่ต้องให้เครดิต ห้ามนำไปแจกจ่ายต่อในฐานะแอสเซ็ต
+คลิกที่รูปภาพใดก็ได้เพื่อเปิดไฟล์ PNG ต้นฉบับแล้วบันทึก ไฟล์ ZIP ฟรีแต่ละชุดมีใบอนุญาตแนบมาด้วย The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 [กล่องข้อความ](#dialogue-boxes) · [กรอบ nine-slice](#nine-slice-frames) · [ปุ่มควบคุมและเคอร์เซอร์](#controls-and-cursors) · [สกินหน้าต่าง](#window-skins) · [ไอคอนเพิ่มอีก 100 ชิ้น](ICONS.th.md)
 

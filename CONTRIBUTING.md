@@ -4,13 +4,13 @@ Thank you for wanting to help. Small, finished changes are the easiest to accept
 
 ## What the licence means for you
 
-The files under `samples/` are free to use and change inside finished games, apps and videos, including commercial ones. They may not be sold, given away or uploaded again as assets, changed or unchanged. The full text is in [LICENSE.md](LICENSE.md).
+The free samples under `samples/` are licensed under [CC BY 4.0](LICENSE.md), except their `previews/` folders and the bundled fonts. You can use, change and share the files, also in your own asset pack, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
-- A GitHub fork made to prepare a pull request is fine.
-- A fork or another repository published as its own asset pack with our files in it is not.
-- An extended or recoloured version of our samples belongs in a pull request here.
+- A fork is fine, and so is another repository with our sample files in it, if the credit stands beside them.
+- The files of our paid packs are not in this repository and keep their own terms.
+- An extended or recoloured version of our samples is welcome as a pull request here.
 
-[GitHub's terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#6-contributions-under-repository-license) apply: what you add is licensed on the same terms as the repository. Those terms do not allow resale as assets, so art you contribute stays in the free set. We would have to ask you separately before using it in a paid pack.
+[GitHub's terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#6-contributions-under-repository-license) apply: what you add to the samples is licensed on the same terms, CC BY 4.0, and we name you as you ask. CC BY 4.0 also allows sale, by us and by everyone else.
 
 ## What we can take
 
