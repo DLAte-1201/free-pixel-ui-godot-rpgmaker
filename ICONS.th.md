@@ -10,7 +10,7 @@
 
 [**ดาวน์โหลดไอคอนทั้ง 100 ชิ้น · ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [เพิ่มลงในเกมที่มีอยู่แล้ว](ICONSET.th.md) · [ชมตัวอย่าง 10 วินาที](#island-haul)
 
-แตะที่ไอคอนเพื่อเปิดไฟล์ PNG ต้นฉบับแล้วบันทึก ตัวเลขคือ ID บนแผ่นฟรี The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+แตะที่ไอคอนเพื่อเปิดไฟล์ PNG ต้นฉบับแล้วบันทึก ตัวเลขคือ ID บนแผ่นฟรี รูปภาพที่ไม่มีค่าใช้จ่ายอยู่ภายใต้เงื่อนไข [CC BY 4.0](LICENSE.md). คุณสามารถนำไปใช้ ดัดแปลง และเผยแพร่ต่อ รวมถึงเพื่อการค้าได้ โดยต้องระบุเครดิตดังนี้: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"
 
 เลือกธีม แก้ไขไอคอนฟรี 6 ชิ้นในเบราว์เซอร์ของคุณ แล้วดาวน์โหลดฮอตบาร์เป็นซีน Godot 4.3+
 

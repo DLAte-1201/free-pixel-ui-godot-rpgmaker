@@ -8,7 +8,7 @@ Los precios de invierno en itch.io finalizan el 5 de enero de 2027 a las 15:00 U
 
 [![Mira cuatro menús de inventario funcionando con diferentes iconos, marcos y mascotas](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-Haz clic en cualquier imagen para abrir su PNG original y guárdalo. Cada ZIP gratuito incluye la licencia. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+Haz clic en cualquier imagen para abrir su PNG original y guárdalo. Cada ZIP gratuito incluye la licencia. El arte gratuito está bajo [CC BY 4.0](LICENSE.md). Úselo, modifíquelo y compártalo, también comercialmente, con este crédito: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 [Cuadros de diálogo](#dialogue-boxes) · [Marcos nine-slice](#nine-slice-frames) · [Controles y cursores](#controls-and-cursors) · [Skins de ventana](#window-skins) · [100 iconos más](ICONS.es.md)
 

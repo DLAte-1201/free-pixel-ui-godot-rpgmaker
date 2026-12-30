@@ -47,7 +47,7 @@ Jede kostenlose Demo in der Tabelle enthält einen Window-Skin, vier Mascot-Fram
 
 [**Wähle ein einzelnes Icon aus allen 100**](ICONS.de.md) · [Druckbare ID-Übersicht](pixel-icon-guide.pdf) · [Island Haul ansehen](ICONS.de.md#island-haul)
 
-**[Wähle ein Dialogfeld, Namensschild, Button oder Cursor nach Bild aus](PARTS.de.md)** und speichere das originale PNG. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". [Ordner durchsuchen](samples).
+**[Wähle ein Dialogfeld, Namensschild, Button oder Cursor nach Bild aus](PARTS.de.md)** und speichere das originale PNG. Die kostenlosen Bilder stehen unter [CC BY 4.0](LICENSE.md). Sie dürfen diese nutzen, verändern und teilen, auch kommerziell, mit diesem Credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". [Ordner durchsuchen](samples).
 
 **Streamst du dein Spiel?** [Wähle ein kostenloses OBS-Overlay oder Twitch- und Discord-Emotes nach Größe aus](STREAM.de.md) · [Alle 14 PNGs in einer ZIP](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/stream/pixel-stream-starter.zip) · [BOOTH-Preise in Yen](BOOTH.de.md)
 
@@ -145,7 +145,7 @@ Falls der Download der Release fehlschlägt, verwende die identische [Godot demo
 
 [Alle zehn Original-ZIPs](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.0.0) · [Maschinenlesbarer Katalog](catalog.json) · [Produkt-API](https://agents.reseorch-ai.com/api/products)
 
-Jedes Sample hat seine eigene Lizenz. Du kannst die Dateien modifizieren und sie in fertigen Spielen, Apps und Videos verwenden. The free art, except the `previews/` folders, is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Die enthaltenen Galmuri-Fonts unterliegen der eigenen SIL Open Font License 1.1.
+Jedes Sample hat seine eigene Lizenz. Du kannst die Dateien modifizieren und sie in fertigen Spielen, Apps und Videos verwenden. Die kostenlosen Bilder, ausgenommen die `previews/` Ordner, stehen unter [CC BY 4.0](LICENSE.md). Sie dürfen diese nutzen, verändern und teilen, auch kommerziell, mit diesem Credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Die enthaltenen Galmuri-Fonts unterliegen der eigenen SIL Open Font License 1.1.
 
 Der Katalog enthält Informationen zur Engine-Kompatibilität, Direkt-Downloads, SHA-256-Prüfsummen, den Lizenztext, Installationspfade und Store-Links.
 

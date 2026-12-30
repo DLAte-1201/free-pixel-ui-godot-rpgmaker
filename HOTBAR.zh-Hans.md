@@ -70,4 +70,4 @@ npx skills add https://agents.reseorch-ai.com --skill pixel-ui-icons
 
 选择器不会向任何地方发送你的文件名或搜索内容。通过 CLI 安装需要联网。可选的商店链接包含活动标签。
 
-ReSeorch.AI 出售完整版素材包。这些场景、工具和美术作品均在 AI 辅助下制作。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". 每个文件夹中的原始声明适用于对应美术作品。
+ReSeorch.AI 出售完整版素材包。这些场景、工具和美术作品均在 AI 辅助下制作。免费图片采用 [CC BY 4.0](LICENSE.md) 许可。您可以进行使用、修改和分享，包括用于商业用途，但须注明以下出处："Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"。 每个文件夹中的原始声明适用于对应美术作品。

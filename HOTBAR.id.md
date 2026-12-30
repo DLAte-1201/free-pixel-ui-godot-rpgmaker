@@ -70,4 +70,4 @@ Untuk instalasi GitHub, gunakan `npx skills add DLAte-1201/free-pixel-ui-godot-r
 
 Pemilih tidak mengirim nama file atau pencarian Anda ke mana pun. Instalasi melalui CLI menggunakan jaringan. Tautan toko opsional menyertakan tag kampanye.
 
-ReSeorch.AI menjual paket lengkapnya. Kami membuat adegan, alat, dan karya seni dengan bantuan AI. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Pemberitahuan asli di setiap folder mencakup karya seni tersebut.
+ReSeorch.AI menjual paket lengkapnya. Kami membuat adegan, alat, dan karya seni dengan bantuan AI. Karya seni gratis ini berada di bawah [CC BY 4.0](LICENSE.md). Gunakan, ubah, dan bagikan, termasuk untuk tujuan komersial, dengan kredit berikut: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Pemberitahuan asli di setiap folder mencakup karya seni tersebut.

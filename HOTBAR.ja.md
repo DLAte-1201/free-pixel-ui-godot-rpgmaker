@@ -70,4 +70,4 @@ GitHubからインストールする場合は、`npx skills add DLAte-1201/free-
 
 ピッカーはファイル名や検索語を外部に送信しません。CLIによるインストールではネットワークを使用します。オプションのストアリンクにはキャンペーンタグが含まれます。
 
-ReSeorch.AIは完全版パックを販売しています。シーン、ツール、アートワークはAIの支援を受けて制作しました。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". 各フォルダ内の元の通知がアートワークに適用されます。
+ReSeorch.AIは完全版パックを販売しています。シーン、ツール、アートワークはAIの支援を受けて制作しました。無料のアートは[CC BY 4.0](LICENSE.md)の下で提供されています。商用利用を含め、改変や共有が可能です。利用の際は、以下のクレジットを表示してください："Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"。 各フォルダ内の元の通知がアートワークに適用されます。

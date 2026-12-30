@@ -10,7 +10,7 @@
 
 [**Unduh semua 100 ikon dalam satu ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [Tujuh skin jendela gratis](RPG-MAKER.id.md) · [Lihat semua sampel](README.md)
 
-ZIP ini berisi `IconSet.png`, indeks CSV, dan lisensi untuk delapan sampel gratis. Slot pertama kosong. ID 1–100 masing-masing berisi ikon berbeda. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+ZIP ini berisi `IconSet.png`, indeks CSV, dan lisensi untuk delapan sampel gratis. Slot pertama kosong. ID 1–100 masing-masing berisi ikon berbeda. Karya seni gratis ini berada di bawah [CC BY 4.0](LICENSE.md). Gunakan, ubah, dan bagikan, termasuk untuk tujuan komersial, dengan kredit berikut: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 ## Temukan satu gambar
 

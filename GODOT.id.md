@@ -30,7 +30,7 @@ Untuk tiga palet warna tambahan, lihat [Retro Pixel UI](https://dlate-1201.itch.
 
 Salin `addons/retro_pixel_ui_free` ke folder `addons` proyek Anda. Atur **Theme** pada Control induk ke `amber.tres` dan **Texture Filter** ke **Nearest**. Button, CheckBox, dan Label akan mewarisi tema tersebut. Gunakan latar belakang gelap.
 
-Proyek gratis ini mencakup Galmuri11, 16 ikon, dan dua kursor. [Penggunaan game komersial diizinkan](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt). Sertakan [lisensi font](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) bersama font tersebut. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+Proyek gratis ini mencakup Galmuri11, 16 ikon, dan dua kursor. [Penggunaan game komersial diizinkan](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt). Sertakan [lisensi font](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) bersama font tersebut. Karya seni gratis ini berada di bawah [CC BY 4.0](LICENSE.md). Gunakan, ubah, dan bagikan, termasuk untuk tujuan komersial, dengan kredit berikut: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
 Kami merekam klik berbasis skrip di Godot 4.7.2. Unduhan ini tidak memerlukan skrip atau plugin. [Cara kami menggunakan AI untuk membuat pack ini](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/README.txt)
 

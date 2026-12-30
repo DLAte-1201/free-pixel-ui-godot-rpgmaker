@@ -10,7 +10,7 @@
 
 [**ดาวน์โหลดไอคอนทั้งหมด 100 ชิ้นในไฟล์ ZIP เดียว ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [เจ็ดสกินหน้าต่างฟรี](RPG-MAKER.th.md) · [ดูตัวอย่างทั้งหมด](README.md)
 
-ในไฟล์ ZIP ประกอบด้วย `IconSet.png` ดัชนี CSV และใบอนุญาตสำหรับตัวอย่างฟรีทั้งแปดชุด ช่องแรกเว้นว่างไว้ ID 1–100 แต่ละช่องมีไอคอนที่แตกต่างกัน The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+ในไฟล์ ZIP ประกอบด้วย `IconSet.png` ดัชนี CSV และใบอนุญาตสำหรับตัวอย่างฟรีทั้งแปดชุด ช่องแรกเว้นว่างไว้ ID 1–100 แต่ละช่องมีไอคอนที่แตกต่างกัน รูปภาพที่ไม่มีค่าใช้จ่ายอยู่ภายใต้เงื่อนไข [CC BY 4.0](LICENSE.md). คุณสามารถนำไปใช้ ดัดแปลง และเผยแพร่ต่อ รวมถึงเพื่อการค้าได้ โดยต้องระบุเครดิตดังนี้: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"
 
 ## ค้นหารูปภาพเดี่ยว
 

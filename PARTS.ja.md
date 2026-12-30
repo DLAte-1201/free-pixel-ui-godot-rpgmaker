@@ -8,7 +8,7 @@ itch.io のウィンター価格は 2027年1月5日 15:00 UTC に終了します
 
 [![異なるアイコン、フレーム、マスコットを使った4つの動作するインベントリメニューを見る](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-各画像をクリックすると元の PNG が開くので、そのまま保存してください。各無料 ZIP にライセンスが同梱されています。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+各画像をクリックすると元の PNG が開くので、そのまま保存してください。各無料 ZIP にライセンスが同梱されています。無料のアートは[CC BY 4.0](LICENSE.md)の下で提供されています。商用利用を含め、改変や共有が可能です。利用の際は、以下のクレジットを表示してください："Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"。
 
 [ダイアログボックス](#dialogue-boxes) · [ナインスライスフレーム](#nine-slice-frames) · [コントロールとカーソル](#controls-and-cursors) · [ウィンドウスキン](#window-skins) · [さらに100個のアイコン](ICONS.ja.md)
 

@@ -10,7 +10,7 @@
 
 [**打包下载全部 100 个图标 ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [七款免费窗口皮肤](RPG-MAKER.zh-Hans.md) · [浏览全部示例](README.zh-Hans.md)
 
-ZIP 内含 `IconSet.png`、CSV 索引以及八个免费示例的许可证。第一个格子为空，ID 1–100 各对应一个不同图标。The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+ZIP 内含 `IconSet.png`、CSV 索引以及八个免费示例的许可证。第一个格子为空，ID 1–100 各对应一个不同图标。免费图片采用 [CC BY 4.0](LICENSE.md) 许可。您可以进行使用、修改和分享，包括用于商业用途，但须注明以下出处："Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"。
 
 ## 查找单个图标
 

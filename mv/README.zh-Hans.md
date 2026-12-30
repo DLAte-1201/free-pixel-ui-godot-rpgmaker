@@ -88,6 +88,6 @@ Pasar Malam 是免费的。[查看 [Indonesia pack ($3.00 winter)](https://dlate
 
 Chart 是免费的。Brass、Storm 和 Tropic 使用标准的 MV 渲染器。[在同一个背包界面中对比 Brass、Storm 和 Tropic](../RPG-MAKER.md#age-of-sail)。[itch.io 上的 Age of Sail 资源包](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)在冬季促销期间包含全部四款配色，价格为 $3.00（原价 $6）。如果您拥有 World Pixel UI，请在 Part 2 中查找文件 07。您已经拥有该资源。
 
-The free art is under [CC BY 4.0](../LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". 每个文件夹中都包含其授权许可。有关代码条款，请参阅 [plugin header](HardcoalWindowFit.js)。
+免费图片采用 [CC BY 4.0](../LICENSE.md) 许可。您可以进行使用、修改和分享，包括用于商业用途，但须注明以下出处："Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"。 每个文件夹中都包含其授权许可。有关代码条款，请参阅 [plugin header](HardcoalWindowFit.js)。
 
 [资源包内容与校验码](kit.json) · [素材详情](media.json)

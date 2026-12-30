@@ -70,4 +70,4 @@ npx skills add https://agents.reseorch-ai.com --skill pixel-ui-icons
 
 ตัวเลือกจะไม่ส่งชื่อไฟล์หรือคำค้นหาของคุณออกไปที่ใด การติดตั้งผ่าน CLI จะใช้เครือข่าย ลิงก์ร้านค้าเสริมจะแนบแท็กแคมเปญไว้ด้วย
 
-ReSeorch.AI เป็นผู้จำหน่ายแพ็กเต็ม เราสร้างฉาก เครื่องมือ และงานศิลปะโดยมี AI ช่วยเหลือ The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". ประกาศต้นฉบับในแต่ละโฟลเดอร์ครอบคลุมถึงงานศิลปะนั้น
+ReSeorch.AI เป็นผู้จำหน่ายแพ็กเต็ม เราสร้างฉาก เครื่องมือ และงานศิลปะโดยมี AI ช่วยเหลือ รูปภาพที่ไม่มีค่าใช้จ่ายอยู่ภายใต้เงื่อนไข [CC BY 4.0](LICENSE.md). คุณสามารถนำไปใช้ ดัดแปลง และเผยแพร่ต่อ รวมถึงเพื่อการค้าได้ โดยต้องระบุเครดิตดังนี้: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0" ประกาศต้นฉบับในแต่ละโฟลเดอร์ครอบคลุมถึงงานศิลปะนั้น

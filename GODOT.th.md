@@ -30,7 +30,7 @@
 
 คัดลอก `addons/retro_pixel_ui_free` ไปไว้ในโฟลเดอร์ `addons` ของโปรเจกต์คุณ ตั้งค่า **Theme** ของ Control ตัวหลักเป็น `amber.tres` และตั้งค่า **Texture Filter** เป็น **Nearest** โดย Button, CheckBox และ Label จะใช้ธีมตามตัวหลักโดยอัตโนมัติ แนะนำให้ใช้พื้นหลังสีเข้ม
 
-โปรเจกต์เวอร์ชันฟรีประกอบด้วย Galmuri11, ไอคอน 16 แบบ และเคอร์เซอร์ 2 แบบ [อนุญาตให้ใช้ในเกมเชิงพาณิชย์ได้](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt) โปรดเก็บ [ใบอนุญาตฟอนต์](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) ไว้คู่กับฟอนต์ The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
+โปรเจกต์เวอร์ชันฟรีประกอบด้วย Galmuri11, ไอคอน 16 แบบ และเคอร์เซอร์ 2 แบบ [อนุญาตให้ใช้ในเกมเชิงพาณิชย์ได้](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt) โปรดเก็บ [ใบอนุญาตฟอนต์](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/fonts/OFL.txt) ไว้คู่กับฟอนต์ รูปภาพที่ไม่มีค่าใช้จ่ายอยู่ภายใต้เงื่อนไข [CC BY 4.0](LICENSE.md). คุณสามารถนำไปใช้ ดัดแปลง และเผยแพร่ต่อ รวมถึงเพื่อการค้าได้ โดยต้องระบุเครดิตดังนี้: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0"
 
 เราบันทึกการคลิกผ่านสคริปต์ใน Godot 4.7.2 ไฟล์ที่ดาวน์โหลดไม่ต้องใช้สคริปต์หรือปลั๊กอินใดๆ [วิธีที่เราใช้ AI ในการสร้างแพ็กนี้](samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/README.txt)
 

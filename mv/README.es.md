@@ -88,6 +88,6 @@ Pasar Malam es gratuito. [Mira las ventanas Pantai, Rempah y Sawah](../RPG-MAKER
 
 Chart es gratuito. Brass, Storm y Tropic utilizan el renderizador estándar de MV. [Compara Brass, Storm y Tropic en el mismo inventario](../RPG-MAKER.md#age-of-sail). El [pack Age of Sail en itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=mv&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) incluye los cuatro por $3.00 durante la oferta de invierno (normalmente $6). Si ya tienes World Pixel UI, busca el archivo 07 en la Part 2. Ya lo tienes.
 
-The free art is under [CC BY 4.0](../LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Cada carpeta incluye su licencia. Consulta el [plugin header](HardcoalWindowFit.js) para los términos del código.
+El arte gratuito está bajo [CC BY 4.0](../LICENSE.md). Úselo, modifíquelo y compártalo, también comercialmente, con este crédito: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Cada carpeta incluye su licencia. Consulta el [plugin header](HardcoalWindowFit.js) para los términos del código.
 
 [Contenido del kit y checksum](kit.json) · [Detalles de las capturas](media.json)

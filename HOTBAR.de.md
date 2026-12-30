@@ -70,4 +70,4 @@ Für eine GitHub-Installation verwende `npx skills add DLAte-1201/free-pixel-ui-
 
 Der Picker sendet weder Dateinamen noch Suchbegriffe irgendwohin. Die Installation über die CLI nutzt das Netzwerk. Optionale Store-Links enthalten ein Kampagnen-Tag.
 
-ReSeorch.AI verkauft die Komplettpakete. Szenen, Tools und Grafiken wurden mit KI-Unterstützung erstellt. The free art is under [CC BY 4.0](LICENSE.md). Use it, change it and share it, also commercially, with this credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Die Originalhinweise in jedem Ordner gelten für die Grafiken.
+ReSeorch.AI verkauft die Komplettpakete. Szenen, Tools und Grafiken wurden mit KI-Unterstützung erstellt. Die kostenlosen Bilder stehen unter [CC BY 4.0](LICENSE.md). Sie dürfen diese nutzen, verändern und teilen, auch kommerziell, mit diesem Credit: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0". Die Originalhinweise in jedem Ordner gelten für die Grafiken.
