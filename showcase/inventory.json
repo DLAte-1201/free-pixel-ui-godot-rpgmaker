@@ -43,7 +43,7 @@
   "ai_assistance": "AI-assisted drawing scripts, layout and demo code. No image generation model.",
   "demo": {
     "url": "https://agents.reseorch-ai.com/downloads/world-pixel-ui-demo-godot4-mv-mz.zip",
-    "sha256": "8de909dc243f7cd2c9b06428c28390fbe2a02bfd2205b1389725bb7683366856",
+    "sha256": "535cddd97d34898a61cb052b141d39fd1da805976b4b3ee7fe4c2fa33546ecd3",
     "price_usd": 0,
     "godot": "Amber CRT",
     "rpg_maker_window_skins": 6,

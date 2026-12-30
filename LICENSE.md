@@ -23,6 +23,8 @@ CC BY 4.0 applies only to:
 - all window skins in `seven-window-skins.zip` and `Window-Fit-MV.zip`, where six
   skins are an earlier version than the one in `samples/`
 - the four `Hotbar.tscn` scenes and `project.godot` in `pixel-hotbars-godot.zip`
+- the same window skins, icons, Godot theme, demo scene and project in
+  [`world-pixel-ui-demo-godot4-mv-mz.zip`](https://agents.reseorch-ai.com/downloads/world-pixel-ui-demo-godot4-mv-mz.zip)
 
 Some sample pictures are enlarged or cut from files of a paid pack. Only the
 version that lies in the sample is under CC BY 4.0.
@@ -37,7 +39,8 @@ they are. The newest files are in
 ## Not under CC BY 4.0
 
 - `samples/*/previews/` and `previews/` in the Godot add-on, also inside the ZIPs.
-  These pictures show full-pack layouts and keep the terms below.
+  These pictures show full-pack layouts and keep the terms below. The pictures in
+  `Previews/` in the World Pixel UI demo ZIP keep the same terms.
 - The bundled Galmuri fonts and their `OFL.txt`, see Fonts. The Amber CRT theme and
   its demo project use Galmuri11, which keeps its own licence there. The four hotbar
   scenes contain no font and no other third-party file.
