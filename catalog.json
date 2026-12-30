@@ -137,7 +137,7 @@
         "engine": "RPG Maker MZ/MV",
         "archive_file": "china-festival-pixel-ui-free-sample/img/system/Window.png",
         "file_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png",
-        "sha256": "e17007882a3725cf7ea2eb3229693eae68f74752f98787f810f40cca1d8f6c8a",
+        "sha256": "94f610d07972ecc661f954802f3f8943ea38cdc701e861b54be456e8b4a44299",
         "target": "img/system/Window.png",
         "backup_existing": true,
         "plugin_required": false
@@ -172,7 +172,7 @@
         "engine": "RPG Maker MZ/MV",
         "archive_file": "wafu-teahouse-ui-free-sample/img/system/Window.png",
         "file_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/system/Window.png",
-        "sha256": "8e70a5e4d3b586c1b5b55a5cdd35cd5a6c57a55af3dfc836da0747439e95120b",
+        "sha256": "50c537bba36ee312b8ee0145a4a1bebfb6e6501024e386128ca321f1622072f9",
         "target": "img/system/Window.png",
         "backup_existing": true,
         "plugin_required": false
@@ -203,7 +203,7 @@
         "engine": "RPG Maker MZ/MV",
         "archive_file": "thai-night-market-ui-free-sample/img/system/Window.png",
         "file_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/system/Window.png",
-        "sha256": "efaa7de41b0e4c0646b490ae4f5e828982f1eba9419a92034ff4cf2c7d60f420",
+        "sha256": "6a82950db688e996be068339975e2f0d7a4bc6a92270b57f7ea58ec286efcd48",
         "target": "img/system/Window.png",
         "backup_existing": true,
         "plugin_required": false
@@ -234,7 +234,7 @@
         "engine": "RPG Maker MZ/MV",
         "archive_file": "indonesia-pasar-malam-ui-free-sample/img/system/Window.png",
         "file_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/system/Window.png",
-        "sha256": "acc577faf33873b9c22439f00110c68cc1e3cb34095f2ff93484db4e6232be3b",
+        "sha256": "c1c795badb2bea0fb01f06943a9f1bcaff64aa27ba52f2792cb99b7e09d54c6c",
         "target": "img/system/Window.png",
         "backup_existing": true,
         "plugin_required": false
@@ -265,7 +265,7 @@
         "engine": "RPG Maker MZ/MV",
         "archive_file": "age-of-sail-pixel-ui-free-sample/img/system/Window.png",
         "file_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png",
-        "sha256": "8bd828c8264f2de7d28eb03450f5f85b65da9544f20cb75d2ca1b0dd56028d47",
+        "sha256": "b1181ae272c9a636aed43a826e275b15f31a76ea680882cac8b82108aedd72b4",
         "target": "img/system/Window.png",
         "backup_existing": true,
         "plugin_required": false
@@ -296,7 +296,7 @@
         "engine": "RPG Maker MZ/MV",
         "archive_file": "dia-de-muertos-pixel-ui-free-sample/img/system/Window.png",
         "file_url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/system/Window.png",
-        "sha256": "4e9bbea19533c0d5269e1b0c23d131c68d8a4507142057ffcdf5c81c839d33d1",
+        "sha256": "82c291c096eae2c70900e60c3709059e9b065493e0174ac2a61a42a3c6dd0be3",
         "target": "img/system/Window.png",
         "backup_existing": true,
         "plugin_required": false
