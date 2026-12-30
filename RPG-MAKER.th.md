@@ -8,7 +8,7 @@
 
 [![ดูเมนูช่องเก็บของจริงทั้งสี่แบบพร้อมไอคอน กรอบ และมาสคอตที่แตกต่างกัน](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**ดาวน์โหลดเจ็ดสกินฟรี**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [กล่องข้อความและปุ่ม](PARTS.th.md) · [100 ไอคอนฟรี](ICONSET.th.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [ธีม Godot](GODOT.th.md) · [ตัวอย่างทั้งหมด](README.md)
+[**ดาวน์โหลดเจ็ดสกินฟรี**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [กล่องข้อความและปุ่ม](PARTS.th.md) · [100 ไอคอนฟรี](ICONSET.th.md) · [เปรียบเทียบราคา](README.md#compare-prices) · [ธีม Godot](GODOT.th.md) · [ตัวอย่างทั้งหมด](README.md)
 
 **[เลื่อนเปรียบเทียบระหว่าง MV มาตรฐานกับ Window Fit](https://reseorch-ai.com/window-fit/)** · [ติดตั้งปลั๊กอิน](mv/README.md) ชุดฟรีประกอบด้วยชีตทั้งเจ็ด ไอคอน 100 ชิ้น และปลั๊กอิน MV เสริม นอกจากนี้ยังมอบการตั้งค่ากระดาษดังที่แสดงด้านล่างให้แก่สกินฟรี Chart และ Sumi อีกด้วย
 
@@ -32,7 +32,7 @@ $9 บน itch.io
 
 ## Age of Sail
 
-[ZIP Chart ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP Chart ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · การตั้งค่ากระดาษ |
 |---|---|
@@ -64,7 +64,7 @@ $9 บน itch.io
 
 ## Wafu Teahouse
 
-[ZIP Sumi ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 บน BOOTH](https://booth.pm/ja/items/9376337)
+[ZIP Sumi ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 บน BOOTH](https://booth.pm/ja/items/9376337)
 
 | **Ai** | **Sakura** · การตั้งค่ากระดาษ |
 |:--|:--|
@@ -83,7 +83,7 @@ $9 บน itch.io
 
 ## China Festival
 
-[ZIP Jade ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[ZIP Jade ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 | **Ink Wash** · การตั้งค่ากระดาษ | **Jade** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) |
 |:--|:--|
@@ -102,7 +102,7 @@ $9 บน itch.io
 
 ## Indonesia Pasar Malam
 
-[ZIP Pasar Malam ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP Pasar Malam ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ฤดูหนาวบน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **สีข้อความเปลี่ยนตามพาเลต** จากตัวอย่างสี 32 ช่อง มี 15 สีที่เปลี่ยนไปและ 17 สีที่คงเดิม `Window.png` ฟรีของ Pasar Malam เหมือนกับไฟล์ในแพ็กเต็มทุกประการ [ลองใช้พาเลต Sawah](https://reseorch-ai.com/window-fit/colors/#sawah)
 
@@ -125,7 +125,7 @@ $9 บน itch.io
 
 ## Thai Night Market
 
-[ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [แพ็กเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
+[ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [แพ็กเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 ภาพจับหน้าจอทั้งสี่นี้ใช้ [Window Fit สำหรับ MV](mv/README.md) เลือก **Stock MV** เพื่อดูกรอบต้นฉบับแต่ละแบบโดยไม่ใช้ปลั๊กอิน ชุดฟรีรวมสกินหนึ่งในสี่แบบนี้ไว้
 
@@ -146,7 +146,7 @@ $9 บน itch.io
 
 ## Día de Muertos
 
-[ZIP Cempasúchil ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
+[ZIP Cempasúchil ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 ภาพจับหน้าจอทั้งสี่นี้ใช้ [Window Fit สำหรับ MV](mv/README.md) เลือก **Stock MV** เพื่อดูกรอบต้นฉบับแต่ละแบบโดยไม่ใช้ปลั๊กอิน ชุดฟรีรวมสกินหนึ่งในสี่แบบนี้ไว้
 
@@ -167,7 +167,7 @@ $9 บน itch.io
 
 ## Retro Window Skins
 
-[ZIP Green Terminal ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [แพ็กเต็ม · USD 3 บน Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 บน BOOTH](https://booth.pm/ja/items/9376210)
+[ZIP Green Terminal ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [แพ็กเต็ม · USD 3 บน Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 บน BOOTH](https://booth.pm/ja/items/9376210)
 
 | **Amber CRT** | **Fantasy** |
 |:--|:--|

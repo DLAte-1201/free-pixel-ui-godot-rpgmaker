@@ -2,9 +2,9 @@
 
 [English](HOTBAR.md) · [Deutsch](HOTBAR.de.md) · [Español](HOTBAR.es.md) · Bahasa Indonesia · [日本語](HOTBAR.ja.md) · [Português (Brasil)](HOTBAR.pt-BR.md) · [ไทย](HOTBAR.th.md) · [简体中文](HOTBAR.zh-Hans.md)
 
-[![Enam slot inventaris di Godot. Pilihan berpindah melintasi perbekalan kapal, pasar malam Thailand, kedai teh Jepang, dan menu retro.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
+[![Enam slot inventaris di Godot. Pilihan berpindah melintasi perbekalan kapal, pasar malam Thailand, kedai teh Jepang, dan menu retro.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)
 
-**[Unduh empat adegan Godot](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Edit bar secara online](https://agents.reseorch-ai.com/pixel-hotbar) · [Pemilih offline](#make-your-own-bar) · [Lihat semua 100](ICONS.id.md)
+**[Unduh empat adegan Godot](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)** · [Edit bar secara online](https://agents.reseorch-ai.com/pixel-hotbar) · [Pemilih offline](#make-your-own-bar) · [Lihat semua 100](ICONS.id.md)
 
 Ekstrak proyek, impor `project.godot`, lalu tekan **F5**. Klik slot, berpindah dengan tombol panah, lalu tekan Space atau Enter. Bingkai emas menandai pilihan Anda. Game Anda yang menentukan fungsi item yang dipilih.
 
@@ -27,7 +27,7 @@ Proyek contoh ini berjalan tanpa plugin atau skrip. Kami merekam 24 pilihan di G
 
 [Buat hotbar di browser Anda](https://agents.reseorch-ai.com/pixel-hotbar). Pilih slot, ketuk ikon, lalu ekspor ZIP. Salin folder PixelHotbar ke dalam proyek Godot 4.3+ Anda. Folder tersebut berisi adegan, PNG yang Anda pilih, dan lisensinya. Browser membuat file langsung di perangkat Anda. Tidak perlu masuk atau mengunggah.
 
-**[Dapatkan pemilih offline](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)** beserta 100 PNG gratis asli dan lisensinya. Ekstrak, buka folder `pixel-ui-icons`, lalu jalankan perintah ini dengan Python 3.10 atau lebih baru. Tidak perlu paket Python, akun game, atau layanan online.
+**[Dapatkan pemilih offline](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-ui-icons.zip)** beserta 100 PNG gratis asli dan lisensinya. Ekstrak, buka folder `pixel-ui-icons`, lalu jalankan perintah ini dengan Python 3.10 atau lebih baru. Tidak perlu paket Python, akun game, atau layanan online.
 
 ```sh
 python scripts/pick.py --list

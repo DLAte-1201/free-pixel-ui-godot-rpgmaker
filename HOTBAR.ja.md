@@ -2,9 +2,9 @@
 
 [English](HOTBAR.md) · [Deutsch](HOTBAR.de.md) · [Español](HOTBAR.es.md) · [Bahasa Indonesia](HOTBAR.id.md) · 日本語 · [Português (Brasil)](HOTBAR.pt-BR.md) · [ไทย](HOTBAR.th.md) · [简体中文](HOTBAR.zh-Hans.md)
 
-[![Godot上の6つのインベントリスロット。船の物資、タイのナイトマーケット、日本の茶屋、レトロメニューの順に選択が移動します。](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
+[![Godot上の6つのインベントリスロット。船の物資、タイのナイトマーケット、日本の茶屋、レトロメニューの順に選択が移動します。](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)
 
-**[4つのGodotシーンをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [オンラインでバーを編集](https://agents.reseorch-ai.com/pixel-hotbar) · [オフラインピッカー](#make-your-own-bar) · [全100種類を一覧](ICONS.ja.md)
+**[4つのGodotシーンをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)** · [オンラインでバーを編集](https://agents.reseorch-ai.com/pixel-hotbar) · [オフラインピッカー](#make-your-own-bar) · [全100種類を一覧](ICONS.ja.md)
 
 プロジェクトを解凍し、`project.godot`をインポートして**F5**を押します。スロットをクリックするか矢印キーで移動し、SpaceまたはEnterを押します。金色の枠が選択位置を示します。選択したアイテムの処理はゲーム側で定義できます。
 
@@ -27,7 +27,7 @@
 
 [ブラウザでホットバーを作成](https://agents.reseorch-ai.com/pixel-hotbar)。スロットを選んでアイコンをタップし、ZIPとしてエクスポートします。PixelHotbarフォルダをGodot 4.3+のプロジェクトにコピーしてください。シーン、選んだPNG、ライセンスが同梱されています。ファイルはお使いの端末上で生成されるため、サインインやアップロードは不要です。
 
-**[オフラインピッカーを入手](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)**すると、100個のオリジナル無料PNGとライセンスが付属します。解凍して`pixel-ui-icons`フォルダを開き、Python 3.10以降で以下のコマンドを実行します。追加のPythonパッケージ、ゲームアカウント、オンラインサービスは不要です。
+**[オフラインピッカーを入手](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-ui-icons.zip)**すると、100個のオリジナル無料PNGとライセンスが付属します。解凍して`pixel-ui-icons`フォルダを開き、Python 3.10以降で以下のコマンドを実行します。追加のPythonパッケージ、ゲームアカウント、オンラインサービスは不要です。
 
 ```sh
 python scripts/pick.py --list

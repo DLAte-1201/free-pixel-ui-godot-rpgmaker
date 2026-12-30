@@ -8,7 +8,7 @@
 
 ![ปุ่มใน Godot เปลี่ยนสถานะเมื่อ hover และกด ส่วน checkbox สำหรับ Music และ Subtitles สามารถเปิด-ปิดได้](previews/runtime/amber-controls.gif)
 
-[**ดาวน์โหลด ZIP ฟรี**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [ซอร์สโค้ด](samples/retro-pixel-ui-godot) · [ภาพนิ่ง](previews/runtime/amber.png)
+[**ดาวน์โหลด ZIP ฟรี**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/amber-godot-project.zip) · [ซอร์สโค้ด](samples/retro-pixel-ui-godot) · [ภาพนิ่ง](previews/runtime/amber.png)
 
 แตกไฟล์แล้วนำเข้า `project.godot` ใน Godot 4.3+ จากนั้นกด **F5** ลองติ๊กเลือก **Subtitles** ในเมนูตัวอย่าง
 
@@ -52,7 +52,7 @@
 
 ## Retro Pixel UI
 
-[Amber demo ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Full pack · $3.00 ราคาช่วง winter บน itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
+[Amber demo ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/amber-godot-project.zip) · [Full pack · $3.00 ราคาช่วง winter บน itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 ติดตั้งไว้ที่ `res://retro_ui/`
 
@@ -76,7 +76,7 @@
 
 ## Age of Sail
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 ติดตั้งไว้ที่ `res://sail_ui/`
 
@@ -90,7 +90,7 @@
 
 ## เทศกาลอินเดีย
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 winter บน itch.io](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/india-festival-pixel-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 winter บน itch.io](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui)
 
 ติดตั้งไว้ที่ `res://india_ui/`
 
@@ -104,7 +104,7 @@
 
 ## เทศกาลจีน
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [ชุดเต็ม · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [ชุดเต็ม · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 ติดตั้งไว้ที่ `res://china_ui/`
 
@@ -118,7 +118,7 @@
 
 ## Wafu Teahouse
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 บน BOOTH](https://booth.pm/ja/items/9376337)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [Full pack · $3.00 ช่วง winter บน itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 บน BOOTH](https://booth.pm/ja/items/9376337)
 
 ติดตั้งไว้ที่ `res://wafu_ui/`
 
@@ -132,7 +132,7 @@
 
 ## ตลาดกลางคืนไทย
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [ชุดเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [ชุดเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 ติดตั้งไว้ที่ `res://thai_ui/`
 
@@ -152,7 +152,7 @@
 
 สร้างขึ้นใน Godot โดยใช้ Art และ Theme จากแพ็กแบบเสียเงิน (ผู้ใช้ต้องเขียนระบบร้านค้าเอง)
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ช่วง Winter บน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [แพ็กเต็ม · $3.00 ช่วง Winter บน itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 ติดตั้งไว้ที่ `res://indo_ui/`
 
@@ -166,7 +166,7 @@
 
 ## Día de Muertos
 
-[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ชุดเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
+[ตัวอย่าง PNG ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ชุดเต็ม · $6 บน Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 ติดตั้งไว้ที่ `res://muertos_ui/`
 

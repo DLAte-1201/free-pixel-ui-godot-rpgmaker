@@ -6,10 +6,10 @@
   "available": true,
   "canonical": "https://reseorch-ai.com/window-fit/",
   "press_page": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press",
-  "kit_version": "v1.4.0",
+  "kit_version": "v1.6.0",
   "free_kit": {
     "price_usd": 0,
-    "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip",
+    "download": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip",
     "sha256": "b19b8644fcd7d821fc8e8aadd66dccf72cf4f12e9f95f42e413d9311f9db7f8f",
     "bytes": 71316,
     "includes": {

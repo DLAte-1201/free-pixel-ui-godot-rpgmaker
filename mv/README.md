@@ -10,7 +10,7 @@ Winter prices on itch.io end January 5, 2027 at 15:00 UTC. Single packs return t
 
 Stock MV is on top. Window Fit is below. Both rows use the same PNG, window size and icons. Watch the orange lanterns as the menu opens.
 
-[**Get the free MV kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [Try four skins in your browser](https://reseorch-ai.com/window-fit/) · [Watch the six-second MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
+[**Get the free MV kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip) · [Try four skins in your browser](https://reseorch-ai.com/window-fit/) · [Watch the six-second MP4](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
 [Press kit with video, original screenshots and captions](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press#window-fit-for-rpg-maker-mv)
 
@@ -66,7 +66,7 @@ The parrot is icon 15 on the included sheet. We recorded this scene in the RPG M
 | [Chart](Chart-stock.png) and Sumi | [Opaque paper with dark ink and no text outline.](Chart-fit.png) |
 | Jade and Green Terminal | MV draws the original art as usual. |
 
-**Fit Ornaments** and **Paper Look** can be switched off independently. Both start on. Use the original sheets. Editing their opaque pixels can prevent recognition. Frames smaller than 72 pixels in either direction keep MV's default rendering. For narrow menus, Sawah omits the top pennant below 80 px. Rempah and Songkran keep the stock top edge below 76 px. The plugin is for MV only. [Download just the seven PNG skins for MV or MZ](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip).
+**Fit Ornaments** and **Paper Look** can be switched off independently. Both start on. Use the original sheets. Editing their opaque pixels can prevent recognition. Frames smaller than 72 pixels in either direction keep MV's default rendering. For narrow menus, Sawah omits the top pennant below 80 px. Rempah and Songkran keep the stock top edge below 76 px. The plugin is for MV only. [Download just the seven PNG skins for MV or MZ](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip).
 
 Run the game in MV playtest or from a web server. Opening a local HTML file can block pixel reads. The plugin compares fully opaque pixels, so changes to translucent pixels alone can still match. If another plugin sets a paper window's opacity to 255, switching skins can restore 192. Turn off Paper Look to let that plugin manage opacity.
 

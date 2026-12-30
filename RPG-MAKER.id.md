@@ -8,7 +8,7 @@ Harga Winter di itch.io berakhir pada 5 Januari 2027 pukul 15:00 UTC. Paket tung
 
 [![Tonton empat menu inventaris aktif dengan ikon, bingkai, dan maskot berbeda](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**Unduh tujuh skin gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Kotak dialog dan tombol](PARTS.id.md) · [100 ikon gratis](ICONSET.id.md) · [Bandingkan harga](README.md#compare-prices) · [Tema Godot](GODOT.id.md) · [Semua sampel](README.md)
+[**Unduh tujuh skin gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [Kotak dialog dan tombol](PARTS.id.md) · [100 ikon gratis](ICONSET.id.md) · [Bandingkan harga](README.md#compare-prices) · [Tema Godot](GODOT.id.md) · [Semua sampel](README.md)
 
 **[Geser perbandingan antara MV bawaan dan Window Fit](https://reseorch-ai.com/window-fit/)** · [Pasang plugin](mv/README.md). Paket gratis ini berisi tujuh lembar skin, 100 ikon, dan plugin MV opsional. Paket ini juga memberikan pengaturan kertas seperti di bawah ini pada skin gratis Chart dan Sumi.
 
@@ -32,7 +32,7 @@ Enam palet terang menggunakan **pengaturan kertas** khusus. [Bandingkan dengan o
 
 ## Age of Sail
 
-[ZIP Chart Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP Chart Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · pengaturan kertas |
 |:--|:--|
@@ -64,7 +64,7 @@ Eksklusif bundel · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/
 
 ## Wafu Teahouse
 
-[ZIP Sumi Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 di BOOTH](https://booth.pm/ja/items/9376337)
+[ZIP Sumi Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 di BOOTH](https://booth.pm/ja/items/9376337)
 
 | **Ai** | **Sakura** · pengaturan kertas |
 |:--|:--|
@@ -83,7 +83,7 @@ Eksklusif bundel · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/
 
 ## China Festival
 
-[ZIP Jade Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[ZIP Jade Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 | **Ink Wash** · pengaturan kertas | **Jade** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) |
 |:--|:--|
@@ -102,7 +102,7 @@ Eksklusif bundel · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.io/
 
 ## Indonesia Pasar Malam
 
-[ZIP Pasar Malam Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP Pasar Malam Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $3.00 musim dingin di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **Warna teks berubah mengikuti palet.** Dari 32 contoh warna, 15 bervariasi dan 17 tetap sama. `Window.png` Pasar Malam gratis identik dengan yang ada di paket lengkap. [Coba palet Sawah](https://reseorch-ai.com/window-fit/colors/#sawah).
 
@@ -125,7 +125,7 @@ Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pil
 
 ## Thai Night Market
 
-[ZIP Night Market Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
+[ZIP Night Market Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pilih **Stock MV** untuk melihat setiap bingkai asli tanpa plugin. Paket gratis menyertakan salah satu dari keempat skin ini.
 
@@ -146,7 +146,7 @@ Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pil
 
 ## Día de Muertos
 
-[ZIP Cempasúchil Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
+[ZIP Cempasúchil Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pilih **Stock MV** untuk melihat setiap bingkai asli tanpa plugin. Paket gratis menyertakan salah satu dari keempat skin ini.
 
@@ -167,7 +167,7 @@ Keempat tangkapan layar ini menggunakan [Window Fit untuk MV](mv/README.md). Pil
 
 ## Retro Window Skins
 
-[ZIP Green Terminal Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [Paket lengkap · USD 3 di Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 di BOOTH](https://booth.pm/ja/items/9376210)
+[ZIP Green Terminal Gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [Paket lengkap · USD 3 di Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 di BOOTH](https://booth.pm/ja/items/9376210)
 
 | **Amber CRT** | **Fantasy** |
 |:--|:--|

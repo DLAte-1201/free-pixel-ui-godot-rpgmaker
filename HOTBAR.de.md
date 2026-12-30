@@ -2,9 +2,9 @@
 
 [English](HOTBAR.md) · Deutsch · [Español](HOTBAR.es.md) · [Bahasa Indonesia](HOTBAR.id.md) · [日本語](HOTBAR.ja.md) · [Português (Brasil)](HOTBAR.pt-BR.md) · [ไทย](HOTBAR.th.md) · [简体中文](HOTBAR.zh-Hans.md)
 
-[![Sechs Inventar-Slots in Godot. Die Auswahl wandert über Schiffsvorräte, einen thailändischen Nachtmarkt, ein japanisches Teehaus und ein Retro-Menü.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
+[![Sechs Inventar-Slots in Godot. Die Auswahl wandert über Schiffsvorräte, einen thailändischen Nachtmarkt, ein japanisches Teehaus und ein Retro-Menü.](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)
 
-**[Die vier Godot-Szenen herunterladen](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [Leiste online bearbeiten](https://agents.reseorch-ai.com/pixel-hotbar) · [Offline-Auswahl](#make-your-own-bar) · [Alle 100 durchsuchen](ICONS.de.md)
+**[Die vier Godot-Szenen herunterladen](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)** · [Leiste online bearbeiten](https://agents.reseorch-ai.com/pixel-hotbar) · [Offline-Auswahl](#make-your-own-bar) · [Alle 100 durchsuchen](ICONS.de.md)
 
 Entpacke das Projekt, importiere `project.godot` und drücke **F5**. Klicke einen Slot an, bewege dich mit den Pfeiltasten und drücke Space oder Enter. Der goldene Rahmen markiert deine Auswahl. Dein Spiel entscheidet, was ein ausgewähltes Item bewirkt.
 
@@ -27,7 +27,7 @@ Das Beispielprojekt läuft ohne Plugins oder Skripte. Wir haben die 24 Auswahlen
 
 [Baue eine Hotbar direkt im Browser](https://agents.reseorch-ai.com/pixel-hotbar). Wähle einen Slot, tippe auf ein Icon und exportiere eine ZIP-Datei. Kopiere den Ordner PixelHotbar in dein Godot 4.3+-Projekt. Er enthält die Szene, die gewählten PNGs und deren Lizenzen. Der Browser erstellt die Datei auf deinem Gerät. Kein Login oder Upload nötig.
 
-**[Offline-Picker herunterladen](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)** mit den 100 kostenlosen Original-PNGs und ihren Lizenzen. Entpacke das Archiv, öffne den Ordner `pixel-ui-icons` und führe diese Befehle mit Python 3.10 oder neuer aus. Keine Python-Pakete, kein Spielkonto und kein Online-Dienst erforderlich.
+**[Offline-Picker herunterladen](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-ui-icons.zip)** mit den 100 kostenlosen Original-PNGs und ihren Lizenzen. Entpacke das Archiv, öffne den Ordner `pixel-ui-icons` und führe diese Befehle mit Python 3.10 oder neuer aus. Keine Python-Pakete, kein Spielkonto und kein Online-Dienst erforderlich.
 
 ```sh
 python scripts/pick.py --list

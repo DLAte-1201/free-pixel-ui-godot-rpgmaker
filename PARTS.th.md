@@ -27,7 +27,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ปุ่มปกติ Chart](samples/age-of-sail-pixel-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_normal.png) | [![ปุ่มชี้เมาส์ Chart](samples/age-of-sail-pixel-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_hover.png) | [![ปุ่มกด Chart](samples/age-of-sail-pixel-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_pressed.png) | [![ปุ่มปิดใช้งาน Chart](samples/age-of-sail-pixel-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_disabled.png) |
 
-[ZIP Chart ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
+[ZIP Chart ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Brass, Storm และ Tropic ด้วย [Age of Sail · $3.00 ช่วงฤดูหนาว](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([มีบน Gumroad ด้วย](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui))
 
@@ -41,7 +41,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ปุ่มปกติ Cempasúchil](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_normal.png) | [![ปุ่มชี้เมาส์ Cempasúchil](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_hover.png) | [![ปุ่มกด Cempasúchil](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_pressed.png) | [![ปุ่มปิดใช้งาน Cempasúchil](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_disabled.png) |
 
-[ZIP Cempasúchil ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
+[ZIP Cempasúchil ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Papel, Plata และ Vela ด้วย [Día de Muertos · $6 บน Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
@@ -55,7 +55,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ปุ่มปกติ Sumi](samples/wafu-teahouse-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_normal.png) | [![ปุ่มชี้เมาส์ Sumi](samples/wafu-teahouse-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_hover.png) | [![ปุ่มกด Sumi](samples/wafu-teahouse-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_pressed.png) | [![ปุ่มปิดใช้งาน Sumi](samples/wafu-teahouse-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_disabled.png) |
 
-[ZIP Sumi ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
+[ZIP Sumi ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Ai, Sakura และ Shu ด้วย [Wafu Teahouse · $3.00 ช่วงฤดูหนาว](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui)
 
@@ -69,7 +69,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ปุ่มปกติ Night Market](samples/thai-night-market-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_normal.png) | [![ปุ่มชี้เมาส์ Night Market](samples/thai-night-market-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_hover.png) | [![ปุ่มกด Night Market](samples/thai-night-market-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_pressed.png) | [![ปุ่มปิดใช้งาน Night Market](samples/thai-night-market-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_disabled.png) |
 
-[ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
+[ZIP Night Market ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Floating Market, Jasmine Leaf และ Songkran ด้วย [Thai Night Market · $6 บน Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
@@ -83,7 +83,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ปุ่มปกติ Pasar Malam](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_normal.png) | [![ปุ่มชี้เมาส์ Pasar Malam](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_hover.png) | [![ปุ่มกด Pasar Malam](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_pressed.png) | [![ปุ่มปิดใช้งาน Pasar Malam](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_disabled.png) |
 
-[ZIP Pasar Malam ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
+[ZIP Pasar Malam ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Pantai, Rempah และ Sawah ด้วย [Indonesia Pasar Malam · $3.00 ช่วงฤดูหนาว](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
@@ -105,7 +105,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ปุ่มปกติ Jade](samples/china-festival-pixel-ui/img/pictures/button_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_normal.png) | [![ปุ่มชี้เมาส์ Jade](samples/china-festival-pixel-ui/img/pictures/button_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_hover.png) | [![ปุ่มกด Jade](samples/china-festival-pixel-ui/img/pictures/button_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_pressed.png) | [![ปุ่มปิดใช้งาน Jade](samples/china-festival-pixel-ui/img/pictures/button_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_disabled.png) |
 
-[ZIP Jade ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
+[ZIP Jade ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Ink Wash, Lacquer และ Porcelain ด้วย [China Festival · $3.00 ช่วงฤดูหนาว](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
@@ -128,7 +128,7 @@
 | :-- | :-- | :-- | :-- |
 | [![ลูกศรซ้าย Amber CRT](samples/retro-pixel-ui/sprites/amber/ui/arrow_left.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_left.png) | [![ลูกศรขวา Amber CRT](samples/retro-pixel-ui/sprites/amber/ui/arrow_right.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_right.png) | [![ลูกศรขึ้น Amber CRT](samples/retro-pixel-ui/sprites/amber/ui/arrow_up.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_up.png) | [![ลูกศรลง Amber CRT](samples/retro-pixel-ui/sprites/amber/ui/arrow_down.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_down.png) |
 
-[ZIP Amber CRT ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
+[ZIP Amber CRT ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/retro-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Fantasy, Green Terminal และ Ice LCD ด้วย [Retro Pixel UI · $3.00 ช่วงฤดูหนาว](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
@@ -146,14 +146,14 @@
 | :-- | :-- | :-- | :-- |
 | [![ลูกศรซ้าย Diwali](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_left.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_left.png) | [![ลูกศรขวา Diwali](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_right.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_right.png) | [![ลูกศรขึ้น Diwali](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_up.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_up.png) | [![ลูกศรลง Diwali](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_down.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_down.png) |
 
-[ZIP Diwali ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
+[ZIP Diwali ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/india-festival-pixel-ui-free-sample.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
 เพิ่ม Ganesh Chaturthi, Holi และ Temple ด้วย [India Festival · $3.00 ช่วงฤดูหนาว](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui)
 
 <a id="window-skins"></a>
 ## สกินหน้าต่าง
 
-[รวมทั้ง 7 แผ่นในไฟล์ ZIP เดียว](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [เปรียบเทียบใน RPG Maker MV](RPG-MAKER.th.md)
+[รวมทั้ง 7 แผ่นในไฟล์ ZIP เดียว](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [เปรียบเทียบใน RPG Maker MV](RPG-MAKER.th.md)
 
 สำรองไฟล์ `img/system/Window.png` แทนที่ด้วยแผ่นขนาด 192 × 192 เพียง **1** แผ่น แล้วรีสตาร์ทการทดสอบเล่นใน MV หรือ MZ คงชื่อไฟล์และขนาดเดิมไว้ กล่องข้อความด้านบนเป็นไฟล์รูปภาพแยกต่างหาก
 
@@ -173,7 +173,7 @@
 | :-- |
 | [![สกินหน้าต่าง RPG Maker Green Terminal](samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png) |
 
-[ZIP Green Terminal ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt)
+[ZIP Green Terminal ฟรี](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [ใบอนุญาต](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt)
 
 เพิ่ม Amber CRT, Fantasy และ Ice LCD ด้วย [Retro Window Skins · $3](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)
 

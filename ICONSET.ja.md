@@ -4,7 +4,7 @@
 
 [<img src="previews/island-haul.gif" width="180" alt="A treasure chest opens on an island at sunset and fills an inventory with all 100 icons.">](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/Island-Haul-100-Icons.mp4)
 
-[無料ダウンロード（ZIP）](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip)
+[無料ダウンロード（ZIP）](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/100-free-rpg-maker-icons.zip)
 
 夜明け前、船灯に火を入れる。羅針盤の針が震えて止まり、帆船は静かに港を離れた。この先の航路を決めるのは、あなたのゲームです。
 

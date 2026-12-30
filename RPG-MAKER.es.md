@@ -8,7 +8,7 @@ Los precios de invierno en itch.io terminan el 5 de enero de 2027 a las 15:00 UT
 
 [![Mira cuatro menús de inventario funcionando con diferentes iconos, marcos y mascotas](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**Descarga siete skins gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Cuadros de diálogo y botones](PARTS.es.md) · [100 iconos gratis](ICONSET.es.md) · [Comparar precios](README.md#compare-prices) · [Temas para Godot](GODOT.md) · [Todas las muestras](README.es.md)
+[**Descarga siete skins gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [Cuadros de diálogo y botones](PARTS.es.md) · [100 iconos gratis](ICONSET.es.md) · [Comparar precios](README.md#compare-prices) · [Temas para Godot](GODOT.md) · [Todas las muestras](README.es.md)
 
 **[Desliza entre MV original y Window Fit](https://reseorch-ai.com/window-fit/)** · [Instala el plugin](mv/README.es.md). El kit gratuito incluye las siete hojas, 100 iconos y un plugin opcional para MV. También aplica los ajustes de papel mostrados abajo a las skins gratuitas Chart y Sumi.
 
@@ -32,7 +32,7 @@ Seis paletas claras usan **ajustes de papel** personalizados. [Compara con la op
 
 ## Age of Sail
 
-[ZIP gratuito de Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[ZIP gratuito de Chart](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · ajustes de papel |
 |:--|:--|
@@ -64,7 +64,7 @@ Exclusivo del lote · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.i
 
 ## Wafu Teahouse
 
-[ZIP gratuito de Sumi](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 en BOOTH](https://booth.pm/ja/items/9376337)
+[ZIP gratuito de Sumi](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 en BOOTH](https://booth.pm/ja/items/9376337)
 
 | **Ai** | **Sakura** · ajustes de papel |
 |:--|:--|
@@ -83,7 +83,7 @@ Exclusivo del lote · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.i
 
 ## China Festival
 
-[ZIP gratuito de Jade](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[ZIP gratuito de Jade](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 | **Ink Wash** · ajustes de papel | **Jade** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) |
 |:--|:--|
@@ -102,7 +102,7 @@ Exclusivo del lote · [World Pixel UI Bundle · USD 9](https://dlate-1201.itch.i
 
 ## Indonesia Pasar Malam
 
-[ZIP gratuito de Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[ZIP gratuito de Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paquete completo · $3.00 invierno en itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **Los colores del texto cambian con la paleta.** De las 32 muestras, 15 varían y 17 se mantienen iguales. El `Window.png` gratuito de Pasar Malam es idéntico al del paquete completo. [Prueba la paleta Sawah](https://reseorch-ai.com/window-fit/colors/#sawah).
 
@@ -125,7 +125,7 @@ Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **S
 
 ## Thai Night Market
 
-[ZIP gratuito de Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paquete completo · $6 en Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
+[ZIP gratuito de Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [Paquete completo · $6 en Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **Stock MV** para ver cada borde original sin el plugin. El kit gratuito incluye una de estas cuatro skins.
 
@@ -146,7 +146,7 @@ Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **S
 
 ## Día de Muertos
 
-[ZIP gratuito de Cempasúchil](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paquete completo · $6 en Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
+[ZIP gratuito de Cempasúchil](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paquete completo · $6 en Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **Stock MV** para ver cada borde original sin el plugin. El kit gratuito incluye una de estas cuatro skins.
 
@@ -167,7 +167,7 @@ Estas cuatro capturas usan [Window Fit para MV](mv/README.es.md). Selecciona **S
 
 ## Retro Window Skins
 
-[ZIP gratuito de Green Terminal](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [Paquete completo · USD 3 en Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 en BOOTH](https://booth.pm/ja/items/9376210)
+[ZIP gratuito de Green Terminal](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [Paquete completo · USD 3 en Gumroad](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [¥300 en BOOTH](https://booth.pm/ja/items/9376210)
 
 | **Amber CRT** | **Fantasy** |
 |:--|:--|

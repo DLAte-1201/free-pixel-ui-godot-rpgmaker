@@ -8,7 +8,7 @@ itch.io 上的冬季优惠价格将持续至 2027 年 1 月 5 日 15:00 UTC。�
 
 Stock MV 在上方。Window Fit 在下方。两行均使用相同的 PNG、窗口尺寸和图标。请观察菜单打开时橙色灯笼的变化。
 
-[**免费获取 MV 版本资源包**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [在浏览器中试用四种皮肤](https://reseorch-ai.com/window-fit/) · [观看 6 秒演示视频](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
+[**免费获取 MV 版本资源包**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip) · [在浏览器中试用四种皮肤](https://reseorch-ai.com/window-fit/) · [观看 6 秒演示视频](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
 [包含视频、原图截图及说明的媒体资料包](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press#window-fit-for-rpg-maker-mv)
 
@@ -64,7 +64,7 @@ Stock MV 在上方。Window Fit 在下方。两行均使用相同的 PNG、窗�
 | [Chart](Chart-stock.png) and Sumi | [使用深色墨水的半透明纸张，且无文字轮廓。](Chart-fit.png) |
 | Jade and Green Terminal | MV 会像往常一样绘制原始美术资源。 |
 
-**Fit Ornaments**（装饰适配）与 **Paper Look**（纸张质感）可以独立关闭。两者默认均处于开启状态。请使用原始图层。修改其不透明像素可能会导致识别异常。若框架在任一方向上的尺寸小于 72 像素，则保留 MV 的默认渲染效果。对于窄菜单，若顶端旗帜高度低于 80 px，Sawah 会将其省略。Rempah 和 Songkran 则会在顶端边缘低于 76 px 时保留原始样式。本插件仅适用于 MV。[仅下载适用于 MV 或 MZ 的七款 PNG 皮肤](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip)。
+**Fit Ornaments**（装饰适配）与 **Paper Look**（纸张质感）可以独立关闭。两者默认均处于开启状态。请使用原始图层。修改其不透明像素可能会导致识别异常。若框架在任一方向上的尺寸小于 72 像素，则保留 MV 的默认渲染效果。对于窄菜单，若顶端旗帜高度低于 80 px，Sawah 会将其省略。Rempah 和 Songkran 则会在顶端边缘低于 76 px 时保留原始样式。本插件仅适用于 MV。[仅下载适用于 MV 或 MZ 的七款 PNG 皮肤](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip)。
 
 请在 MV Playtest 或 Web 服务器环境下运行游戏。直接打开本地 HTML 文件可能会导致像素读取受阻。本插件通过比对完全不透明的像素来进行识别，因此仅修改半透明像素仍能匹配成功。如果其他插件将纸张窗口（paper window）的不透明度设为 255，切换皮肤时可能会将其恢复为 192。若需让其他插件完全控制不透明度，请关闭 Paper Look。
 

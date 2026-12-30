@@ -8,7 +8,7 @@
 
 [![Tonton empat menu inventaris aktif dengan ikon, bingkai, dan maskot berbeda](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**Unduh semua 100 ikon dalam satu ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip) · [Tujuh skin jendela gratis](RPG-MAKER.id.md) · [Lihat semua sampel](README.md)
+[**Unduh semua 100 ikon dalam satu ZIP ↓**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/100-free-rpg-maker-icons.zip) · [Tujuh skin jendela gratis](RPG-MAKER.id.md) · [Lihat semua sampel](README.md)
 
 ZIP ini berisi `IconSet.png`, indeks CSV, dan lisensi untuk delapan sampel gratis. Slot pertama kosong. ID 1–100 masing-masing berisi ikon berbeda. Karya seni gratis ini berada di bawah [CC BY 4.0](LICENSE.md). Gunakan, ubah, dan bagikan, termasuk untuk tujuan komersial, dengan kredit berikut: "Pixel UI by Gyeongmin Seo (Hardcoal Games), CC BY 4.0".
 
@@ -43,7 +43,7 @@ Pertahankan gambar yang sudah ditetapkan ke item Anda. Alat ini membaca `IconSet
 
 ## Coba 12 ikon secara gratis
 
-Simpan [Wafu Teahouse](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) dan `join_icons.py` di folder yang sama. Buka terminal di sana. Gunakan Python 3.10 atau lebih baru.
+Simpan [Wafu Teahouse](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) dan `join_icons.py` di folder yang sama. Buka terminal di sana. Gunakan Python 3.10 atau lebih baru.
 
 ```sh
 python -m pip install "Pillow>=9.1"
@@ -68,7 +68,7 @@ Jika lembar asli Anda memiliki 20 baris, ID 0–319 mempertahankan gambarnya. Ke
 
 ### Enam ZIP gratis berisi masing-masing 12 ikon
 
-[Wafu Teahouse](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Age of Sail](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [China Festival](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Thai Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Día de Muertos](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip)
+[Wafu Teahouse](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [Age of Sail](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [China Festival](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [Thai Night Market](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [Pasar Malam](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [Día de Muertos](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip)
 
 ### Menggunakan lembar lengkap
 

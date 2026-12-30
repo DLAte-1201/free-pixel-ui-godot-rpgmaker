@@ -2,9 +2,9 @@
 
 [English](HOTBAR.md) · [Deutsch](HOTBAR.de.md) · [Español](HOTBAR.es.md) · [Bahasa Indonesia](HOTBAR.id.md) · [日本語](HOTBAR.ja.md) · [Português (Brasil)](HOTBAR.pt-BR.md) · ไทย · [简体中文](HOTBAR.zh-Hans.md)
 
-[![ช่องเก็บของหกช่องใน Godot ตัวเลือกจะเลื่อนผ่านเสบียงเรือ ตลาดกลางคืนไทย โรงน้ำชาญี่ปุ่น และเมนูเรโทร](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
+[![ช่องเก็บของหกช่องใน Godot ตัวเลือกจะเลื่อนผ่านเสบียงเรือ ตลาดกลางคืนไทย โรงน้ำชาญี่ปุ่น และเมนูเรโทร](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)
 
-**[ดาวน์โหลดฉาก Godot ทั้งสี่ฉาก](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [แก้ไขแถบออนไลน์](https://agents.reseorch-ai.com/pixel-hotbar) · [ตัวเลือกออฟไลน์](#make-your-own-bar) · [ดูทั้งหมด 100 ไอคอน](ICONS.th.md)
+**[ดาวน์โหลดฉาก Godot ทั้งสี่ฉาก](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)** · [แก้ไขแถบออนไลน์](https://agents.reseorch-ai.com/pixel-hotbar) · [ตัวเลือกออฟไลน์](#make-your-own-bar) · [ดูทั้งหมด 100 ไอคอน](ICONS.th.md)
 
 แตกไฟล์โปรเจกต์ นำเข้า `project.godot` แล้วกด **F5** คลิกที่ช่อง เลื่อนด้วยปุ่มลูกศร จากนั้นกด Space หรือ Enter ขอบสีทองจะแสดงตำแหน่งที่เลือก เกมของคุณเป็นผู้กำหนดว่าไอเท็มที่เลือกจะทำงานอย่างไร
 
@@ -27,7 +27,7 @@
 
 [สร้างฮ็อตบาร์ในเบราว์เซอร์ของคุณ](https://agents.reseorch-ai.com/pixel-hotbar) เลือกช่อง แตะไอคอน แล้วส่งออกเป็น ZIP คัดลอกโฟลเดอร์ PixelHotbar ไปยังโปรเจกต์ Godot 4.3+ ของคุณ ภายในมีฉาก ไฟล์ PNG ที่คุณเลือก และใบอนุญาต เบราว์เซอร์จะสร้างไฟล์บนอุปกรณ์ของคุณโดยตรง ไม่ต้องลงชื่อเข้าใช้หรืออัปโหลด
 
-**[รับตัวเลือกออฟไลน์](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)** พร้อมไฟล์ PNG ฟรีต้นฉบับ 100 ไฟล์และใบอนุญาต แตกไฟล์ เปิดโฟลเดอร์ `pixel-ui-icons` แล้วรันคำสั่งเหล่านี้ด้วย Python 3.10 ขึ้นไป ไม่จำเป็นต้องติดตั้งแพ็กเกจ Python มีบัญชีเกม หรือใช้บริการออนไลน์
+**[รับตัวเลือกออฟไลน์](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-ui-icons.zip)** พร้อมไฟล์ PNG ฟรีต้นฉบับ 100 ไฟล์และใบอนุญาต แตกไฟล์ เปิดโฟลเดอร์ `pixel-ui-icons` แล้วรันคำสั่งเหล่านี้ด้วย Python 3.10 ขึ้นไป ไม่จำเป็นต้องติดตั้งแพ็กเกจ Python มีบัญชีเกม หรือใช้บริการออนไลน์
 
 ```sh
 python scripts/pick.py --list

@@ -26,7 +26,7 @@ Each set has an **816 × 180** dialogue box, a **216 × 56** nameplate and four 
 | :-- | :-- | :-- | :-- |
 | [![Chart normal button](samples/age-of-sail-pixel-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_normal.png) | [![Chart hover button](samples/age-of-sail-pixel-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_hover.png) | [![Chart pressed button](samples/age-of-sail-pixel-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_pressed.png) | [![Chart disabled button](samples/age-of-sail-pixel-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_disabled.png) |
 
-[Free Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
+[Free Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
 Add Brass, Storm and Tropic with [Age of Sail · $3.00 winter](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) ([also on Gumroad](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)).
 
@@ -40,7 +40,7 @@ Add Brass, Storm and Tropic with [Age of Sail · $3.00 winter](https://dlate-120
 | :-- | :-- | :-- | :-- |
 | [![Cempasúchil normal button](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_normal.png) | [![Cempasúchil hover button](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_hover.png) | [![Cempasúchil pressed button](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_pressed.png) | [![Cempasúchil disabled button](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_disabled.png) |
 
-[Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
+[Free Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
 Add Papel, Plata and Vela with [Día de Muertos · $6 on Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui).
 
@@ -54,7 +54,7 @@ Add Papel, Plata and Vela with [Día de Muertos · $6 on Gumroad](https://reseor
 | :-- | :-- | :-- | :-- |
 | [![Sumi normal button](samples/wafu-teahouse-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_normal.png) | [![Sumi hover button](samples/wafu-teahouse-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_hover.png) | [![Sumi pressed button](samples/wafu-teahouse-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_pressed.png) | [![Sumi disabled button](samples/wafu-teahouse-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_disabled.png) |
 
-[Free Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
+[Free Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
 
 Add Ai, Sakura and Shu with [Wafu Teahouse · $3.00 winter](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui).
 
@@ -68,7 +68,7 @@ Add Ai, Sakura and Shu with [Wafu Teahouse · $3.00 winter](https://dlate-1201.i
 | :-- | :-- | :-- | :-- |
 | [![Night Market normal button](samples/thai-night-market-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_normal.png) | [![Night Market hover button](samples/thai-night-market-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_hover.png) | [![Night Market pressed button](samples/thai-night-market-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_pressed.png) | [![Night Market disabled button](samples/thai-night-market-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_disabled.png) |
 
-[Free Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
+[Free Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
 Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · $6 on Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=thai_night_market&utm_content=thai-night-market-ui).
 
@@ -82,7 +82,7 @@ Add Floating Market, Jasmine Leaf and Songkran with [Thai Night Market · $6 on 
 | :-- | :-- | :-- | :-- |
 | [![Pasar Malam normal button](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_normal.png) | [![Pasar Malam hover button](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_hover.png) | [![Pasar Malam pressed button](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_pressed.png) | [![Pasar Malam disabled button](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_disabled.png) |
 
-[Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
+[Free Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
 Add Pantai, Rempah and Sawah with [Indonesia Pasar Malam · $3.00 winter](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui).
 
@@ -103,7 +103,7 @@ For a box that fits different amounts of text, keep the corners fixed. The margi
 | :-- | :-- | :-- | :-- |
 | [![Jade normal button](samples/china-festival-pixel-ui/img/pictures/button_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_normal.png) | [![Jade hover button](samples/china-festival-pixel-ui/img/pictures/button_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_hover.png) | [![Jade pressed button](samples/china-festival-pixel-ui/img/pictures/button_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_pressed.png) | [![Jade disabled button](samples/china-festival-pixel-ui/img/pictures/button_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_disabled.png) |
 
-[Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
+[Free Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
 Add Ink Wash, Lacquer and Porcelain with [China Festival · $3.00 winter](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui).
 
@@ -125,7 +125,7 @@ Use the focus graphic for keyboard or controller navigation. Buttons, checkboxes
 | :-- | :-- | :-- | :-- |
 | [![Amber CRT left arrow](samples/retro-pixel-ui/sprites/amber/ui/arrow_left.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_left.png) | [![Amber CRT right arrow](samples/retro-pixel-ui/sprites/amber/ui/arrow_right.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_right.png) | [![Amber CRT up arrow](samples/retro-pixel-ui/sprites/amber/ui/arrow_up.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_up.png) | [![Amber CRT down arrow](samples/retro-pixel-ui/sprites/amber/ui/arrow_down.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_down.png) |
 
-[Free Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
+[Free Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/retro-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
 Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · $3.00 winter](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui).
 
@@ -143,13 +143,13 @@ Add Fantasy, Green Terminal and Ice LCD with [Retro Pixel UI · $3.00 winter](ht
 | :-- | :-- | :-- | :-- |
 | [![Diwali left arrow](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_left.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_left.png) | [![Diwali right arrow](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_right.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_right.png) | [![Diwali up arrow](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_up.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_up.png) | [![Diwali down arrow](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_down.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_down.png) |
 
-[Free Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
+[Free Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/india-festival-pixel-ui-free-sample.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
 Add Ganesh Chaturthi, Holi and Temple with [India Festival · $3.00 winter](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui).
 
 ## Window skins
 
-[All seven sheets in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [Compare them in RPG Maker MV](RPG-MAKER.md)
+[All seven sheets in one ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [Compare them in RPG Maker MV](RPG-MAKER.md)
 
 Back up `img/system/Window.png`, replace it with **one** 192 × 192 sheet and restart playtest in MV or MZ. Keep the filename and dimensions. The dialogue boxes above are separate picture files.
 
@@ -169,7 +169,7 @@ Back up `img/system/Window.png`, replace it with **one** 192 × 192 sheet and re
 | :-- |
 | [![Green Terminal RPG Maker window skin](samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png) |
 
-[Free Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt)
+[Free Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [Licence](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt)
 
 Add Amber CRT, Fantasy and Ice LCD with [Retro Window Skins · $3](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui).
 

@@ -35,7 +35,7 @@
       "main_scene": "res://addons/retro_pixel_ui_free/demo.tscn",
       "entry": "project.godot",
       "sample_id": "retro-pixel-ui-godot",
-      "release_url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip",
+      "release_url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/amber-godot-project.zip",
       "interaction_preview": {
         "url": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/previews/runtime/amber-controls.gif",
         "engine": "Godot 4.7.2",
@@ -71,7 +71,7 @@
         "Any engine (PNG)"
       ],
       "files": 36,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/retro-pixel-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/retro-pixel-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt",
@@ -95,7 +95,7 @@
         "Any engine (PNG)"
       ],
       "files": 36,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/india-festival-pixel-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/india-festival-pixel-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt",
@@ -120,7 +120,7 @@
         "Any engine (PNG)"
       ],
       "files": 28,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/china-festival-pixel-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt",
@@ -151,7 +151,7 @@
         "Any engine (PNG)"
       ],
       "files": 24,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/wafu-teahouse-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt",
@@ -186,7 +186,7 @@
         "Any engine (PNG)"
       ],
       "files": 27,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/thai-night-market-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt",
@@ -217,7 +217,7 @@
         "Any engine (PNG)"
       ],
       "files": 27,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/indonesia-pasar-malam-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt",
@@ -248,7 +248,7 @@
         "Any engine (PNG)"
       ],
       "files": 24,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/age-of-sail-pixel-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt",
@@ -279,7 +279,7 @@
         "Any engine (PNG)"
       ],
       "files": 27,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/dia-de-muertos-pixel-ui",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt",
@@ -309,7 +309,7 @@
         "Godot 4.3+"
       ],
       "files": 38,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/retro-pixel-ui-free.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/retro-pixel-ui-godot",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui-godot/addons/retro_pixel_ui_free/LICENSE.txt",
@@ -338,7 +338,7 @@
         "RPG Maker MZ/MV"
       ],
       "files": 5,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip",
       "browse": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/samples/rpg-maker-window-skin-green",
       "price_usd": 0,
       "licence_file": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt",
@@ -367,7 +367,7 @@
     }
   ],
   "icon_sheet": {
-    "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.2.0/100-free-rpg-maker-icons.zip",
+    "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/100-free-rpg-maker-icons.zip",
     "sha256": "288594dd8fd18f88f52d99963248133dfa0c9747299123853abe90096d0f7db8",
     "bytes": 25117,
     "price_usd": 0,
@@ -406,7 +406,7 @@
   },
   "window_fit_mv": {
     "manifest": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/kit.json",
-    "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip",
+    "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip",
     "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/mv/README.md",
     "runtime": "RPG Maker MV 1.6.1",
     "plugin_version": "1.1.0",
@@ -420,7 +420,7 @@
       "id": "pixel-hotbars-godot",
       "name": "Four inventory hotbars for Godot 4",
       "price_usd": 0,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.1/pixel-hotbars-godot.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip",
       "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-hotbars-godot.zip",
       "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/HOTBAR.md",
       "sha256": "75b1870de775219da5c1561816d74aaf90d9fb7142469b92e28d00d6284f3fe8",
@@ -495,7 +495,7 @@
       "id": "pixel-ui-icons",
       "name": "Offline pixel icon picker and Agent Skill",
       "price_usd": 0,
-      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.1/pixel-ui-icons.zip",
+      "download_zip": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-ui-icons.zip",
       "mirror": "https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/downloads/pixel-ui-icons.zip",
       "guide": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/HOTBAR.md",
       "sha256": "3cddcc500ffc5b1842c70b6fe82eb8f78c1d3a655e94a0acf5be2699a6c3bf35",

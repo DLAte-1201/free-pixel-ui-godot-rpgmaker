@@ -2,9 +2,9 @@
 
 [English](HOTBAR.md) · [Deutsch](HOTBAR.de.md) · [Español](HOTBAR.es.md) · [Bahasa Indonesia](HOTBAR.id.md) · [日本語](HOTBAR.ja.md) · [Português (Brasil)](HOTBAR.pt-BR.md) · [ไทย](HOTBAR.th.md) · 简体中文
 
-[![Godot 中的六个物品栏格子。选中框依次经过航海补给、泰国夜市、日式茶屋和复古菜单。](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)
+[![Godot 中的六个物品栏格子。选中框依次经过航海补给、泰国夜市、日式茶屋和复古菜单。](previews/runtime/godot-hotbars.gif)](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)
 
-**[下载四个 Godot 场景](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-hotbars-godot.zip)** · [在线编辑快捷栏](https://agents.reseorch-ai.com/pixel-hotbar) · [离线选择器](#make-your-own-bar) · [浏览全部 100 个图标](ICONS.zh-Hans.md)
+**[下载四个 Godot 场景](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-hotbars-godot.zip)** · [在线编辑快捷栏](https://agents.reseorch-ai.com/pixel-hotbar) · [离线选择器](#make-your-own-bar) · [浏览全部 100 个图标](ICONS.zh-Hans.md)
 
 解压项目，导入 `project.godot` 并按 **F5**。点击格子或使用方向键移动，然后按 Space 或 Enter。金色边框标记当前选中项。选中物品后的逻辑由你的游戏自行决定。
 
@@ -27,7 +27,7 @@
 
 [在浏览器中构建快捷栏](https://agents.reseorch-ai.com/pixel-hotbar)。选择格子，点击图标并导出 ZIP。将 PixelHotbar 文件夹复制到你的 Godot 4.3+ 项目中。其中包含场景、你选中的 PNG 以及对应的许可证。文件在你的设备上本地生成，无需登录或上传。
 
-**[获取离线选择器](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.5.0/pixel-ui-icons.zip)**，内含 100 个原始免费 PNG 及许可证。解压后打开 `pixel-ui-icons` 文件夹，使用 Python 3.10 或更高版本运行以下命令。无需安装 Python 依赖包、游戏账号或在线服务。
+**[获取离线选择器](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/pixel-ui-icons.zip)**，内含 100 个原始免费 PNG 及许可证。解压后打开 `pixel-ui-icons` 文件夹，使用 Python 3.10 或更高版本运行以下命令。无需安装 Python 依赖包、游戏账号或在线服务。
 
 ```sh
 python scripts/pick.py --list

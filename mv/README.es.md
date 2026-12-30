@@ -8,7 +8,7 @@ Los precios de invierno en itch.io terminan el 5 de enero de 2027 a las 15:00 UT
 
 El estilo estándar de MV está arriba. Window Fit está debajo. Ambas filas usan el mismo PNG, tamaño de ventana e iconos. Observa los farolillos naranjas cuando se abre el menú.
 
-[**Descarga el kit MV gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [Prueba cuatro skins en tu navegador](https://reseorch-ai.com/window-fit/) · [Mira el MP4 de seis segundos](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
+[**Descarga el kit MV gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip) · [Prueba cuatro skins en tu navegador](https://reseorch-ai.com/window-fit/) · [Mira el MP4 de seis segundos](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
 [Press kit con vídeo, capturas originales y descripciones](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press#window-fit-for-rpg-maker-mv)
 
@@ -64,7 +64,7 @@ El loro es el icono 15 de la hoja incluida. Grabamos esta escena utilizando el r
 | [Chart](Chart-stock.png) y Sumi | [Papel opaco con tinta oscura y sin contorno de texto.](Chart-fit.png) |
 | Jade y Green Terminal | MV dibuja el arte original de forma habitual. |
 
-**Fit Ornaments** y **Paper Look** se pueden desactivar de forma independiente. Ambos vienen activados por defecto. Utiliza las hojas originales; editar sus píxeles opacos puede impedir su correcta visualización. Los marcos de menos de 72 píxeles en cualquiera de sus dimensiones mantendrán el renderizado por defecto de MV. Para menús estrechos, Sawah omite el banderín superior si mide menos de 80 px. Rempah y Songkran mantienen el borde superior original si mide menos de 76 px. El plugin es exclusivo para MV. [Descarga solo las siete skins PNG para MV o MZ](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip).
+**Fit Ornaments** y **Paper Look** se pueden desactivar de forma independiente. Ambos vienen activados por defecto. Utiliza las hojas originales; editar sus píxeles opacos puede impedir su correcta visualización. Los marcos de menos de 72 píxeles en cualquiera de sus dimensiones mantendrán el renderizado por defecto de MV. Para menús estrechos, Sawah omite el banderín superior si mide menos de 80 px. Rempah y Songkran mantienen el borde superior original si mide menos de 76 px. El plugin es exclusivo para MV. [Descarga solo las siete skins PNG para MV o MZ](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip).
 
 Ejecuta el juego en un playtest de MV o desde un servidor web. Abrir un archivo HTML local puede bloquear la lectura de píxeles. El plugin compara píxeles totalmente opacos, por lo que los cambios solo en píxeles translúcidos aún pueden coincidir. Si otro plugin establece la opacidad de una ventana de tipo paper en 255, cambiar de skin puede restaurarla a 192. Desactiva Paper Look para permitir que ese plugin gestione la opacidad.
 

@@ -27,11 +27,18 @@ CC BY 4.0 applies only to:
 Some sample pictures are enlarged or cut from files of a paid pack. Only the
 version that lies in the sample is under CC BY 4.0.
 
+The seven older releases, v1.0.0 to v1.5.1, stay as they are. The notices inside
+their ZIPs state the earlier terms. The same sample files, window skins, scenes and
+project file in them are now also under CC BY 4.0, with the exceptions below. The
+newest files are in [release v1.6.0](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/tag/v1.6.0).
+
 ## Not under CC BY 4.0
 
 - `samples/*/previews/` and `previews/` in the Godot add-on, also inside the ZIPs.
   These pictures show full-pack layouts and keep the terms below.
-- The bundled Galmuri fonts and their `OFL.txt`, see Fonts.
+- The bundled Galmuri fonts and their `OFL.txt`, see Fonts. The Amber CRT theme and
+  its demo project use Galmuri11, which keeps its own licence there. The four hotbar
+  scenes contain no font and no other third-party file.
 - `stream/`, which keeps the terms in its own `LICENSE.txt` files.
 - The paid packs, and their previews and pictures anywhere in this repository.
   Each paid pack keeps its own terms.

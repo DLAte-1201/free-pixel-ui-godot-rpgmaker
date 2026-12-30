@@ -8,7 +8,7 @@ itch.ioのウィンターセール価格は2027年1月5日 15:00 UTCまでです
 
 [![アイコン・枠・マスコットが異なる4つの動作中のインベントリメニューを見る](showcase/World-Pixel-UI.gif)](showcase/README.md)
 
-[**無料スキン7種をダウンロード**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [メッセージウィンドウとボタン](PARTS.ja.md) · [無料アイコン100種](ICONSET.ja.md) · [価格を比較](README.md#compare-prices) · [Godotテーマ](GODOT.md) · [全サンプル](README.ja.md)
+[**無料スキン7種をダウンロード**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [メッセージウィンドウとボタン](PARTS.ja.md) · [無料アイコン100種](ICONSET.ja.md) · [価格を比較](README.md#compare-prices) · [Godotテーマ](GODOT.md) · [全サンプル](README.ja.md)
 
 **[標準MVとWindow Fitをスライド比較](https://reseorch-ai.com/window-fit/)** · [プラグインを導入](mv/README.ja.md)。無料キットには7枚のシート、100個のアイコン、オプションのMVプラグインが含まれています。また、無料のChartスキンとSumiスキンに下記の紙設定が適用されています。
 
@@ -32,7 +32,7 @@ itch.ioにて$9。
 
 ## Age of Sail
 
-[無料Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[無料Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 | **Brass** | **Chart** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/system/Window.png) · 紙設定 |
 |:--|:--|
@@ -64,7 +64,7 @@ itch.ioにて$9。
 
 ## Wafu Teahouse
 
-[無料Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [BOOTHで¥500](https://booth.pm/ja/items/9376337)
+[無料Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [BOOTHで¥500](https://booth.pm/ja/items/9376337)
 
 | **Ai** | **Sakura** · 紙設定 |
 |:--|:--|
@@ -83,7 +83,7 @@ itch.ioにて$9。
 
 ## China Festival
 
-[無料Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[無料Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 | **Ink Wash** · 紙設定 | **Jade** · [Free Window.png](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/system/Window.png) |
 |:--|:--|
@@ -102,7 +102,7 @@ itch.ioにて$9。
 
 ## Indonesia Pasar Malam
 
-[無料Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[無料Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [完全版パック · itch.ioでウィンター価格$3.00](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 **文字色はパレットに合わせて変化します。** 32色のスウォッチのうち、15色が変化し17色は同じままです。無料のPasar Malamの`Window.png`は完全版パックのものと同一です。[Sawahパレットを試す](https://reseorch-ai.com/window-fit/colors/#sawah)。
 
@@ -125,7 +125,7 @@ itch.ioにて$9。
 
 ## Thai Night Market
 
-[無料Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [完全版パック · Gumroadで$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
+[無料Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [完全版パック · Gumroadで$6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 
@@ -146,7 +146,7 @@ itch.ioにて$9。
 
 ## Día de Muertos
 
-[無料Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完全版パック · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
+[無料Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [完全版パック · Gumroadで$6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=rpg-maker&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 これら4つのキャプチャは[MV用Window Fit](mv/README.ja.md)を使用しています。プラグインなしの元の枠を見るには**Stock MV**を選択してください。無料キットにはこれら4スキンのうち1種が含まれます。
 
@@ -167,7 +167,7 @@ itch.ioにて$9。
 
 ## Retro Window Skins
 
-[無料Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [完全版パック · GumroadでUSD 3](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [BOOTHで¥300](https://booth.pm/ja/items/9376210)
+[無料Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [完全版パック · GumroadでUSD 3](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=readme&utm_campaign=world_pixel_ui) · [BOOTHで¥300](https://booth.pm/ja/items/9376210)
 
 | **Amber CRT** | **Fantasy** |
 |:--|:--|

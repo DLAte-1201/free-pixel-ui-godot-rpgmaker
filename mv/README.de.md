@@ -8,7 +8,7 @@ Die Winter-Preise auf itch.io enden am 5. Januar 2027 um 15:00 UTC. Einzelne Pac
 
 Stock MV befindet sich oben. Window Fit befindet sich unten. Beide Reihen verwenden dasselbe PNG, dieselbe Fenstergröße und dieselben Icons. Achte auf die orangefarbenen Laternen, wenn das Menü geöffnet wird.
 
-[**Hol dir das kostenlose MV Kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [Teste vier Skins direkt im Browser](https://reseorch-ai.com/window-fit/) · [Schau dir das sechssekündige MP4 an](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
+[**Hol dir das kostenlose MV Kit**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip) · [Teste vier Skins direkt im Browser](https://reseorch-ai.com/window-fit/) · [Schau dir das sechssekündige MP4 an](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
 [Pressekit mit Video, Original-Screenshots und Bildunterschriften](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press#window-fit-for-rpg-maker-mv)
 
@@ -64,7 +64,7 @@ Der Papagei ist Icon 15 auf dem enthaltenen Sheet. Diese Szene wurde in der RPG 
 | [Chart](Chart-stock.png) und Sumi | [Opakes Papier mit dunkler Tinte und ohne Textumrandung.](Chart-fit.png) |
 | Jade und Green Terminal | MV zeichnet die Originalgrafik wie gewohnt. |
 
-**Fit Ornaments** und **Paper Look** können unabhängig voneinander deaktiviert werden. Beide sind standardmäßig aktiviert. Verwenden Sie die Original-Sheets. Das Bearbeiten der opaken Pixel kann die Erkennung beeinträchtigen. Rahmen, die in einer Dimension kleiner als 72 Pixel sind, behalten das Standard-Rendering von MV bei. Bei schmalen Menüs lässt Sawah das obere Banner unter 80 px weg. Rempah und Songkran behalten die Standard-Oberkante unter 76 px bei. Das Plugin ist nur für MV geeignet. [Laden Sie nur die sieben PNG-Skins für MV oder MZ herunter](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip).
+**Fit Ornaments** und **Paper Look** können unabhängig voneinander deaktiviert werden. Beide sind standardmäßig aktiviert. Verwenden Sie die Original-Sheets. Das Bearbeiten der opaken Pixel kann die Erkennung beeinträchtigen. Rahmen, die in einer Dimension kleiner als 72 Pixel sind, behalten das Standard-Rendering von MV bei. Bei schmalen Menüs lässt Sawah das obere Banner unter 80 px weg. Rempah und Songkran behalten die Standard-Oberkante unter 76 px bei. Das Plugin ist nur für MV geeignet. [Laden Sie nur die sieben PNG-Skins für MV oder MZ herunter](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip).
 
 Führen Sie das Spiel in einem MV-Playtest oder über einen Webserver aus. Das Öffnen einer lokalen HTML-Datei kann das Auslesen der Pixel blockieren. Das Plugin vergleicht vollständig opake Pixel; Änderungen an rein transluzenten Pixeln können daher weiterhin zu Übereinstimmungen führen. Wenn ein anderes Plugin die Opazität eines Paper-Windows auf 255 setzt, kann das Wechseln der Skins diese auf 192 zurücksetzen. Deaktivieren Sie Paper Look, um diesem Plugin die Verwaltung der Opazität zu überlassen.
 

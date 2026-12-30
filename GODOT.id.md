@@ -8,7 +8,7 @@ Harga Winter di itch.io berakhir pada 5 Januari 2027 pukul 15:00 UTC. Paket tung
 
 ![Tombol Godot berubah saat hover dan ditekan. Checkbox Music dan Subtitles dapat dinyalakan dan dimatikan.](previews/runtime/amber-controls.gif)
 
-[**Download ZIP gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Sumber](samples/retro-pixel-ui-godot) · [Gambar](previews/runtime/amber.png)
+[**Download ZIP gratis**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/amber-godot-project.zip) · [Sumber](samples/retro-pixel-ui-godot) · [Gambar](previews/runtime/amber.png)
 
 Ekstrak, impor `project.godot` ke Godot 4.3+ dan tekan **F5**. Coba centang **Subtitles** di menu sampel.
 
@@ -52,7 +52,7 @@ Untuk tema berbayar, salin seluruh foldernya dari `godot/` ke root proyek Anda. 
 
 ## Retro Pixel UI
 
-[Demo Amber gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/amber-godot-project.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
+[Demo Amber gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/amber-godot-project.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui)
 
 Instal di `res://retro_ui/`.
 
@@ -76,7 +76,7 @@ Instal di `res://korea_bonus/`.
 
 ## Era Layar
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui)
 
 Instal di `res://sail_ui/`.
 
@@ -90,7 +90,7 @@ Instal di `res://sail_ui/`.
 
 ## Festival India
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 winter di itch.io](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/india-festival-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 winter di itch.io](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui)
 
 Instal di dalam `res://india_ui/`.
 
@@ -104,7 +104,7 @@ Instal di dalam `res://india_ui/`.
 
 ## Festival China
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 winter di itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [Paket lengkap · $3.00 winter di itch.io](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui)
 
 Instal di `res://china_ui/`.
 
@@ -118,7 +118,7 @@ Instal di `res://china_ui/`.
 
 ## Wafu Teahouse
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [Paket lengkap · $3.00 winter di itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 di BOOTH](https://booth.pm/ja/items/9376337)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [Paket lengkap · $3.00 winter di itch.io](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) · [¥500 di BOOTH](https://booth.pm/ja/items/9376337)
 
 Instal di `res://wafu_ui/`.
 
@@ -132,7 +132,7 @@ Instal di `res://wafu_ui/`.
 
 ## Thai Night Market
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=godot&utm_campaign=thai_night_market&utm_content=thai-night-market-ui)
 
 Instal di `res://thai_ui/`.
 
@@ -152,7 +152,7 @@ Instal di `res://thai_ui/`.
 
 Disusun di Godot menggunakan aset dan tema dari paket berbayar. Implementasikan logika toko Anda sendiri.
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [Paket lengkap · $3.00 promo winter di itch.io](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=godot&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui)
 
 Instal di `res://indo_ui/`.
 
@@ -166,7 +166,7 @@ Instal di `res://indo_ui/`.
 
 ## Día de Muertos
 
-[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
+[Sampel PNG gratis](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [Paket lengkap · $6 di Gumroad](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=godot&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui)
 
 Instal di `res://muertos_ui/`.
 

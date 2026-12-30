@@ -27,7 +27,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Chart 默认按钮](samples/age-of-sail-pixel-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_normal.png) | [![Chart 悬停按钮](samples/age-of-sail-pixel-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_hover.png) | [![Chart 按下按钮](samples/age-of-sail-pixel-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_pressed.png) | [![Chart 禁用按钮](samples/age-of-sail-pixel-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/age-of-sail-pixel-ui/img/pictures/button_yes_disabled.png) |
 
-[免费 Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/age-of-sail-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
+[免费 Chart ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/age-of-sail-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt)
 
 通过 [Age of Sail · $3.00 冬季价](https://dlate-1201.itch.io/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=age-of-sail-pixel-ui) 获取 Brass、Storm 和 Tropic（[也可在 Gumroad 购买](https://reseorchai.gumroad.com/l/age-of-sail-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui)）。
 
@@ -41,7 +41,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Cempasúchil 默认按钮](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_normal.png) | [![Cempasúchil 悬停按钮](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_hover.png) | [![Cempasúchil 按下按钮](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_pressed.png) | [![Cempasúchil 禁用按钮](samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/dia-de-muertos-pixel-ui/img/pictures/button_yes_disabled.png) |
 
-[免费 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/dia-de-muertos-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
+[免费 Cempasúchil ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/dia-de-muertos-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/dia-de-muertos-pixel-ui/LICENSE-SAMPLE.txt)
 
 通过 [Día de Muertos · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/dia-de-muertos-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=dia_de_muertos&utm_content=dia-de-muertos-pixel-ui) 获取 Papel、Plata 和 Vela。
 
@@ -55,7 +55,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Sumi 默认按钮](samples/wafu-teahouse-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_normal.png) | [![Sumi 悬停按钮](samples/wafu-teahouse-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_hover.png) | [![Sumi 按下按钮](samples/wafu-teahouse-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_pressed.png) | [![Sumi 禁用按钮](samples/wafu-teahouse-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/wafu-teahouse-ui/img/pictures/button_yes_disabled.png) |
 
-[免费 Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/wafu-teahouse-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
+[免费 Sumi ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/wafu-teahouse-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/wafu-teahouse-ui/LICENSE-SAMPLE.txt)
 
 通过 [Wafu Teahouse · $3.00 冬季价](https://dlate-1201.itch.io/wafu-teahouse-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=wafu-teahouse-ui) 获取 Ai、Sakura 和 Shu。
 
@@ -69,7 +69,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Night Market 默认按钮](samples/thai-night-market-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_normal.png) | [![Night Market 悬停按钮](samples/thai-night-market-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_hover.png) | [![Night Market 按下按钮](samples/thai-night-market-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_pressed.png) | [![Night Market 禁用按钮](samples/thai-night-market-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/thai-night-market-ui/img/pictures/button_yes_disabled.png) |
 
-[免费 Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/thai-night-market-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
+[免费 Night Market ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/thai-night-market-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/thai-night-market-ui/LICENSE-SAMPLE.txt)
 
 通过 [Thai Night Market · Gumroad 售价 $6](https://reseorchai.gumroad.com/l/thai-night-market-ui?utm_source=github&utm_medium=parts&utm_campaign=thai_night_market&utm_content=thai-night-market-ui) 获取 Floating Market、Jasmine Leaf 和 Songkran。
 
@@ -83,7 +83,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Pasar Malam 默认按钮](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_normal.png) | [![Pasar Malam 悬停按钮](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_hover.png) | [![Pasar Malam 按下按钮](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_pressed.png) | [![Pasar Malam 禁用按钮](samples/indonesia-pasar-malam-ui/img/pictures/button_yes_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/indonesia-pasar-malam-ui/img/pictures/button_yes_disabled.png) |
 
-[免费 Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/indonesia-pasar-malam-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
+[免费 Pasar Malam ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/indonesia-pasar-malam-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/indonesia-pasar-malam-ui/LICENSE-SAMPLE.txt)
 
 通过 [Indonesia Pasar Malam · $3.00 冬季价](https://dlate-1201.itch.io/indonesia-pasar-malam-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=indonesia-pasar-malam-ui) 获取 Pantai、Rempah 和 Sawah。
 
@@ -105,7 +105,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Jade 默认按钮](samples/china-festival-pixel-ui/img/pictures/button_normal.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_normal.png) | [![Jade 悬停按钮](samples/china-festival-pixel-ui/img/pictures/button_hover.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_hover.png) | [![Jade 按下按钮](samples/china-festival-pixel-ui/img/pictures/button_pressed.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_pressed.png) | [![Jade 禁用按钮](samples/china-festival-pixel-ui/img/pictures/button_disabled.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/china-festival-pixel-ui/img/pictures/button_disabled.png) |
 
-[免费 Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/china-festival-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
+[免费 Jade ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/china-festival-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/china-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
 通过 [China Festival · $3.00 冬季价](https://dlate-1201.itch.io/china-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=china-festival-pixel-ui) 获取 Ink Wash、Lacquer 和 Porcelain。
 
@@ -128,7 +128,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Amber CRT 左箭头](samples/retro-pixel-ui/sprites/amber/ui/arrow_left.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_left.png) | [![Amber CRT 右箭头](samples/retro-pixel-ui/sprites/amber/ui/arrow_right.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_right.png) | [![Amber CRT 上箭头](samples/retro-pixel-ui/sprites/amber/ui/arrow_up.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_up.png) | [![Amber CRT 下箭头](samples/retro-pixel-ui/sprites/amber/ui/arrow_down.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/retro-pixel-ui/sprites/amber/ui/arrow_down.png) |
 
-[免费 Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/retro-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
+[免费 Amber CRT ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/retro-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/retro-pixel-ui/LICENSE-SAMPLE.txt)
 
 通过 [Retro Pixel UI · $3.00 冬季价](https://dlate-1201.itch.io/retro-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=retro-pixel-ui) 获取 Fantasy、Green Terminal 和 Ice LCD。
 
@@ -146,14 +146,14 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- | :-- | :-- | :-- |
 | [![Diwali 左箭头](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_left.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_left.png) | [![Diwali 右箭头](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_right.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_right.png) | [![Diwali 上箭头](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_up.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_up.png) | [![Diwali 下箭头](samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_down.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/india-festival-pixel-ui/sprites/diwali/ui/arrow_down.png) |
 
-[免费 Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/india-festival-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
+[免费 Diwali ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/india-festival-pixel-ui-free-sample.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/india-festival-pixel-ui/LICENSE-SAMPLE.txt)
 
 通过 [India Festival · $3.00 冬季价](https://dlate-1201.itch.io/india-festival-pixel-ui?utm_source=github&utm_medium=parts&utm_campaign=pixel_winter_1219&utm_content=india-festival-pixel-ui) 获取 Ganesh Chaturthi、Holi 和 Temple。
 
 <a id="window-skins"></a>
 ## 窗口皮肤
 
-[全部七张皮肤打包 ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip) · [在 RPG Maker MV 中对比](RPG-MAKER.zh-Hans.md)
+[全部七张皮肤打包 ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip) · [在 RPG Maker MV 中对比](RPG-MAKER.zh-Hans.md)
 
 备份 `img/system/Window.png`，用**一张** 192 × 192 的图片替换它，然后在 MV 或 MZ 中重启试玩。请保持文件名和尺寸不变。上面的对话框是单独的图片文件。
 
@@ -173,7 +173,7 @@ itch.io 冬季价格将于 2027 年 1 月 5 日 15:00 UTC 结束，单个素材�
 | :-- |
 | [![Green Terminal RPG Maker 窗口皮肤](samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png)](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/samples/rpg-maker-window-skin-green/window-skins/green/MZ_MV/img/system/Window.png) |
 
-[免费 Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.0.0/maker-window-skin-free-green.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt)
+[免费 Green Terminal ZIP](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/maker-window-skin-free-green.zip) · [许可协议](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/rpg-maker-window-skin-green/LICENSE.txt)
 
 通过 [Retro Window Skins · $3](https://reseorchai.gumroad.com/l/maker-window-skins?utm_source=github&utm_medium=parts&utm_campaign=world_pixel_ui) 获取 Amber CRT、Fantasy 和 Ice LCD。
 

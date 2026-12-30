@@ -8,7 +8,7 @@ itch.ioでのウィンターセール価格は、2027年1月5日 15:00 UTCに終
 
 Stock MVが上段、Window Fitが下段です。どちらも同じPNG、ウィンドウサイズ、アイコンを使用しています。メニューを開いた際のオレンジ色の提灯の動きに注目してください。
 
-[**無料のMVキットを入手**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.4.0/Window-Fit-MV.zip) · [ブラウザで4種類のスキンを試す](https://reseorch-ai.com/window-fit/) · [6秒間のMP4動画を見る](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
+[**無料のMVキットを入手**](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/Window-Fit-MV.zip) · [ブラウザで4種類のスキンを試す](https://reseorch-ai.com/window-fit/) · [6秒間のMP4動画を見る](https://raw.githubusercontent.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/main/mv/Window-widths-MV.mp4)
 
 [動画、オリジナルスクリーンショット、キャプション付きのプレスキット](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/tree/main/mv/press#window-fit-for-rpg-maker-mv)
 
@@ -64,7 +64,7 @@ MV 1.6.1 community runtimeにおいて、各行を個別にキャプチャしま
 | [Chart](Chart-stock.png) および Sumi | [濃いインクを使用した不透明な紙で、文字の縁取りはありません。](Chart-fit.png) |
 | Jade および Green Terminal | MVは元のグラフィックを通常通り描画します。 |
 
-**Fit Ornaments** と **Paper Look** は個別にオフにできます。両方ともデフォルトではオンになっています。元のシートを使用してください。不透明なピクセルを編集すると、デザインが判別できなくなる恐れがあります。縦横どちらかのサイズが 72 ピクセル未満のフレームでは、MV のデフォルトレンダリングが維持されます。幅の狭いメニューの場合、Sawah は 80 px 未満のとき上部のペナントを省略します。Rempah と Songkran は、76 px 未満のときは元の（stock）上端を維持します。このプラグインは MV 専用です。[MV または MZ 用の 7 つの PNG スキンのみをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.1.0/seven-window-skins.zip)。
+**Fit Ornaments** と **Paper Look** は個別にオフにできます。両方ともデフォルトではオンになっています。元のシートを使用してください。不透明なピクセルを編集すると、デザインが判別できなくなる恐れがあります。縦横どちらかのサイズが 72 ピクセル未満のフレームでは、MV のデフォルトレンダリングが維持されます。幅の狭いメニューの場合、Sawah は 80 px 未満のとき上部のペナントを省略します。Rempah と Songkran は、76 px 未満のときは元の（stock）上端を維持します。このプラグインは MV 専用です。[MV または MZ 用の 7 つの PNG スキンのみをダウンロード](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/releases/download/v1.6.0/seven-window-skins.zip)。
 
 MVのプレイテスト、またはWebサーバー経由でゲームを実行してください。ローカルのHTMLファイルを直接開くと、ピクセルの読み取りがブロックされる場合があります。このプラグインは完全に不透明なピクセルを比較するため、半透明のピクセルのみを変更した場合は、依然として一致とみなされる可能性があります。もし他のプラグインによってPaper Lookのウィンドウの不透明度が255に設定されている場合、スキンを切り替えると192に戻ることがあります。不透明度の管理を他のプラグインに任せたい場合は、Paper Lookをオフにしてください。
 
